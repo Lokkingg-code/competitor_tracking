@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:40:49Z",
+  "generated_at": "2026-11-29T14:41:07Z",
   "lookback_days": 365,
   "source_mode": "seed_plus_capture",
   "competitors": [
@@ -252,6 +252,69 @@
         "suggested_type": "product_launch",
         "type_confidence": 0.95,
         "suggested_product_focus": "adjacent",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "partnership",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "cap-b4c4f8cfa631",
+      "competitor": "Bytron Skybook",
+      "date": "2026-11-26",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "From paper briefings to a fully integrated EFB.",
+      "summary": "From paper briefings to a fully integrated EFB. Air Algérie wanted to take the next step in its digital transformation, moving away from paper-based processes and disconnected workflows towards a fully integrated EFB solution.",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "Bytron Skybook",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTzlkdThYaGliOVBWRkltamg5UEdIYmttUlk5MFh1TW51b2JJUC1wUlZjVV9UUTZEZUhOdHlwVUNnNFdTVGQybmpQX3hpZFkyNkhfczk5WlZ6bnpUblNPQV9rWGJfSm5sNkdYbklTR2pWbEs3YWRGc1FjN2pqWklDejM2cU5JeHhUWmNPZTRId0RpVmZxV3ZlOXNVQVBXcF9TZGZlNGVfNTFzWURfR3BqdEk3UUdZdw?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-11-29T14:42:06+00:00",
+        "source_sha256": "fc52f57a44bba8fa84a7f2dc90d95d9ef67579a9cb9290c3ba180bc90a2cad75",
+        "evidence_scope": "captured_preview_only",
+        "title": "Bytron Skybook promotes integrated EFB workflows through Air Algérie case study.",
+        "summary": "Bytron Skybook highlights Air Algérie's transition from paper-based processes to integrated EFB workflows. This promotional messaging establishes no new contract or product release."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-11-29T14:44:38+00:00",
+        "source_sha256": "fc52f57a44bba8fa84a7f2dc90d95d9ef67579a9cb9290c3ba180bc90a2cad75",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.8,
+        "suggested_product_focus": "eff",
         "focus_confidence": 1.0,
         "focus_rule_override": null,
         "is_ai_related": false,
@@ -3231,7 +3294,6 @@
         "rss"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
       "ai_classification": {
         "classification_version": 1,
         "model": "gemma-4-26b-a4b-it",
@@ -3248,6 +3310,15 @@
         "type_auto_applied": false,
         "original_product_focus": "other",
         "focus_auto_applied": true
+      },
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-11-29T14:42:32+00:00",
+        "source_sha256": "7728cd15827ab5aa7b110ecd77ec04b3f669eda8029a4806b8fcfb582cbd3a9e",
+        "evidence_scope": "captured_preview_only",
+        "title": "IndiGo adopts Navblue's Skywise A320 Virtual Procedure Trainer for emergency training.",
+        "summary": "IndiGo has adopted Navblue's Skywise A320 Virtual Procedure Trainer for use in emergency training."
       }
     },
     {
@@ -3765,7 +3836,7 @@
       "summary": "Navblue reported a customer win update: IndiGo adopts Skywise’s A320 Virtual Procedure Trainer. Open the linked source to verify details and assess impact for Cathay Technologies.",
       "source_channel": "rss",
       "source_origin": "google_news",
-      "product_focus": "other",
+      "product_focus": "adjacent",
       "product": null,
       "why_it_matters": "Auto-captured signal — verify source and enrich into a battlecard before executive distribution.",
       "segment": "Unknown",
@@ -3788,8 +3859,32 @@
         "rss"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
-      "ai_classification_status": "pending"
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-11-29T14:42:57+00:00",
+        "source_sha256": "63e82924d86ee2a67613eb3cb92704e8e619d09473a9fe2106a6ef3a7378520d",
+        "evidence_scope": "captured_preview_only",
+        "title": "Navblue reports IndiGo adoption of Skywise’s A320 Virtual Procedure Trainer.",
+        "summary": "Navblue reported that IndiGo has adopted the Skywise A320 Virtual Procedure Trainer. The update identifies this as a customer win."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-11-29T14:45:04+00:00",
+        "source_sha256": "63e82924d86ee2a67613eb3cb92704e8e619d09473a9fe2106a6ef3a7378520d",
+        "suggested_type": "customer_win",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "adjacent",
+        "focus_confidence": 0.9,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "original_product_focus": "other",
+        "focus_auto_applied": true
+      }
     },
     {
       "id": "cap-01e4ed7689a6",
@@ -5921,7 +6016,6 @@
         "rss"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
       "ai_classification": {
         "classification_version": 1,
         "model": "gemma-4-26b-a4b-it",
@@ -5937,6 +6031,15 @@
         "ai_evidence": "",
         "type_auto_applied": false,
         "focus_auto_applied": false
+      },
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-11-29T14:43:23+00:00",
+        "source_sha256": "c0bf2d0768fd0ec8fe188e6b933eec3bc7a1320bdd7a20301b056ff408b844a1",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen shifts messaging for ForeFlight to emphasize connected flight planning software.",
+        "summary": "Jeppesen is updating its positioning for ForeFlight, describing it as connected flight planning software. No new product releases, customer contracts, or functional developments are established."
       }
     },
     {
@@ -9568,7 +9671,22 @@
       ],
       "ai_enrichment_status": "pending",
       "ai_brief_status": "pending",
-      "ai_classification_status": "pending"
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-11-29T14:45:27+00:00",
+        "source_sha256": "63fab2345c4cea4c8a27b625170e8c90d7150eaba5385ec4ae0456374cfdb9f9",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
     },
     {
       "id": "cap-2287d9fdac39",
@@ -9637,7 +9755,7 @@
       "competitor": "Lufthansa Systems",
       "date": "2026-09-23",
       "date_is_estimated": false,
-      "type": "partnership",
+      "type": "messaging_shift",
       "priority": "low",
       "severity": 2,
       "confidence": 0.65,
@@ -9669,14 +9787,30 @@
       ],
       "ai_enrichment_status": "pending",
       "ai_brief_status": "pending",
-      "ai_classification_status": "pending"
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-11-29T14:46:08+00:00",
+        "source_sha256": "c624bb5a573da4a779eae94b6596a8779422c61bf4f9aa26afeca0700066ac41",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.95,
+        "suggested_product_focus": "adjacent",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "partnership",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
     },
     {
       "id": "cap-707472d00c61",
       "competitor": "Navblue",
       "date": "2026-09-23",
       "date_is_estimated": false,
-      "type": "partnership",
+      "type": "messaging_shift",
       "priority": "low",
       "severity": 2,
       "confidence": 0.65,
@@ -9708,7 +9842,23 @@
       ],
       "ai_enrichment_status": "pending",
       "ai_brief_status": "pending",
-      "ai_classification_status": "pending"
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-11-29T14:46:50+00:00",
+        "source_sha256": "8891648044ffb50e560479c59e48e225295eeb116e6bf47848e481620a392a7e",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.8,
+        "suggested_product_focus": "other",
+        "focus_confidence": 0.9,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "partnership",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
     },
     {
       "id": "browser-c2a986e9925f",
