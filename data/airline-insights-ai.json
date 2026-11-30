@@ -2,90 +2,97 @@
   "schema_version": 1,
   "region_scheme": "mainland-china-rest-asia-v2",
   "entity_exclusion_version": 1,
-  "snapshot_generated_at": "2026-11-29T14:39:19+00:00",
-  "generated_at": "2026-11-29T14:47:03.783Z",
+  "snapshot_generated_at": "2026-11-30T17:32:45+00:00",
+  "generated_at": "2026-11-30T17:43:36.828Z",
   "model": "gemini-3.5-flash-lite",
   "overall": {
-    "headline": "Target Mainland China and Rest of Asia & Pacific First, Avoid Unmapped Segments",
+    "headline": "Target Mainland China and Rest of Asia & Pacific first; treat Sub-Saharan Africa and Unmapped as weak coverage.",
     "observations": [
-      "Across **518** total recorded airlines with **165** electronic flight folder records, **NavChina** leads with **38** recorded selections.",
-      "Mainland China and Rest of Asia & Pacific show the highest concentration of recorded selections, making them priority regions for initial validation.",
-      "Unmapped and low-coverage regions show zero records, meaning evidence is insufficient to prioritize those segments for target research."
+      "Across **518** total airlines, **165** have electronic flight folder records and **71** have flight planning records.",
+      "In electronic flight folders, **NavChina** leads with **38** recorded selections out of **165** recorded airlines, followed by **AvioBook** at **21** and **In-house built** at **21**.",
+      "In flight planning, **Lido** leads with **24** recorded selections out of **71** recorded airlines, followed by **NavBlue** at **16** and **FlightKeys** at **15**."
     ],
-    "caveat": "Treat this Airtable list as a prospect sample, not the whole market; multiple selections can be recorded for one airline, and blanks mean unknown."
+    "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Multiple selections can be recorded for one airline; blanks mean unknown, not non-adoption."
   },
   "regions": [
     {
       "name": "Europe & Central Asia",
-      "headline": "Diverse Vendor Distribution Led by In-House Solutions and FlightKeys",
+      "headline": "Europe & Central Asia shows diverse vendor distribution across **35** electronic flight folder records.",
       "observations": [
-        "Out of **151** airlines, **35** have recorded electronic flight folder selections, led by **In-house built** at **7** recorded selections.",
-        "For flight planning, **FlightKeys** and **Lido** share the top position with **5** recorded selections each out of **15** planning records."
+        "Out of **151** airlines, **35** have electronic flight folder records and **15** have flight planning records.",
+        "Top electronic flight folder selections include **In-house built** at **7** out of **35** recorded selections and **AvioBook** at **6** out of **35** recorded selections.",
+        "Flight planning records show **FlightKeys** at **5** and **Lido** at **5** out of **15** recorded selections."
       ],
-      "caveat": "Treat this Airtable list as a prospect sample, not the whole market; multiple selections can be recorded for one airline, and blanks mean unknown."
+      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Multiple selections can be recorded for one airline; blanks mean unknown, not non-adoption."
     },
     {
       "name": "Rest of Asia & Pacific",
-      "headline": "High Regional Sample Concentration with Strong Paper and AvioBook Presence",
+      "headline": "Rest of Asia & Pacific provides a robust sample of **37** electronic flight folder records for validation.",
       "observations": [
-        "Out of **102** airlines, **37** have recorded electronic flight folder selections, led by **Paper** at **7** and **AvioBook** and **In-house built** at **6** each.",
-        "Planning records total **22**, with **NavBlue** at **10** and **Lido** at **9** recorded selections leading the category."
+        "Out of **102** airlines, **37** have electronic flight folder records and **22** have flight planning records.",
+        "Leading electronic flight folder selections include **Paper** at **7**, **AvioBook** at **6**, and **In-house built** at **6** out of **37** recorded selections.",
+        "Flight planning records are led by **NavBlue** at **10** and **Lido** at **9** out of **22** recorded selections."
       ],
-      "caveat": "Treat this Airtable list as a prospect sample, not the whole market; multiple selections can be recorded for one airline, and blanks mean unknown."
+      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Multiple selections can be recorded for one airline; blanks mean unknown, not non-adoption."
     },
     {
       "name": "North America",
-      "headline": "AvioBook Leads Limited Recorded Sample",
+      "headline": "North America sample is insufficient with **16** electronic flight folder records.",
       "observations": [
-        "Out of **58** airlines, **16** have recorded electronic flight folder selections, with **AvioBook** leading at **5** recorded selections.",
-        "Flight planning records total **10**, where **FlightKeys** accounts for **6** recorded selections."
+        "Out of **58** airlines, **16** have electronic flight folder records and **10** have flight planning records.",
+        "Electronic flight folder selections are led by **AvioBook** at **5** out of **16** recorded selections.",
+        "Flight planning is led by **FlightKeys** at **6** out of **10** recorded selections."
       ],
-      "caveat": "Treat this Airtable list as a prospect sample, not the whole market; multiple selections can be recorded for one airline, and blanks mean unknown."
+      "caveat": "If the field-complete sample is under 5, do not name a leading system or make a directional targeting recommendation; explicitly say evidence is insufficient. Treat this Airtable list as a prospect sample, not the whole market."
     },
     {
       "name": "Latin America & Caribbean",
-      "headline": "Fragmented Vendor Selections Across Small Sample",
+      "headline": "Latin America & Caribbean sample is insufficient with **13** electronic flight folder records.",
       "observations": [
-        "Out of **55** airlines, **13** have recorded electronic flight folder selections, showing tied counts of **2** for **AvioBook**, **Flightman**, **In-house built**, and **Paper**.",
-        "Planning records total **10**, with **Lido** leading at **4** recorded selections."
+        "Out of **55** airlines, **13** have electronic flight folder records and **10** have flight planning records.",
+        "Electronic flight folder selections show **AvioBook**, **Flightman**, **In-house built**, and **Paper** each at **2** out of **13** recorded selections.",
+        "Flight planning is led by **Lido** at **4** out of **10** recorded selections."
       ],
-      "caveat": "Treat this Airtable list as a prospect sample, not the whole market; multiple selections can be recorded for one airline, and blanks mean unknown."
+      "caveat": "If the field-complete sample is under 5, do not name a leading system or make a directional targeting recommendation; explicitly say evidence is insufficient. Treat this Airtable list as a prospect sample, not the whole market."
     },
     {
       "name": "Middle East & North Africa",
-      "headline": "Balanced Selections Across Skybook, Jeppesen, and Paper",
+      "headline": "Middle East & North Africa sample is insufficient with **15** electronic flight folder records.",
       "observations": [
-        "Out of **52** airlines, **15** have recorded electronic flight folder selections, led by **Bytron Skybook**, **Jeppesen Aviator**, and **Paper** with **3** recorded selections each.",
-        "Planning records total **10**, with **Lido** and **NavBlue** tied at **3** recorded selections each."
+        "Out of **52** airlines, **15** have electronic flight folder records and **10** have flight planning records.",
+        "Electronic flight folder selections include **Bytron Skybook**, **Jeppesen Aviator**, and **Paper** each at **3** out of **15** recorded selections.",
+        "Flight planning selections show **Lido** at **3** and **NavBlue** at **3** out of **10** recorded selections."
       ],
-      "caveat": "Treat this Airtable list as a prospect sample, not the whole market; multiple selections can be recorded for one airline, and blanks mean unknown."
+      "caveat": "If the field-complete sample is under 5, do not name a leading system or make a directional targeting recommendation; explicitly say evidence is insufficient. Treat this Airtable list as a prospect sample, not the whole market."
     },
     {
       "name": "Sub-Saharan Africa",
-      "headline": "Evidence is Insufficient Due to Low Field-Complete Sample",
+      "headline": "Evidence is insufficient due to a small sample of **8** electronic flight folder records.",
       "observations": [
-        "Out of **47** airlines, only **8** have recorded electronic flight folder selections and **4** have planning records.",
-        "Because the field-complete sample is under **5**, evidence is insufficient to name a leading system or make a directional targeting recommendation."
+        "Out of **47** airlines, **8** have electronic flight folder records and **4** have flight planning records.",
+        "Electronic flight folder selections show **IFS EFBOne** at **2** out of **8** recorded selections.",
+        "Flight planning records show **Lido** at **2** out of **4** recorded selections."
       ],
-      "caveat": "Treat this Airtable list as a prospect sample, not the whole market; multiple selections can be recorded for one airline, and blanks mean unknown."
+      "caveat": "If the field-complete sample is under 5, do not name a leading system or make a directional targeting recommendation; explicitly say evidence is insufficient. Treat this Airtable list as a prospect sample, not the whole market."
     },
     {
       "name": "Mainland China",
-      "headline": "NavChina Dominates Regional Electronic Flight Folder Records",
+      "headline": "Mainland China shows high concentration with **41** electronic flight folder records led by **NavChina**.",
       "observations": [
-        "Out of **41** airlines, **41** have recorded electronic flight folder selections, with **NavChina** dominating at **37** recorded selections.",
-        "Flight planning records are zero, indicating no planning selections were captured in this regional prospect sample."
+        "Out of **41** airlines, **41** have electronic flight folder records and **0** have flight planning records.",
+        "Electronic flight folder selections are heavily dominated by **NavChina** at **37** out of **41** recorded selections.",
+        "In-house built systems account for **4** out of **41** recorded selections."
       ],
-      "caveat": "Treat this Airtable list as a prospect sample, not the whole market; multiple selections can be recorded for one airline, and blanks mean unknown."
+      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Multiple selections can be recorded for one airline; blanks mean unknown, not non-adoption."
     },
     {
       "name": "Unmapped",
-      "headline": "Sample is Insufficient with Zero Recorded Selections",
+      "headline": "Evidence is insufficient for Unmapped regions due to zero recorded selections.",
       "observations": [
-        "Out of **12** airlines, **0** have recorded electronic flight folder or planning selections.",
-        "Because the field-complete sample is under **5**, evidence is insufficient to name a leading system or make a directional targeting recommendation."
+        "Out of **12** airlines, **0** have electronic flight folder records and **0** have flight planning records.",
+        "No vendor selections are recorded in this regional category."
       ],
-      "caveat": "Treat this Airtable list as a prospect sample, not the whole market; multiple selections can be recorded for one airline, and blanks mean unknown."
+      "caveat": "If the field-complete sample is under 5, do not name a leading system or make a directional targeting recommendation; explicitly say evidence is insufficient. Treat this Airtable list as a prospect sample, not the whole market."
     }
   ]
 }

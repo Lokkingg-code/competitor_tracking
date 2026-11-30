@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:41:07Z",
+  "generated_at": "2026-11-30T17:34:27Z",
   "lookback_days": 365,
   "source_mode": "seed_plus_capture",
   "competitors": [
@@ -6078,7 +6078,6 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
       "ai_classification": {
         "classification_version": 1,
         "model": "gemma-4-26b-a4b-it",
@@ -6094,6 +6093,15 @@
         "ai_evidence": "",
         "type_auto_applied": false,
         "focus_auto_applied": false
+      },
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-11-30T17:34:50+00:00",
+        "source_sha256": "0a2eca75ac45d1dfac28705e540dee9ea975a8cf40faa7749aa59268b2bd3d05",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen hosts CONNECT Flight Operations Users Conference 2026 in Paris.",
+        "summary": "Jeppesen reports hosting its CONNECT Flight Operations Users Conference in Paris with nearly 400 global attendees. The text establishes no new product releases, deployments, or customer agreements."
       }
     },
     {
@@ -9670,7 +9678,6 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
       "ai_classification": {
         "classification_version": 1,
         "model": "gemma-4-26b-a4b-it",
@@ -9686,6 +9693,15 @@
         "ai_evidence": "",
         "type_auto_applied": false,
         "focus_auto_applied": false
+      },
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-11-30T17:35:15+00:00",
+        "source_sha256": "63fab2345c4cea4c8a27b625170e8c90d7150eaba5385ec4ae0456374cfdb9f9",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen promotes ForeFlight training content through an employee AMA.",
+        "summary": "Jeppesen features an AMA with a Customer Education Specialist discussing the creation and delivery of training content for ForeFlight products. No new product releases or customer developments are established."
       }
     },
     {
@@ -9841,7 +9857,6 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
       "ai_classification": {
         "classification_version": 1,
         "model": "gemma-4-26b-a4b-it",
@@ -9858,6 +9873,15 @@
         "original_type": "partnership",
         "type_auto_applied": true,
         "focus_auto_applied": false
+      },
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-11-30T17:35:51+00:00",
+        "source_sha256": "61306c89241fbede69b32edf1351e34dc3a39dd2677532b54f4ef1833bb1190c",
+        "evidence_scope": "captured_preview_only",
+        "title": "Navblue welcomes Cohort 3 of the Canadian Aerospace Accelerator Program.",
+        "summary": "Navblue is admitting a new group of Canadian early-stage companies to Cohort 3 of its Aerospace Accelerator Program. This initiative is delivered in partnership with the Accelerator Centre and supported by Skywise."
       }
     },
     {
@@ -11180,8 +11204,31 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
-      "ai_classification_status": "pending"
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-11-30T17:37:24+00:00",
+        "source_sha256": "05e88c067ca68aae3658ed45e93369b5a7554654ef569b1fcd0ab04589a0bf22",
+        "evidence_scope": "captured_preview_only",
+        "title": "IFS partners with MY FREIGHTER to streamline cockpit workflows and flight deck reporting using EFBOne.",
+        "summary": "IFS announced a partnership with MY FREIGHTER to implement EFBOne. The deployment aims to streamline cockpit workflows and flight deck reporting."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-11-30T17:39:21+00:00",
+        "source_sha256": "05e88c067ca68aae3658ed45e93369b5a7554654ef569b1fcd0ab04589a0bf22",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.7,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 0.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
     },
     {
       "id": "browser-631773759920",
@@ -15841,14 +15888,29 @@
         "title": "Jeppesen releases electronic Journey Log feature in FliteDeck Pro 5.2.",
         "summary": "Jeppesen introduced an electronic Journey Log feature in FliteDeck Pro 5.2. The update is designed to manage flight records, expedite documentation, and enhance compliance."
       },
-      "ai_classification_status": "pending"
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-11-30T17:39:48+00:00",
+        "source_sha256": "aed7addae8c699a7dede150437bebde1e544360c9c02ff0a54ac535b34480b4d",
+        "suggested_type": "feature_change",
+        "type_confidence": 0.95,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
     },
     {
       "id": "cap-dc394fa54060",
       "competitor": "Jeppesen",
       "date": "2026-05-05",
       "date_is_estimated": false,
-      "type": "product_launch",
+      "type": "feature_change",
       "priority": "low",
       "severity": 2,
       "confidence": 0.65,
@@ -15856,7 +15918,7 @@
       "summary": "Jeppesen Dispatch v2026-2 is now available. This major release delivers greater automation, faster performance, and improved optimization to help airline operations teams manage increasingly complex workflows with more speed and control.",
       "source_channel": "linkedin",
       "source_origin": "google_news",
-      "product_focus": "adjacent",
+      "product_focus": "eff",
       "product": null,
       "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
       "segment": "Unknown",
@@ -15879,7 +15941,6 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_classification_status": "pending",
       "ai_brief": {
         "model": "gemma-4-26b-a4b-it",
         "brief_version": 1,
@@ -15888,6 +15949,24 @@
         "evidence_scope": "captured_preview_only",
         "title": "Jeppesen releases Jeppesen Dispatch v2026-2 with enhanced automation and performance.",
         "summary": "Jeppesen has released version v2026-2 of Jeppesen Dispatch. This update provides increased automation, faster performance, and improved optimization for airline operations workflows."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-11-30T17:42:00+00:00",
+        "source_sha256": "a3d99aedc6d020fdb2dc6c015d23d019135a9dd1d6e07e57929e0e4d5a55b0e2",
+        "suggested_type": "feature_change",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "product_launch",
+        "type_auto_applied": true,
+        "original_product_focus": "adjacent",
+        "focus_auto_applied": true
       }
     },
     {
@@ -16025,7 +16104,22 @@
         "title": "Airbus merges Navblue organization with Skywise.",
         "summary": "Airbus has merged its Navblue organization with Skywise. The text claims this creates a platform for digital technology operations in airline engineering and maintenance."
       },
-      "ai_classification_status": "pending"
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-11-30T17:42:28+00:00",
+        "source_sha256": "5096aedbe4d7bae82e865e3ac90f4428d4d6ab1c25d817d6d727b166804b1d27",
+        "suggested_type": "ma_pe",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "adjacent",
+        "focus_confidence": 0.9,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
     },
     {
       "id": "cap-8ac9264db5f8",
@@ -16072,7 +16166,22 @@
         "title": "Jeppesen promotes ForeFlight training courses.",
         "summary": "Jeppesen is using new messaging to promote its ForeFlight training courses. No concrete product release or deployment was established."
       },
-      "ai_classification_status": "pending"
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-11-30T17:43:22+00:00",
+        "source_sha256": "9033b89ec47d8b5418e985f352f501e38a1e05071fc783b02d20f935c257c918",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
     },
     {
       "id": "cap-e8710302bd5c",
