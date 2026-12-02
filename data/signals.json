@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:34:27Z",
+  "generated_at": "2026-12-02T00:34:45Z",
   "lookback_days": 365,
   "source_mode": "seed_plus_capture",
   "competitors": [
@@ -12,6 +12,69 @@
     "Others"
   ],
   "signals": [
+    {
+      "id": "browser-25aeb1fc58dd",
+      "competitor": "Aviobook",
+      "date": "2026-12-01",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "Meet our new CEO at Aircraft IT Flight Ops London!",
+      "summary": "Tomorrow and Thursday (2–3 December), Nassir Ghrous , AvioBook's new CEO, will be at the Aircraft IT Flight Ops Conference together with our team. Whether you're a long-standing partner or new to AvioBook, it's a great opportunity to meet Nassir, exchange views on the future of flight operations and discover the latest in our EFB solutions.",
+      "source_channel": "linkedin",
+      "source_origin": "linkedin",
+      "product_focus": "eff",
+      "product": "AvioBook",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Bright Data collector",
+          "url": "https://www.linkedin.com/posts/aviovision-nv_aircraftit-aviobook-flightops-activity-7533485204443734017-2rRj"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "brightdata_linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-02T00:35:11+00:00",
+        "source_sha256": "4855897a0d414012a979d43331720dc6dbeee5cc20dd9be54c7623d5aa6fbffc",
+        "evidence_scope": "captured_preview_only",
+        "title": "AvioBook introduces new CEO Nassir Ghrous and announces attendance at Aircraft IT Flight Ops Conference.",
+        "summary": "AvioBook's new CEO, Nassir Ghrous, will attend the Aircraft IT Flight Ops Conference on 2–3 December. The post promotes meeting the CEO to discuss EFB solutions; no concrete product updates or operational changes are established."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-02T00:36:21+00:00",
+        "source_sha256": "4855897a0d414012a979d43331720dc6dbeee5cc20dd9be54c7623d5aa6fbffc",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.95,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "partnership",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
+    },
     {
       "id": "browser-a059d75c51c7",
       "competitor": "Bytron Skybook",
@@ -9802,7 +9865,6 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
       "ai_classification": {
         "classification_version": 1,
         "model": "gemma-4-26b-a4b-it",
@@ -9819,6 +9881,15 @@
         "original_type": "partnership",
         "type_auto_applied": true,
         "focus_auto_applied": false
+      },
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-02T00:35:42+00:00",
+        "source_sha256": "754fee6ee6e39dbca2a405e016bef0c58705e2ac4f5b3334f39f70b11d766348",
+        "evidence_scope": "captured_preview_only",
+        "title": "Lufthansa Systems promotes Lido Flight 4D developments at the Lufthansa Systems Airline Forum.",
+        "summary": "Lufthansa Systems is showcasing developments for its Lido Flight 4D flight planning solution at an industry forum in Frankfurt. No specific feature updates or new product releases are established by this messaging."
       }
     },
     {
@@ -15911,8 +15982,8 @@
       "date": "2026-05-05",
       "date_is_estimated": false,
       "type": "feature_change",
-      "priority": "low",
-      "severity": 2,
+      "priority": "medium",
+      "severity": 3,
       "confidence": 0.65,
       "headline": "Jeppesen Dispatch v2026-2 is now available. This major release delivers greater automation, faster performance…",
       "summary": "Jeppesen Dispatch v2026-2 is now available. This major release delivers greater automation, faster performance, and improved optimization to help airline operations teams manage increasingly complex workflows with more speed and control.",
@@ -16188,7 +16259,7 @@
       "competitor": "Jeppesen",
       "date": "2026-04-27",
       "date_is_estimated": false,
-      "type": "partnership",
+      "type": "messaging_shift",
       "priority": "medium",
       "severity": 3,
       "confidence": 0.65,
@@ -16228,14 +16299,30 @@
         "title": "Jeppesen hosts ForeFlight Crew & Ops Development Partners Forum.",
         "summary": "Jeppesen describes hosting a three-day forum in Gothenburg for airline professionals to collaborate on ForeFlight Crew & Ops development. No concrete product updates or new customer agreements are established."
       },
-      "ai_classification_status": "pending"
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-02T00:36:39+00:00",
+        "source_sha256": "bd9e4f898866144b09397db50aba4eee0f9be1cc61426a1713db633f95a3d2cf",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.95,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "partnership",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
     },
     {
       "id": "cap-fb08c0cd1529",
       "competitor": "Jeppesen",
       "date": "2026-04-27",
       "date_is_estimated": false,
-      "type": "partnership",
+      "type": "messaging_shift",
       "priority": "medium",
       "severity": 3,
       "confidence": 0.65,
@@ -16266,8 +16353,32 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
-      "ai_classification_status": "pending"
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-02T00:36:05+00:00",
+        "source_sha256": "bf04ff1447fc0598dba44b2ce19eea26322082c9e049bc175d136215b6e06ede",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen promotes ForeFlight Dispatch integration with Leon Software for automated flight data synchronization.",
+        "summary": "Jeppesen highlights an integration between ForeFlight Dispatch and Leon Software that automatically syncs flight data, including flight numbers and aircraft registration. The text functions as promotional messaging regarding existing operational workflows; no new product launch or contract was announced."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-02T00:37:14+00:00",
+        "source_sha256": "bf04ff1447fc0598dba44b2ce19eea26322082c9e049bc175d136215b6e06ede",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "partnership",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
     },
     {
       "id": "cap-c082cb9b0a7f",
@@ -16305,7 +16416,6 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_classification_status": "pending",
       "ai_brief": {
         "model": "gemma-4-26b-a4b-it",
         "brief_version": 1,
@@ -16314,6 +16424,22 @@
         "evidence_scope": "captured_preview_only",
         "title": "Jeppesen launches ForeFlight Insurance Agency and digital Aviation Insurance Marketplace for non-owned aircraft insurance.",
         "summary": "Jeppesen has introduced the ForeFlight Insurance Agency and a digital Aviation Insurance Marketplace. These services focus on non-owned aircraft insurance for renter pilots and flight instructors, with initial licensing available in 43 U.S. states."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-02T00:37:29+00:00",
+        "source_sha256": "063bc4edb685b59c5505fd31081413dc30f9595d158e5436e7efd1d112449ceb",
+        "suggested_type": "product_launch",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "other",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
       }
     },
     {
@@ -16321,7 +16447,7 @@
       "competitor": "Jeppesen",
       "date": "2026-04-24",
       "date_is_estimated": false,
-      "type": "messaging_shift",
+      "type": "feature_change",
       "priority": "medium",
       "severity": 3,
       "confidence": 0.6000000000000001,
@@ -16352,7 +16478,6 @@
         "rss"
       ],
       "ai_enrichment_status": "pending",
-      "ai_classification_status": "pending",
       "ai_brief": {
         "model": "gemma-4-26b-a4b-it",
         "brief_version": 1,
@@ -16361,6 +16486,23 @@
         "evidence_scope": "captured_preview_only",
         "title": "Jeppesen updates ForeFlight Glide Mode to include potential off-airport landing sites.",
         "summary": "Jeppesen has expanded ForeFlight's Glide Mode to include potential off-airport landing sites."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-02T00:38:01+00:00",
+        "source_sha256": "43f3362f1cda130ec4ccda0963051e30265856786ecbb3e2a8fb7e004f6481da",
+        "suggested_type": "feature_change",
+        "type_confidence": 0.85,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "messaging_shift",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
       }
     },
     {
