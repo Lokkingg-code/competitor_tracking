@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:34:45Z",
+  "generated_at": "2026-12-03T05:46:05Z",
   "lookback_days": 365,
   "source_mode": "seed_plus_capture",
   "competitors": [
@@ -12,6 +12,397 @@
     "Others"
   ],
   "signals": [
+    {
+      "id": "cap-1c5055e3cc45",
+      "competitor": "Jeppesen",
+      "date": "2026-12-02",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.6000000000000001,
+      "headline": "How Jeppesen FliteDeck Pro 5.3 puts route, weather, and terrain in one view for commercial pilots",
+      "summary": "Jeppesen reported a messaging shift update: How Jeppesen FliteDeck Pro 5.3 puts route, weather, and terrain in one view for commercial pilots. Open the linked source to verify details and assess impact for Cathay Technologies.",
+      "source_channel": "rss",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "ForeFlight FliteDeck Pro",
+      "why_it_matters": "Auto-captured signal — verify source and enrich into a battlecard before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTEZ5WHNnNkNpbjMtR19wMTkwc2tFbWFFd1VRcEhLUjlCVXZjTk1fNEhzRHpRRHkzS1BiVDFVV2dqSDRCT1pfQ0s3cWtMeGlXZi0ya3JNaHhaeG0xcWZMbmw5M2lZWEJGVzBNNWFXNFpHT21iTDBnOFZCOWw1RzZyc1c5LTIyTVRiaWlaNnA2MG5hX2FvdHNTZzRmanRYQWZJQndDOE9JTlBfRU1paHg1TVRqb0NtMk1ZT0RHenZsLXdzVS0xN05MUlNVZkZCN3pPdVhFNmNzY3VkdVNCcmlr?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "google_news",
+        "rss"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-03T05:46:35+00:00",
+        "source_sha256": "e5cd27693d070e8d56d1118551b3418a16e09d72e0632318abd36d99d576f406",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen releases FliteDeck Pro 5.3 featuring integrated route, weather, and terrain views.",
+        "summary": "Jeppesen highlights FliteDeck Pro 5.3, which integrates route, weather, and terrain data into a single view for commercial pilots. The text describes feature capabilities but establishes no new customer wins or specific deployment details."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-03T05:48:40+00:00",
+        "source_sha256": "e5cd27693d070e8d56d1118551b3418a16e09d72e0632318abd36d99d576f406",
+        "suggested_type": "feature_change",
+        "type_confidence": 0.7,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "cap-67c6e5f4b833",
+      "competitor": "Jeppesen",
+      "date": "2026-12-02",
+      "date_is_estimated": false,
+      "type": "feature_change",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.6000000000000001,
+      "headline": "ForeFlight Adds Enroute Profile View to FliteDeck Pro",
+      "summary": "Jeppesen reported a messaging shift update: ForeFlight Adds Enroute Profile View to FliteDeck Pro. Open the linked source to verify details and assess impact for Cathay Technologies.",
+      "source_channel": "rss",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "ForeFlight FliteDeck Pro",
+      "why_it_matters": "Auto-captured signal — verify source and enrich into a battlecard before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUUdOV0NnbXdXbUN5ZlgzYXVHMW5sVUVyeFAwejFpanJRUnZqQVFPb1lxZ2RzNVRSdUdGenFjeVpfY1VfamUzTGxnNERmeWN5WUY5R1lFaW1Kc2dLRDl6cDVEUkRNZUdVTlBZaXdoanZZV0tCWVdzUTJEWThDNVhzM1Z6RmZrblpiMTU3TmZQemVrZw?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "google_news",
+        "rss"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-03T05:46:52+00:00",
+        "source_sha256": "33a117468d934d824979188daa52ce1f3e739ed99a207dfb21c0960ddd494cb6",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen adds Enroute Profile View to ForeFlight FliteDeck Pro.",
+        "summary": "Jeppesen has added an Enroute Profile View feature to its ForeFlight FliteDeck Pro product."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-03T05:49:23+00:00",
+        "source_sha256": "33a117468d934d824979188daa52ce1f3e739ed99a207dfb21c0960ddd494cb6",
+        "suggested_type": "feature_change",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "messaging_shift",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "cap-ec9ee0b238c6",
+      "competitor": "Aviobook",
+      "date": "2026-12-02",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "Day 1 at Flight Operations Conference organised by Aircraft Commerce and Aircraft IT is…",
+      "summary": "Day 1 at Flight Operations Conference organised by Aircraft Commerce and Aircraft IT is underway! The teams from AvioBook and FlytOptim are excited to be in Heathrow, connecting with airlines and industry partners to discuss the future of digital op",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "AvioBook",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRk1xV1o4VVNvQ0xGaDZuQ3IwbXNSNGVNWlhqcnJCZ0xtejh5bndvQ2dHV21DTXprRFAtVmZNVXdOSE1GNXdsNzZTSFJTUkVfZ2NlYTNhS0s0cVdMZEhjZE1oU2NaYW9aWld5cEs2MmFoWFhYNG12bWs1aW85eGZOYzJJNnc4TVp5Yk1QbGdNVjdSZV9SNVEwSDA5aXZPTGRndlpldXFreTVJbGpXLVk0ZjU5SlZIZEdUTGVTM0pCN3UtR3NVTS1udTEwVURKQQ?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-03T05:47:10+00:00",
+        "source_sha256": "5be56070f664abd4e8d0df5a2ed361870a1d13167ece63a836b9b8a2c68f669a",
+        "evidence_scope": "captured_preview_only",
+        "title": "Aviobook attends Flight Operations Conference in Heathrow.",
+        "summary": "Aviobook and FlytOptim are participating in the Flight Operations Conference to engage with airlines and industry partners. The text contains promotional messaging regarding event attendance and establishes no concrete product releases or contract updates."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-03T05:49:53+00:00",
+        "source_sha256": "5be56070f664abd4e8d0df5a2ed361870a1d13167ece63a836b9b8a2c68f669a",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.95,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "partnership",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "browser-6bfc772bb0fd",
+      "competitor": "Aviobook",
+      "date": "2026-12-02",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "📍Happening today at Aircraft IT London.",
+      "summary": "Beyond the Electronic Loadsheet: Integrating Digital Load Control and EFB Operations 👤 Gerben Bondt , Wizz Air - 16:45 to 17:15. #AircraftIT #EFB #FlightOps #LoadControl #AvioBook Aircraft Commerce",
+      "source_channel": "linkedin",
+      "source_origin": "linkedin",
+      "product_focus": "eff",
+      "product": "AvioBook",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Bright Data collector",
+          "url": "https://www.linkedin.com/posts/aviovision-nv_aircraftit-efb-flightops-activity-7533862577387347968-U0QP"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "brightdata_linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-03T05:47:40+00:00",
+        "source_sha256": "ba4e26675d93745684f3b03cdd5fa01c829956b9574cec402bd711b627ff4d47",
+        "evidence_scope": "captured_preview_only",
+        "title": "Aviobook presents on digital load control and EFB integration at Aircraft IT London.",
+        "summary": "A Wizz Air representative is presenting on integrating digital load control and EFB operations at the Aircraft IT London conference. No new product release or contract announcement is established."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-03T05:50:15+00:00",
+        "source_sha256": "ba4e26675d93745684f3b03cdd5fa01c829956b9574cec402bd711b627ff4d47",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.95,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "partnership",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "browser-f5bc670408c7",
+      "competitor": "Jeppesen",
+      "date": "2026-12-02",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "low",
+      "severity": 2,
+      "confidence": 0.65,
+      "headline": "A little nostalgia, a lot of history.",
+      "summary": "To mark the last printed paper charts, we made a commemorative Jeppesen chart that tells a story from Capt. Jeppesen’s early flights along the railroad tracks to the EFB that carries it forward today.",
+      "source_channel": "linkedin",
+      "source_origin": "linkedin",
+      "product_focus": "efb",
+      "product": null,
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Bright Data collector",
+          "url": "https://www.linkedin.com/posts/foreflight_a-little-nostalgia-a-lot-of-history-to-activity-7534020366499819521-RQJn"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "brightdata_linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-03T05:48:04+00:00",
+        "source_sha256": "a777b97cc19b7b619911ea95f05eed82e67c7bd33c045e0022238d397258a70e",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen promotes the transition from printed paper charts to EFB via commemorative messaging.",
+        "summary": "Jeppesen is using a commemorative chart to highlight the historical shift from printed paper charts to Electronic Flight Bag (EFB) technology. No new product releases or operational changes are announced."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-03T05:50:32+00:00",
+        "source_sha256": "a777b97cc19b7b619911ea95f05eed82e67c7bd33c045e0022238d397258a70e",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "efb",
+        "focus_confidence": 0.8,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "browser-3521c96a2ffc",
+      "competitor": "Aviobook",
+      "date": "2026-12-02",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "✈️ We're live from London!",
+      "summary": "Our AvioBook team, alongside our colleagues from Thales Aerospace FlytOptim is on the ground at the Aircraft IT Flight Operations Conference (by Aircraft Commerce ). At your service: Koen Boon Sophie Jamain Jonas Lejeune Nicolas Lejuez Fabien Guilley Sien Bode Nassir Ghrous #AvioBook #Thales #FlytOptim #AircraftIT #FlightOperations #AviationTechnology #ConnectedAviation",
+      "source_channel": "linkedin",
+      "source_origin": "linkedin",
+      "product_focus": "eff",
+      "product": "AvioBook",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Bright Data collector",
+          "url": "https://www.linkedin.com/posts/aviovision-nv_aviobook-thales-flytoptim-activity-7533833942525919232-irJI"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "brightdata_linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief_status": "pending",
+      "ai_classification_status": "pending"
+    },
+    {
+      "id": "browser-23657de82aa2",
+      "competitor": "Others",
+      "date": "2026-12-02",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "low",
+      "severity": 2,
+      "confidence": 0.65,
+      "headline": "The Aircraft Commerce 19th Annual Flight Operations Conference at the Atrium Hotel London Heathrow just kicked off.",
+      "summary": "The Aircraft Commerce 19th Annual Flight Operations Conference at the Atrium Hotel London Heathrow just kicked off. Meet our team Stephen Young , Prakash Rajan , Phil Tanthatsawat and Nico Müller-Lankow at Booth #50.",
+      "source_channel": "linkedin",
+      "source_origin": "linkedin",
+      "product_focus": "other",
+      "product": null,
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Bright Data collector",
+          "url": "https://www.linkedin.com/posts/talora-efb_aircraftcommerce-talora-efb-activity-7533818609756717057-ZaSC"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "brightdata_linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief_status": "pending",
+      "ai_classification_status": "pending"
+    },
     {
       "id": "browser-25aeb1fc58dd",
       "competitor": "Aviobook",
@@ -15913,6 +16304,45 @@
         "type_auto_applied": false,
         "focus_auto_applied": false
       }
+    },
+    {
+      "id": "cap-fe90c9ec7780",
+      "competitor": "Jeppesen",
+      "date": "2026-05-12",
+      "date_is_estimated": false,
+      "type": "product_launch",
+      "priority": "low",
+      "severity": 2,
+      "confidence": 0.65,
+      "headline": "Jeppesen Dispatch v2026-2 introduces a new Management by Exception Dashboard in Grid View to help dispatch teams focus on what matters most.",
+      "summary": "Jeppesen Dispatch v2026-2 introduces a new Management by Exception Dashboard in Grid View to help dispatch teams focus on what matters most. With one-click filtering for critical and warning flights, configurable flight cards, 24 or 48 hour vie",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "adjacent",
+      "product": null,
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQc0JQeWVZSWlBZ3VWNmxIVzVsT3NRSE5HQzg0MmdHY21LYmdRemtfNHk5MklrWDFtaDJqclVMRnlfQW1CXzVtX0JQNUxWN2Q2OWN4TDBVWjhyZ3ZSYllOM05TTjRGZHRDaUhmNnlWNFZ4QmZhd1ctZ1NKOVRoQlo3eEQzREtDSHJxNDYweE90NzlVS1VJQmJMRENjRlpoRmF0aGdmU2tDM3k0eERCSkVEUmtOVGRYdlZqU2M5VE5rZkF5M2VJNW9xdGkxdEdWSDB6Ymc?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief_status": "pending",
+      "ai_classification_status": "pending"
     },
     {
       "id": "cap-55a116ce4cd2",
