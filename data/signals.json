@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:46:05Z",
+  "generated_at": "2026-12-04T06:29:36Z",
   "lookback_days": 365,
   "source_mode": "seed_plus_capture",
   "competitors": [
@@ -12,6 +12,192 @@
     "Others"
   ],
   "signals": [
+    {
+      "id": "browser-a72174de7cf5",
+      "competitor": "Others",
+      "date": "2026-12-03",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "low",
+      "severity": 2,
+      "confidence": 0.65,
+      "headline": "Day 2 in London – the final day is here!",
+      "summary": "Yesterday was packed with great conversations at the Aircraft Commerce 19th Annual Flight Operations Conference. #AircraftCommerce #Talora #EFB #FlightOps #NavigationCharts",
+      "source_channel": "linkedin",
+      "source_origin": "linkedin",
+      "product_focus": "efb",
+      "product": null,
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Bright Data collector",
+          "url": "https://www.linkedin.com/posts/talora-efb_aircraftcommerce-talora-efb-activity-7534179534997327872-SG6c"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "brightdata_linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-04T06:30:22+00:00",
+        "source_sha256": "75d2ad51032f41e448a205d5bb18aa8f34bdc6f7d6228a8b28e9379cdda41601",
+        "evidence_scope": "captured_preview_only",
+        "title": "Talora promotes presence at the Aircraft Commerce 19th Annual Flight Operations Conference.",
+        "summary": "Talora highlights its participation in the Aircraft Commerce 19th Annual Flight Operations Conference in London. No concrete product updates or customer agreements are established by the post."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-04T06:32:59+00:00",
+        "source_sha256": "75d2ad51032f41e448a205d5bb18aa8f34bdc6f7d6228a8b28e9379cdda41601",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.95,
+        "suggested_product_focus": "efb",
+        "focus_confidence": 0.3,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 0.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "browser-6dc00d5fa0d2",
+      "competitor": "Aviobook",
+      "date": "2026-12-03",
+      "date_is_estimated": false,
+      "type": "partnership",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "Day 2 at the Aircraft IT Flight Ops Conference in London...",
+      "summary": "👉 Discover more about our partnership and what it means for airlines: https://lnkd.in/enEsU7MD #AvioBook #aFuel #Partnership #FlightOperations #DigitalAviation Reposted content: We're proud to welcome a new partner to our aFuel network: Modern EFB AvioBook will integrate aFuel allowing pilots using AvioBook to fuel digitally without changing their known workflows and procedures. Airlines asked us to bring fueling…",
+      "source_channel": "linkedin",
+      "source_origin": "linkedin",
+      "product_focus": "eff",
+      "product": "AvioBook",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Bright Data collector",
+          "url": "https://www.linkedin.com/posts/aviovision-nv_aviobook-afuel-partnership-activity-7534176086520258561-KGSE"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "brightdata_linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-04T06:30:48+00:00",
+        "source_sha256": "7fa050351c0199ec1faf1273293b09539802cfa3a946dbd69af4fd25dce4dd00",
+        "evidence_scope": "captured_preview_only",
+        "title": "Aviobook integrates aFuel into its Modern EFB for digital fueling.",
+        "summary": "Aviobook is integrating aFuel into its Modern EFB to enable digital fueling. The integration is intended to allow pilots to perform fueling tasks without changing their existing workflows and procedures."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-04T06:33:34+00:00",
+        "source_sha256": "7fa050351c0199ec1faf1273293b09539802cfa3a946dbd69af4fd25dce4dd00",
+        "suggested_type": "partnership",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "browser-fafa3c9c1625",
+      "competitor": "Aviobook",
+      "date": "2026-12-03",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "Two days of one recurring question in London: how do we get the last manual steps out of daily operations?",
+      "summary": "Thank you to everyone who came by, and to Gerben Bondt of Wizz Air for his session on digital load control and EFB. ✈️ #AircraftIT #AircraftITLondon #AvioBook #FlightOps #EFB #AviationTech #Aviation",
+      "source_channel": "linkedin",
+      "source_origin": "linkedin",
+      "product_focus": "eff",
+      "product": "AvioBook",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Bright Data collector",
+          "url": "https://www.linkedin.com/posts/aviovision-nv_aircraftit-aircraftitlondon-aviobook-activity-7534240027875127297-jpAg"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "brightdata_linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-04T06:31:23+00:00",
+        "source_sha256": "84c28ae720b44c7abcb23b204e57490c76212369006c3ef1e4968a42de525d95",
+        "evidence_scope": "captured_preview_only",
+        "title": "Aviobook promotes digital load control and EFB workflows through event participation in London.",
+        "summary": "Aviobook highlights a session on digital load control and EFB featuring a Wizz Air representative at an event in London. No concrete product developments or new customer contracts are established."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-04T06:33:52+00:00",
+        "source_sha256": "84c28ae720b44c7abcb23b204e57490c76212369006c3ef1e4968a42de525d95",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
     {
       "id": "cap-1c5055e3cc45",
       "competitor": "Jeppesen",
@@ -361,8 +547,31 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
-      "ai_classification_status": "pending"
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-04T06:31:57+00:00",
+        "source_sha256": "602eda97281ad81726abc6b816bd9707277220292fb6cdc934698ae3964dea6f",
+        "evidence_scope": "captured_preview_only",
+        "title": "Aviobook and Thales Aerospace FlytOptim promote attendance at the Aircraft IT Flight Operations Conference in London.",
+        "summary": "Aviobook is promoting its presence at the Aircraft IT Flight Operations Conference in London alongside Thales Aerospace FlytOptim. The post establishes no new product releases, customer contracts, or technical developments."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-04T06:34:12+00:00",
+        "source_sha256": "602eda97281ad81726abc6b816bd9707277220292fb6cdc934698ae3964dea6f",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 0.9,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
     },
     {
       "id": "browser-23657de82aa2",
@@ -397,6 +606,68 @@
       "tags": [
         "auto-capture",
         "brightdata_linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-04T06:32:20+00:00",
+        "source_sha256": "013fd67878887cacdd590a17cbf799077747b06f757bb924de414a13045bfdb7",
+        "evidence_scope": "captured_preview_only",
+        "title": "Unspecified competitor promotes presence at the Aircraft Commerce 19th Annual Flight Operations Conference.",
+        "summary": "The competitor is promoting its attendance at the Aircraft Commerce 19th Annual Flight Operations Conference at London Heathrow. No concrete product, customer, or contract developments are established."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-04T06:34:36+00:00",
+        "source_sha256": "013fd67878887cacdd590a17cbf799077747b06f757bb924de414a13045bfdb7",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "other",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "cap-6fa41063de22",
+      "competitor": "Bytron Skybook",
+      "date": "2026-12-02",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "✈️ Come chat with David, Jesper & myself, streamlining the workflow of flight operations with skybook...",
+      "summary": "✈️ Come chat with David, Jesper & myself, streamlining the workflow of flight operations with skybook... #aviationindustry #avgeek #aviation #airlines LinkedIn",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "Bytron Skybook",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb3pmZXFJSnY0SVRjNDN5NXdpUHNIYWlmVEV0MTduNTZEdlotcDBvTUNqNFFnQjdBZ0tiLU1Jc0ZrbDBaYjM2SEhuSTN6a3VsaWtJRUpPTHVVMWE1cHRXWnByQTJJTTBGNkZOY1FwQzJ1TWRHeEJvU3N0SnI3dThnWnlaTXJYNHlxRnRtdEQxYnhtcVEzTzVaU0h4ZVYwYk85X3dHZlIxMzFFTG0wa3E4?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
@@ -465,6 +736,45 @@
         "type_auto_applied": true,
         "focus_auto_applied": false
       }
+    },
+    {
+      "id": "cap-e66de1d6f079",
+      "competitor": "Bytron Skybook",
+      "date": "2026-11-30",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "Review, compare, sign and distribute aircraft loadsheets directly within the skybook EFB.",
+      "summary": "Loadsheets simplified...... Review, compare, sign and distribute aircraft loadsheets directly within the skybook EFB.",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "Bytron Skybook",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTGxNcmpTODRkeDNzS0VYSUpiLWRtUThzejhQV3hYZHNBRGVmejIza1BBNXowOExZMlpmU092V1NwOXpiT2pJY2otOW54ai0xOUkwR1p3OXJjMlpEXzhFY1N2UjNnNWUxcGtZUE1NOWdiTjh3UzNUUHdJU0k0RFdTMWJTYkMycEJDc093bENJVi16MEhTWVZvY2ZQVDhQc0tVVzc2N25JU1BWbE0?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief_status": "pending",
+      "ai_classification_status": "pending"
     },
     {
       "id": "browser-a059d75c51c7",
