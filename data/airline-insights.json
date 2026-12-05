@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "Airtable Airline Customer Pipeline shared view",
-  "generated_at": "2026-12-04T06:27:14+00:00",
+  "generated_at": "2026-12-05T14:47:31+00:00",
   "source_record_count": 522,
   "unique_airline_count": 518,
   "entity_exclusion_version": 1,
@@ -68,7 +68,7 @@
     "fleet_known": 512,
     "fleet_outliers": 1,
     "eff_known": 166,
-    "eff_no_vendor": 36,
+    "eff_no_vendor": 37,
     "eff_systems": [
       {
         "name": "NavChina",
@@ -80,7 +80,7 @@
       },
       {
         "name": "In-house built",
-        "count": 21
+        "count": 22
       },
       {
         "name": "Navblue Mission+",
@@ -140,10 +140,6 @@
       },
       {
         "name": "S4A Smart Brief",
-        "count": 1
-      },
-      {
-        "name": "TopWing",
         "count": 1
       }
     ],
@@ -861,7 +857,7 @@
       "fleet_known": 47,
       "fleet_outliers": 0,
       "eff_known": 8,
-      "eff_no_vendor": 0,
+      "eff_no_vendor": 1,
       "eff_systems": [
         {
           "name": "IFS EFBOne",
@@ -876,6 +872,10 @@
           "count": 1
         },
         {
+          "name": "In-house built",
+          "count": 1
+        },
+        {
           "name": "Jeppesen Aviator",
           "count": 1
         },
@@ -885,10 +885,6 @@
         },
         {
           "name": "SITA Flight Folder",
-          "count": 1
-        },
-        {
-          "name": "TopWing",
           "count": 1
         }
       ],
@@ -1287,18 +1283,18 @@
       "fleet_sum": 322,
       "fleet_outliers": 0,
       "eff_known": 3,
-      "eff_no_vendor": 0,
+      "eff_no_vendor": 1,
       "eff_systems": [
         {
           "name": "Bytron Skybook",
           "count": 1
         },
         {
-          "name": "Navblue Mission+",
+          "name": "In-house built",
           "count": 1
         },
         {
-          "name": "TopWing",
+          "name": "Navblue Mission+",
           "count": 1
         }
       ],
@@ -7067,10 +7063,10 @@
       "fleet_known": 1,
       "fleet_outliers": 0,
       "eff_known": 1,
-      "eff_no_vendor": 0,
+      "eff_no_vendor": 1,
       "eff_systems": [
         {
-          "name": "TopWing",
+          "name": "In-house built",
           "count": 1
         }
       ],
@@ -9106,10 +9102,10 @@
       "fleet_sum": 222,
       "fleet_outliers": 0,
       "eff_known": 1,
-      "eff_no_vendor": 0,
+      "eff_no_vendor": 1,
       "eff_systems": [
         {
-          "name": "TopWing",
+          "name": "In-house built",
           "count": 1
         }
       ],
@@ -14749,7 +14745,7 @@
       "fleet_size": 222,
       "fleet_band": "Large · 151+",
       "eff_systems": [
-        "TopWing"
+        "In-house built"
       ],
       "planning_systems": []
     },

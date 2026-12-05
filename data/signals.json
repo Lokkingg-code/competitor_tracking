@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:29:36Z",
+  "generated_at": "2026-12-05T14:49:47Z",
   "lookback_days": 365,
   "source_mode": "seed_plus_capture",
   "competitors": [
@@ -12,6 +12,68 @@
     "Others"
   ],
   "signals": [
+    {
+      "id": "cap-1ec9236848ad",
+      "competitor": "Lufthansa Systems",
+      "date": "2026-12-04",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "low",
+      "severity": 2,
+      "confidence": 0.65,
+      "headline": "Over the past few days, I had the pleasure of leading another NetLine Plan Basic Training Academy at Lufthansa Systems.",
+      "summary": "✈️ Bringing airline professionals together through knowledge sharing. Over the past few days, I had the pleasure of leading another NetLine Plan Basic Training Academy at Lufthansa Systems.",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "adjacent",
+      "product": null,
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT21LSGNtUnhKUkZFYlYwYlB0RlZDV0xlSzFnVXlhLXhldmpja3U4MGhHWnd2dVlhZHZILTFYYjUzc2JGbGQ3V013bzRiaGNrZ0E2UnBubWE2eS1TVERFYmpBc1pOTmdNVkVhTG9LQS1ITXdJSGxXUGVBMXBIVG5nbkYxUG9weDloTDhRa2dfTzZjSTlqRmFGektmTGxJczVDMF9hS1M0UVk2NDFwVVQ0Nmw5RFdYZw?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-05T14:50:35+00:00",
+        "source_sha256": "820342bcd343e443819a1290d71e334489cb3493ef78802f05a963c5ecdc6404",
+        "evidence_scope": "captured_preview_only",
+        "title": "Lufthansa Systems conducts NetLine Plan Basic Training Academy sessions.",
+        "summary": "The post highlights the delivery of a NetLine Plan Basic Training Academy session at Lufthansa Systems. No concrete change to product capabilities or new customer contracts is established."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-05T14:53:27+00:00",
+        "source_sha256": "820342bcd343e443819a1290d71e334489cb3493ef78802f05a963c5ecdc6404",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.95,
+        "suggested_product_focus": "adjacent",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
     {
       "id": "browser-a72174de7cf5",
       "competitor": "Others",
@@ -671,8 +733,31 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
-      "ai_classification_status": "pending"
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-05T14:51:00+00:00",
+        "source_sha256": "16ea638393f3e2640417c05b96c2b65ee5b8e36d59078c1d4e9ba2b39e1d1e36",
+        "evidence_scope": "captured_preview_only",
+        "title": "Bytron Skybook promotes flight operations workflow streamlining via Skybook.",
+        "summary": "Bytron Skybook personnel are inviting engagement to discuss streamlining flight operations workflows using Skybook. No concrete product updates, new releases, or customer wins are established in the post."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-05T14:54:43+00:00",
+        "source_sha256": "16ea638393f3e2640417c05b96c2b65ee5b8e36d59078c1d4e9ba2b39e1d1e36",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
     },
     {
       "id": "browser-25aeb1fc58dd",
@@ -773,8 +858,31 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
-      "ai_classification_status": "pending"
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-05T14:51:44+00:00",
+        "source_sha256": "a0ffe90f25fe8bfb323ddc8bd46db37a8e0c38d22af07f2586a819c41ac034f1",
+        "evidence_scope": "captured_preview_only",
+        "title": "Bytron Skybook promotes aircraft loadsheet management workflows within its EFB.",
+        "summary": "Bytron Skybook describes capabilities for reviewing, comparing, signing, and distributing aircraft loadsheets directly within its EFB. No concrete change or new feature release is established by the text."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-05T14:55:57+00:00",
+        "source_sha256": "a0ffe90f25fe8bfb323ddc8bd46db37a8e0c38d22af07f2586a819c41ac034f1",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.8,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
     },
     {
       "id": "browser-a059d75c51c7",
@@ -2705,6 +2813,68 @@
         "is_ai_related": true,
         "ai_confidence": 1.0,
         "ai_evidence": "Launch AI Partnership",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "cap-e62126674d80",
+      "competitor": "Jeppesen",
+      "date": "2026-11-17",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "Exclusive: How ForeFlight Is Teaching AI to Think Like an Airline Operations Controller",
+      "summary": "Jeppesen reported a messaging shift update: Exclusive: How ForeFlight Is Teaching AI to Think Like an Airline Operations Controller. Open the linked source to verify details and assess impact for Cathay Technologies.",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "ForeFlight",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONTFEcHRQUXRldW55ZDM4TWlkazRWLVBkcWo5ZS1mUDI1UDhEdHhVQ1N0TGhEeklaWXVNSzVwSi04bzQwcXZaOS1JVkFGcE1KOXU2VVlMSFJoTFNrTURMWFNBZzJ1akl3MjM1VHdHS2g1aEQ2Ul9Ec082LU95MzhPRVphVVVtYU9icW1FWHNVc0hSanpoZU5GbTZmZlp6T1lrRjNHUVVQTnh2U1ZFRWtGdHhxY2Vabzg?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-05T14:52:42+00:00",
+        "source_sha256": "38cfa9030a383e8d7959838bd4a6a7869d29953b5026cdcb5319f918071d4a3e",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen promotes AI-driven airline operations controller messaging for ForeFlight.",
+        "summary": "Jeppesen's messaging focuses on how ForeFlight uses AI to simulate airline operations controller logic. No specific product release or concrete development is established by the text."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-05T14:56:25+00:00",
+        "source_sha256": "38cfa9030a383e8d7959838bd4a6a7869d29953b5026cdcb5319f918071d4a3e",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": true,
+        "ai_confidence": 1.0,
+        "ai_evidence": "Teaching AI to Think Like an Airline Operations Controller",
         "type_auto_applied": false,
         "focus_auto_applied": false
       }
@@ -4837,6 +5007,68 @@
         "evidence_scope": "captured_preview_only",
         "title": "Navblue to demonstrate integrated fleet operations at Europe Predictive Aircraft Maintenance in Dublin.",
         "summary": "Navblue's Skywise team will demonstrate integrated, data-driven fleet operations with Digital Alliance partners at the Europe Predictive Aircraft Maintenance event in Dublin on November 9-10. No concrete product release or contract is established."
+      }
+    },
+    {
+      "id": "cap-63f8106b8032",
+      "competitor": "Jeppesen",
+      "date": "2026-10-30",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "low",
+      "severity": 2,
+      "confidence": 0.65,
+      "headline": "Now, it's all electronic through our amazing EFB, FDPro..",
+      "summary": "Today, Jeppesen printed its last ever Airway Manual chart.. Now, it's all electronic through our amazing EFB, FDPro..",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "efb",
+      "product": null,
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY2Zla25YcmpjZFZtQ1pKSXZmcnNlVkZ6MC1kd0tfallVb0lFY1IyRG1WUFlOVUkwbkJZeEhjR2RZZnpWOG5uU2hNTDhUTERqNnRCTFdyaEk4N0FQVnRTcV95WGJhT25zcEs0bXZkQjUxc3dzTFZ3V0dpTlZxeHBBbTZOM1kyZ3RGM3VVYm1Eb3Y5NHVOTklGbEF4V19kQmNlbEJqREd4eXBQUkk2R2h3aGFYYWg5c1E1VXlnWmVndDZrWm9iVjhyNXNn?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-05T14:53:12+00:00",
+        "source_sha256": "71321841d5895f037d1de6d4d74d271bb3ecb0bc2f8b8ba16ec6d009b6e76a50",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen transitions to electronic airway manuals via FDPro EFB.",
+        "summary": "Jeppesen claims to have printed its final paper airway manual chart, moving toward fully electronic workflows. The company is promoting its FDPro electronic flight bag (EFB) as the medium for these electronic manuals."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-05T14:56:57+00:00",
+        "source_sha256": "71321841d5895f037d1de6d4d74d271bb3ecb0bc2f8b8ba16ec6d009b6e76a50",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.85,
+        "suggested_product_focus": "efb",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
       }
     },
     {
