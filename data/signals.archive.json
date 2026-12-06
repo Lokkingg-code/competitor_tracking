@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:49:47Z",
+  "generated_at": "2026-12-06T14:48:16Z",
   "lookback_days": 365,
   "source_mode": "seed_plus_capture",
   "competitors": [
@@ -15801,6 +15801,60 @@
       }
     },
     {
+      "id": "cap-07ffd0a454a5",
+      "competitor": "Lufthansa Systems",
+      "date": "2026-06-11",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "low",
+      "severity": 2,
+      "confidence": 0.65,
+      "headline": "Great session today at the #EFBUsersForum in Bucharest! Timo Seppälä (Finnair) and Andreas Medlhammer…",
+      "summary": "Great session today at the #EFBUsersForum in Bucharest! Timo Seppälä (Finnair) and Andreas Medlhammer (Lufthansa Systems) shared valuable insights on the evolution of EFB user interfaces — and what this means for real-world cockpit operations with a <font color",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "efb",
+      "product": null,
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVzF3TlhQWGRlN3VUQXdwZVVUUTZ4RUsxQXYyLV9mRnZNX3pQS1hEUnEwdEFwNkdCNVdjTWlsUXZuLUUxZ2RCRUJrMVE5Z3BpcGdldEVZTWZKSTFJVkZpanlKcVNYUk4tbVBSQlZvZmFFYVdDeHJBU3NPQ1RMenNKOTJsSG1jelBxSWVkcjBvbVg1NmtSMk5wUWZfR3JJWWhWbmdob0NxZ1hXTTBSWlRCT3hyRGlHNS1QY1E?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief_status": "pending",
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-06T14:49:38+00:00",
+        "source_sha256": "66cb6bce27563fbd14251ed28d549f1a106b11ef4017b3b8d9b0fc5f4c17ffd2",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "efb",
+        "focus_confidence": 0.9,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
       "id": "jep-2026-06-09-manage-my-efb",
       "competitor": "Jeppesen",
       "date": "2026-06-09",
@@ -16852,7 +16906,7 @@
       "competitor": "Jeppesen",
       "date": "2026-05-12",
       "date_is_estimated": false,
-      "type": "product_launch",
+      "type": "feature_change",
       "priority": "low",
       "severity": 2,
       "confidence": 0.65,
@@ -16860,7 +16914,7 @@
       "summary": "Jeppesen Dispatch v2026-2 introduces a new Management by Exception Dashboard in Grid View to help dispatch teams focus on what matters most. With one-click filtering for critical and warning flights, configurable flight cards, 24 or 48 hour vie",
       "source_channel": "linkedin",
       "source_origin": "google_news",
-      "product_focus": "adjacent",
+      "product_focus": "eff",
       "product": null,
       "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
       "segment": "Unknown",
@@ -16883,8 +16937,33 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
-      "ai_classification_status": "pending"
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-06T14:49:08+00:00",
+        "source_sha256": "0fa438444b671b9ab7850e165386ff0a03f5fc11c76e0b42d9c63d8348701ffe",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen releases Jeppesen Dispatch v2026-2 featuring a Management by Exception Dashboard in Grid View.",
+        "summary": "Jeppesen Dispatch v2026-2 introduces a Management by Exception Dashboard in Grid View. The update includes one-click filtering for critical and warning flights, configurable flight cards, and 24 or 48-hour views."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-06T14:50:10+00:00",
+        "source_sha256": "0fa438444b671b9ab7850e165386ff0a03f5fc11c76e0b42d9c63d8348701ffe",
+        "suggested_type": "feature_change",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "product_launch",
+        "type_auto_applied": true,
+        "original_product_focus": "adjacent",
+        "focus_auto_applied": true
+      }
     },
     {
       "id": "cap-55a116ce4cd2",
@@ -17529,7 +17608,7 @@
       "competitor": "Jeppesen",
       "date": "2026-04-23",
       "date_is_estimated": false,
-      "type": "product_launch",
+      "type": "messaging_shift",
       "priority": "high",
       "severity": 4,
       "confidence": 0.65,
@@ -17560,7 +17639,6 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_classification_status": "pending",
       "ai_brief": {
         "model": "gemma-4-26b-a4b-it",
         "brief_version": 1,
@@ -17569,6 +17647,23 @@
         "evidence_scope": "captured_preview_only",
         "title": "Jeppesen ForeFlight promotes Airport Moving Map solution and ground operations insights via FlightGlobal interview.",
         "summary": "Jeppesen ForeFlight representatives discussed ground operations challenges and the development of their Airport Moving Map solution in an interview with FlightGlobal. No concrete product releases or customer agreements are established in the text."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-06T14:50:52+00:00",
+        "source_sha256": "64a3a53a57ef582547cdaec4dbd529944286784afafcb3613635fa89a2154350",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "product_launch",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
       }
     },
     {
@@ -17617,7 +17712,22 @@
         "title": "Navblue secures JetBlue agreement for Skywise Fleet Performance+ across A320 and A220 fleets.",
         "summary": "JetBlue is deploying Skywise Fleet Performance+ across its A320 and A220 fleets. The deployment includes predictive maintenance and fleet performance analytics and is one of the first major agreements following the Skywise subsidiary launch."
       },
-      "ai_classification_status": "pending"
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-06T14:51:18+00:00",
+        "source_sha256": "3da9e1a66d038ea2461cce37bebac809e07b3d53dd9ff74c3b1a520fc0e9126f",
+        "suggested_type": "customer_win",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "adjacent",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
     },
     {
       "id": "cap-eddee0a3d110",
