@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:48:16Z",
+  "generated_at": "2026-12-07T17:43:35Z",
   "lookback_days": 365,
   "source_mode": "seed_plus_capture",
   "competitors": [
@@ -823,6 +823,68 @@
       }
     },
     {
+      "id": "cap-a724822db56b",
+      "competitor": "Aviobook",
+      "date": "2026-12-01",
+      "date_is_estimated": false,
+      "type": "partnership",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "We're proud to welcome a new partner to our aFuel network: Modern EFB AvioBook…",
+      "summary": "We're proud to welcome a new partner to our aFuel network: Modern EFB AvioBook will integrate aFuel allowing pilots using AvioBook to fuel digitally without changing their known workflows and procedures. 💪 “We are very pleased with the partnership a",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "AvioBook",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS1BvYXV0cFozLXVWWnB3NUxOUGNDMXBERnJSMEFqODBhaEE1NlAzdFo1VXZmUlZFRjd6YkVRVnVWeUJtR3F1Und6UklacWdkZzVzbW5ZdEJlWUFNVzNiQzZBd2hadGdpdVYtY2JsVWphOURmSzlqanJmU1JKU1lHRmdWSU85SEV3RFhEMi1oV2JqWkY4Y1BxWmRMQ1ZvNXhVTVdKb2s2bWxRT2ZlN3VDMjBJN1laRlAzcERHOUd3SmpONVJUQ0Z4NTJZRnFVUQ?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-07T17:44:29+00:00",
+        "source_sha256": "ceb4ab12dc448770ffb830c9a827737ec9726f12a3872d8bd0e63872b8f152f5",
+        "evidence_scope": "captured_preview_only",
+        "title": "Aviobook integrates aFuel with Modern EFB to enable digital fueling.",
+        "summary": "Aviobook is integrating its Modern EFB with the aFuel network. This integration is intended to allow pilots to perform digital fueling operations without changing their existing workflows and procedures."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-07T17:45:41+00:00",
+        "source_sha256": "ceb4ab12dc448770ffb830c9a827737ec9726f12a3872d8bd0e63872b8f152f5",
+        "suggested_type": "partnership",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
       "id": "cap-e66de1d6f079",
       "competitor": "Bytron Skybook",
       "date": "2026-11-30",
@@ -1380,6 +1442,69 @@
         "ai_confidence": 1.0,
         "ai_evidence": "",
         "original_type": "customer_win",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "cap-24736e260b31",
+      "competitor": "Jeppesen",
+      "date": "2026-11-23",
+      "date_is_estimated": false,
+      "type": "partnership",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "Jeppesen ForeFlight and Archer announced last week that they're working on AI that transcribes ATC calls in real time inside the EFB.",
+      "summary": "An app that writes down ATC for you. Jeppesen ForeFlight and Archer announced last week that they're working on AI that transcribes ATC calls in real time inside the EFB.",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "ForeFlight",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZTk5aGRMbVpqZUZzamV1a3lSWno2U282MXo5dW9LNTREdkdsM1NWaGJ0a1NKQXBKeENZVWpoS2x1MlJWQm9IQXFwN2dSSVZkWDNBUzh6TVRpN0trdXdpUzFINEpCZTJKR2F3RElHOXVRS0dhOHlJVHZaQ1pRUkl6X0h5eUVKSUdXa0ttTzBFRWJ6dFhfbTZVZWloR2hGS21IZDFSMWJFY2Y?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-07T17:44:56+00:00",
+        "source_sha256": "80fa6cf51e6ba68dbf0a8217ea00bf30ab23c01ea7bb7537c7fc4985b07f51b9",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen and Archer develop AI for real-time ATC call transcription within the ForeFlight EFB.",
+        "summary": "Jeppesen and Archer announced they are developing AI technology to provide real-time transcription of ATC calls directly within the ForeFlight EFB."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-07T17:46:20+00:00",
+        "source_sha256": "80fa6cf51e6ba68dbf0a8217ea00bf30ab23c01ea7bb7537c7fc4985b07f51b9",
+        "suggested_type": "partnership",
+        "type_confidence": 0.8,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": true,
+        "ai_confidence": 1.0,
+        "ai_evidence": "AI that transcribes ATC calls in real time",
+        "original_type": "messaging_shift",
         "type_auto_applied": true,
         "focus_auto_applied": false
       }
@@ -15836,7 +15961,6 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
       "ai_classification": {
         "classification_version": 1,
         "model": "gemma-4-26b-a4b-it",
@@ -15852,6 +15976,15 @@
         "ai_evidence": "",
         "type_auto_applied": false,
         "focus_auto_applied": false
+      },
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-07T17:45:22+00:00",
+        "source_sha256": "66cb6bce27563fbd14251ed28d549f1a106b11ef4017b3b8d9b0fc5f4c17ffd2",
+        "evidence_scope": "captured_preview_only",
+        "title": "Lufthansa Systems representative discusses EFB user interface evolution at EFB Users Forum.",
+        "summary": "Lufthansa Systems shared insights regarding the evolution of Electronic Flight Bag (EFB) user interfaces and cockpit operations during a session at the EFB Users Forum in Bucharest. No new product releases or contract developments were announced."
       }
     },
     {
@@ -16907,8 +17040,8 @@
       "date": "2026-05-12",
       "date_is_estimated": false,
       "type": "feature_change",
-      "priority": "low",
-      "severity": 2,
+      "priority": "medium",
+      "severity": 3,
       "confidence": 0.65,
       "headline": "Jeppesen Dispatch v2026-2 introduces a new Management by Exception Dashboard in Grid View to help dispatch teams focus on what matters most.",
       "summary": "Jeppesen Dispatch v2026-2 introduces a new Management by Exception Dashboard in Grid View to help dispatch teams focus on what matters most. With one-click filtering for critical and warning flights, configurable flight cards, 24 or 48 hour vie",

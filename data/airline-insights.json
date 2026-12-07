@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "Airtable Airline Customer Pipeline shared view",
-  "generated_at": "2026-12-06T14:46:31+00:00",
+  "generated_at": "2026-12-07T17:41:01+00:00",
   "source_record_count": 522,
   "unique_airline_count": 518,
   "entity_exclusion_version": 1,
@@ -68,18 +68,18 @@
     "fleet_known": 512,
     "fleet_outliers": 1,
     "eff_known": 166,
-    "eff_no_vendor": 37,
+    "eff_no_vendor": 38,
     "eff_systems": [
       {
         "name": "NavChina",
         "count": 38
       },
       {
-        "name": "AvioBook",
-        "count": 22
+        "name": "In-house built",
+        "count": 23
       },
       {
-        "name": "In-house built",
+        "name": "AvioBook",
         "count": 22
       },
       {
@@ -104,7 +104,7 @@
       },
       {
         "name": "Flightman",
-        "count": 6
+        "count": 5
       },
       {
         "name": "Lido mBriefing",
@@ -515,27 +515,23 @@
       "fleet_known": 58,
       "fleet_outliers": 0,
       "eff_known": 16,
-      "eff_no_vendor": 4,
+      "eff_no_vendor": 5,
       "eff_systems": [
         {
           "name": "AvioBook",
           "count": 5
         },
         {
+          "name": "In-house built",
+          "count": 3
+        },
+        {
           "name": "Navblue Mission+",
           "count": 3
         },
         {
-          "name": "In-house built",
-          "count": 2
-        },
-        {
           "name": "Paper",
           "count": 2
-        },
-        {
-          "name": "Flightman",
-          "count": 1
         },
         {
           "name": "Flightview",
@@ -1246,7 +1242,7 @@
       "fleet_sum": 697,
       "fleet_outliers": 0,
       "eff_known": 5,
-      "eff_no_vendor": 0,
+      "eff_no_vendor": 1,
       "eff_systems": [
         {
           "name": "Navblue Mission+",
@@ -1257,7 +1253,7 @@
           "count": 1
         },
         {
-          "name": "Flightman",
+          "name": "In-house built",
           "count": 1
         },
         {
@@ -6244,10 +6240,10 @@
       "fleet_known": 5,
       "fleet_outliers": 0,
       "eff_known": 1,
-      "eff_no_vendor": 0,
+      "eff_no_vendor": 1,
       "eff_systems": [
         {
-          "name": "Flightman",
+          "name": "In-house built",
           "count": 1
         }
       ],
@@ -8119,10 +8115,10 @@
       "fleet_sum": 200,
       "fleet_outliers": 0,
       "eff_known": 1,
-      "eff_no_vendor": 0,
+      "eff_no_vendor": 1,
       "eff_systems": [
         {
-          "name": "Flightman",
+          "name": "In-house built",
           "count": 1
         }
       ],
@@ -19820,7 +19816,7 @@
       "fleet_size": 125,
       "fleet_band": "Medium · 51–150",
       "eff_systems": [
-        "Flightman"
+        "In-house built"
       ],
       "planning_systems": []
     },
