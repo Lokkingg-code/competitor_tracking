@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:43:35Z",
+  "generated_at": "2026-12-08T17:20:21Z",
   "lookback_days": 365,
   "source_mode": "seed_plus_capture",
   "competitors": [
@@ -12,6 +12,131 @@
     "Others"
   ],
   "signals": [
+    {
+      "id": "cap-df0c774ef9d4",
+      "competitor": "Jeppesen",
+      "date": "2026-12-08",
+      "date_is_estimated": false,
+      "type": "product_launch",
+      "priority": "high",
+      "severity": 4,
+      "confidence": 0.8,
+      "headline": "Jeppesen Foreflight Launches Crew Tracking Optimizer To Accelerate And Improve Airline Disruption Recovery",
+      "summary": "AUSTIN, Texas — December 8, 2026 — Jeppesen ForeFlight today announced Jeppesen Crew Tracking Optimizer, a new add-on to Jeppesen Crew Tracking that helps airline Operations Control Centers (OCCs) recover faster and smarter from crew disruptions.",
+      "source_channel": "press_release",
+      "source_origin": "official_site",
+      "product_focus": "eff",
+      "product": "ForeFlight",
+      "why_it_matters": "Direct press release — higher confidence source for competitor product and customer moves.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Jeppesen ForeFlight Newsroom",
+          "url": "https://www.jeppesenforeflight.com/news/jeppesen-foreflight-launches-crew-tracking-optimizer-to-accelerate-and-improve-airline-disruption-recovery"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "press_release",
+        "press_release"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-08T17:20:40+00:00",
+        "source_sha256": "9b1f118f1e1296d6346cd4c578a4c904aa3bd0f92e5c55b8dededd2365e95a92",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen launches Crew Tracking Optimizer add-on for ForeFlight Crew Tracking.",
+        "summary": "Jeppesen announced the Crew Tracking Optimizer, a new add-on to Jeppesen Crew Tracking. The tool is designed to help airline Operations Control Centers (OCCs) recover from crew disruptions."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-08T17:22:55+00:00",
+        "source_sha256": "9b1f118f1e1296d6346cd4c578a4c904aa3bd0f92e5c55b8dededd2365e95a92",
+        "suggested_type": "product_launch",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "browser-f3e0010b0b23",
+      "competitor": "Others",
+      "date": "2026-12-07",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "low",
+      "severity": 2,
+      "confidence": 0.65,
+      "headline": "Which revision is actually on board?",
+      "summary": "- All manuals in one digital library: OM-A, OM-B, MEL, SOPs, company forms - Find the right page in seconds, even offline - New revisions reach every device in the fleet, so every crew works with the same version - Changes are highlighted, and crews confirm with one tap that they've read them Less searching, less paperwork, and more confidence that everyone is on the same page. #Talora #E -Documentation #EFB…",
+      "source_channel": "linkedin",
+      "source_origin": "linkedin",
+      "product_focus": "efb",
+      "product": null,
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Bright Data collector",
+          "url": "https://www.linkedin.com/posts/talora-efb_talora-e-efb-activity-7535633239076528131-vKXi"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "brightdata_linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-08T17:21:09+00:00",
+        "source_sha256": "8dfd5ad47dec80ba35361d8bdb5ca87b59faddb9c1ba113f7ac80ef83601c188",
+        "evidence_scope": "captured_preview_only",
+        "title": "Talora promotes E-documentation and EFB digital library features.",
+        "summary": "Talora promotes its E-documentation and EFB capabilities, highlighting features such as unified digital libraries for manuals, offline access, and synchronized revision updates. No concrete product launch or customer win is established."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-08T17:23:37+00:00",
+        "source_sha256": "8dfd5ad47dec80ba35361d8bdb5ca87b59faddb9c1ba113f7ac80ef83601c188",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.8,
+        "suggested_product_focus": "efb",
+        "focus_confidence": 0.9,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "product_launch",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
+    },
     {
       "id": "cap-1ec9236848ad",
       "competitor": "Lufthansa Systems",
@@ -13261,6 +13386,61 @@
       }
     },
     {
+      "id": "cap-daabf9ec0f5e",
+      "competitor": "Jeppesen",
+      "date": "2026-08-11",
+      "date_is_estimated": false,
+      "type": "feature_change",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "At AirVenture 2026 we launched mobile clearance delivery in close collaboration with the FAA.",
+      "summary": "At AirVenture 2026 we launched mobile clearance delivery in close collaboration with the FAA. Pilots can now request and receive IFR clearances digitally within ForeFlight, all with one new button.",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "ForeFlight",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdnFwa0cweDhYRjQtVTdjenJ6eEdTM2lMODN5cXE0QlRPT0djTlgyOGhnSDMtb3M5Yng4TjUxZU82cG84ZW9SQVEyZUZUNjNER1VvNklkMnFTR2kycmpmUUxIX09tcGNIeGFydnBGYnFsUVFDdndvdVB0cVdoTTdVdU5wU1VxLVdiVTJ4ejZ6SzRGWnFHcDdGSnpXTENQTXZuVWc?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief_status": "pending",
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-08T17:24:01+00:00",
+        "source_sha256": "82d9aedf82f1b41878750e42390d93dca7dd9a8334bf49a5e8e1a01dd52481b2",
+        "suggested_type": "feature_change",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "partnership",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
+    },
+    {
       "id": "browser-4581508f82ef",
       "competitor": "Lufthansa Systems",
       "date": "2026-08-10",
@@ -17694,7 +17874,7 @@
       "competitor": "Jeppesen",
       "date": "2026-04-23",
       "date_is_estimated": false,
-      "type": "messaging_shift",
+      "type": "partnership",
       "priority": "medium",
       "severity": 3,
       "confidence": 0.6000000000000001,
@@ -17734,7 +17914,23 @@
         "title": "Jeppesen forms alliance with Tecnam for ForeFlight.",
         "summary": "Jeppesen announced an alliance with Tecnam involving its ForeFlight product. The provided text does not specify the technical or operational details of the partnership."
       },
-      "ai_classification_status": "pending"
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-08T17:25:09+00:00",
+        "source_sha256": "3e2d5d7cd3718e7c8c039989638700752096a1591be154ba5bf07c5f9001cb8c",
+        "suggested_type": "partnership",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "messaging_shift",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
     },
     {
       "id": "cap-bb70a5f5096c",
@@ -17907,7 +18103,22 @@
         "title": "Navblue secures JetBlue agreement for Skywise Fleet Performance+ solution.",
         "summary": "JetBlue has signed for the Skywise Fleet Performance+ solution."
       },
-      "ai_classification_status": "pending"
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-08T17:26:21+00:00",
+        "source_sha256": "7e56fbcd0d522cd1ae7437dc1788c6b0b5ac85126fc637dadc46f4489e1fa45f",
+        "suggested_type": "customer_win",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "adjacent",
+        "focus_confidence": 0.9,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
     },
     {
       "id": "cap-37ecd9326b06",

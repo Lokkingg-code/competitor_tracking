@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T17:43:34Z",
-  "raw_capture_at": "2026-12-07T17:40:44.228279+00:00",
+  "generated_at": "2026-12-08T17:20:21Z",
+  "raw_capture_at": "2026-12-08T17:18:12.424104+00:00",
   "status": "healthy",
   "required_public_sources": [
     {
@@ -33,9 +33,9 @@
   ],
   "manual_linkedin": {
     "mode": "brightdata_api",
-    "captured_at": "2026-12-07T17:41:01.163189Z",
-    "captured_items": 0,
-    "status": "attention_needed"
+    "captured_at": "2026-12-08T17:18:21.446008Z",
+    "captured_items": 2,
+    "status": "available"
   },
   "failures": []
 }
