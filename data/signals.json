@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:20:21Z",
+  "generated_at": "2026-12-09T19:34:06Z",
   "lookback_days": 365,
   "source_mode": "seed_plus_capture",
   "competitors": [
@@ -12,6 +12,131 @@
     "Others"
   ],
   "signals": [
+    {
+      "id": "cap-322719749c15",
+      "competitor": "Jeppesen",
+      "date": "2026-12-09",
+      "date_is_estimated": false,
+      "type": "product_launch",
+      "priority": "high",
+      "severity": 4,
+      "confidence": 0.6000000000000001,
+      "headline": "Jeppesen ForeFlight Launches Crew Tracking Optimizer to Automate Airline Crew Disruption Recovery",
+      "summary": "Jeppesen reported a product launch update: Jeppesen ForeFlight Launches Crew Tracking Optimizer to Automate Airline Crew Disruption Recovery. Open the linked source to verify details and assess impact for Cathay Technologies.",
+      "source_channel": "rss",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "ForeFlight",
+      "why_it_matters": "Auto-captured signal — verify source and enrich into a battlecard before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXbUdETG0xeldwQmRjLWtUMmc5OXVncGFyX3B4bXBBa1hXNHVVZUhlX21HQUNPUW9ackd3by1VbUZBaWttOWFUbnh0UnFZNXRieS1XWklWaG5PZU1nV0dkekhQbkZLdkg1LXpoSmdZME5uSHc?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "google_news",
+        "rss"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-09T19:34:22+00:00",
+        "source_sha256": "89570a92c8c1cab00850802350f198835d3eb4c5e38cd7fa0b9962090ca0584c",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen launches Crew Tracking Optimizer for ForeFlight to automate airline crew disruption recovery.",
+        "summary": "Jeppesen has launched the Crew Tracking Optimizer for its ForeFlight product. The tool is designed to automate airline crew disruption recovery."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-09T19:36:50+00:00",
+        "source_sha256": "89570a92c8c1cab00850802350f198835d3eb4c5e38cd7fa0b9962090ca0584c",
+        "suggested_type": "product_launch",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": "eff_competitor_watchlist",
+        "model_suggested_product_focus": "adjacent",
+        "is_ai_related": false,
+        "ai_confidence": 0.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "cap-305f232bd987",
+      "competitor": "Bytron Skybook",
+      "date": "2026-12-09",
+      "date_is_estimated": false,
+      "type": "feature_change",
+      "priority": "high",
+      "severity": 4,
+      "confidence": 0.8,
+      "headline": "skybook 1.53.0 Release Notes | Bytron Aviation Systems",
+      "summary": "Discover the latest skybook updates, including OTP dashboard customisation, Record Vault improvements, EFB fuel density settings, Device Sync enhancements and new functionality.",
+      "source_channel": "press_release",
+      "source_origin": "press_release",
+      "product_focus": "eff",
+      "product": "Bytron Skybook",
+      "why_it_matters": "Direct press release — higher confidence source for competitor product and customer moves.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Bytron Release Notes",
+          "url": "https://www.bytron.aero/release-notes/skybook-1530-release-notes"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "press_release",
+        "press_release"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-09T19:34:41+00:00",
+        "source_sha256": "828f2154d5ea5176407b92e3df61f218e05e8e7c4d08f995272adb45b9846d8e",
+        "evidence_scope": "captured_preview_only",
+        "title": "Bytron Aviation Systems releases skybook 1.53.0 update featuring OTP dashboard customization and EFB fuel density settings.",
+        "summary": "The skybook 1.53.0 release introduces OTP dashboard customization, Record Vault improvements, and EFB fuel density settings. The update also includes Device Sync enhancements and unspecified new functionality."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-09T19:37:07+00:00",
+        "source_sha256": "828f2154d5ea5176407b92e3df61f218e05e8e7c4d08f995272adb45b9846d8e",
+        "suggested_type": "feature_change",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
     {
       "id": "cap-df0c774ef9d4",
       "competitor": "Jeppesen",
@@ -73,6 +198,234 @@
         "type_auto_applied": false,
         "focus_auto_applied": false
       }
+    },
+    {
+      "id": "cap-5e789ede108f",
+      "competitor": "Jeppesen",
+      "date": "2026-12-08",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.6000000000000001,
+      "headline": "Jeppesen ForeFlight Adds Optimized Crew Tracking Solution",
+      "summary": "Jeppesen reported a messaging shift update: Jeppesen ForeFlight Adds Optimized Crew Tracking Solution. Open the linked source to verify details and assess impact for Cathay Technologies.",
+      "source_channel": "rss",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "ForeFlight",
+      "why_it_matters": "Auto-captured signal — verify source and enrich into a battlecard before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9nU3hGV2lMVlViaTQzRGFrWDdheWsybjN3bUttdE1PYlVnWUFnekp0NGJycVl5Yi1Ta3FNRFpVcUtEazRMQXY4Y0JBd2ZJb0JOVW9IWmtSSU8wNjlMSUtma2QwWUowdWVlQ3lhZlRtOE14UzFCa0swazB3?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "google_news",
+        "rss"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-09T19:35:02+00:00",
+        "source_sha256": "a3d66fd1b385984ad103c348d2824ed3c0309c3ba6cb9122d47fa77f52a5dc39",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen adds Optimized Crew Tracking Solution to ForeFlight.",
+        "summary": "Jeppesen has added an optimized crew tracking solution to its ForeFlight product. The provided text does not contain specific functional details or deployment information regarding the update."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-09T19:37:55+00:00",
+        "source_sha256": "a3d66fd1b385984ad103c348d2824ed3c0309c3ba6cb9122d47fa77f52a5dc39",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.7,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": "eff_competitor_watchlist",
+        "model_suggested_product_focus": "adjacent",
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "cap-8f4be32d45d0",
+      "competitor": "Jeppesen",
+      "date": "2026-12-08",
+      "date_is_estimated": false,
+      "type": "product_launch",
+      "priority": "low",
+      "severity": 2,
+      "confidence": 0.6000000000000001,
+      "headline": "Jeppesen Launches Crew Tracking Optimizer for Airlines",
+      "summary": "Jeppesen reported a product launch update: Jeppesen Launches Crew Tracking Optimizer for Airlines. Open the linked source to verify details and assess impact for Cathay Technologies.",
+      "source_channel": "rss",
+      "source_origin": "google_news",
+      "product_focus": "adjacent",
+      "product": null,
+      "why_it_matters": "Auto-captured signal — verify source and enrich into a battlecard before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSGgtb0hxcXVzWUJSTHB4bkpSV1pUVF9vdk9oNUJ6a1BhZ2JLaGN5R09KdWVTdzZyQXM0TEVYLUZSMzBjTzBFZEFMdnZOZFJ0M00xY04zdU12R3NsQUNHYTdwZXZZeEwxSUdmZDZnb01qYWJ1WUZISWhZdU5uQU82TnFkLWU?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "google_news",
+        "rss"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-09T19:35:29+00:00",
+        "source_sha256": "d90f909892de2361e82ec9927cbfd5d2a952c8ce9605caf1c81d9fcb50584a0c",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen launches Crew Tracking Optimizer for airlines.",
+        "summary": "Jeppesen has announced the launch of its Crew Tracking Optimizer for airlines. The provided text does not include specific customer details or deployment specifics."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-09T19:38:17+00:00",
+        "source_sha256": "d90f909892de2361e82ec9927cbfd5d2a952c8ce9605caf1c81d9fcb50584a0c",
+        "suggested_type": "product_launch",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "adjacent",
+        "focus_confidence": 0.9,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "original_product_focus": "other",
+        "focus_auto_applied": true
+      }
+    },
+    {
+      "id": "browser-703f79e06e32",
+      "competitor": "Bytron Skybook",
+      "date": "2026-12-08",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "Your chance to see what's new & upcoming with skybook...",
+      "summary": "🫨 Join us as we explore integrated EFB, EFF, flight dispatch and post-flight analytics, showcasing how connected data workflows and applications can support more efficient airline operations. https://lnkd.in/ezufPReV Nicola , Adam , Jesper , David",
+      "source_channel": "linkedin",
+      "source_origin": "linkedin",
+      "product_focus": "eff",
+      "product": "Bytron Skybook",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Bright Data collector",
+          "url": "https://www.linkedin.com/posts/bytron_your-chance-to-see-whats-new-upcoming-activity-7535999810634579968-XwqC"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "brightdata_linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-09T19:35:49+00:00",
+        "source_sha256": "b96d1b75d73d6beba33d69b98d168707c47cac57a83e391d5b3f546ed2ebd77b",
+        "evidence_scope": "captured_preview_only",
+        "title": "Bytron Skybook promotes integrated EFB, EFF, flight dispatch, and post-flight analytics workflows.",
+        "summary": "Bytron Skybook is promoting upcoming features and integrated data workflows, including EFB, EFF, flight dispatch, and post-flight analytics. No concrete product release or customer deployment is established."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-09T19:38:37+00:00",
+        "source_sha256": "b96d1b75d73d6beba33d69b98d168707c47cac57a83e391d5b3f546ed2ebd77b",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "partnership",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "browser-47b173298158",
+      "competitor": "Aviobook",
+      "date": "2026-12-08",
+      "date_is_estimated": false,
+      "type": "partnership",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "Status update: back from London, inbox full, coffee strong ☕.",
+      "summary": "In the new Q4 2026 issue of Aircraft IT Operations, Robyn Logan, Manager Flight Operations Services at Virgin Australia , explains how the airline built on its existing EFB to give crews: 🔹 The OFP, gate assignment, delays and crew information in a single view 🔹 Weight & balance loadsheets integrated directly from load control 🔹 Live updates when information changes, with no need to reprint 🔹 A notes feature that…",
+      "source_channel": "linkedin",
+      "source_origin": "linkedin",
+      "product_focus": "eff",
+      "product": "AvioBook",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Bright Data collector",
+          "url": "https://www.linkedin.com/posts/aviovision-nv_aviobook-thales-virginaustralia-activity-7536041786109181952-hjSv"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "brightdata_linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief_status": "pending",
+      "ai_classification_status": "pending"
     },
     {
       "id": "browser-f3e0010b0b23",
@@ -1070,6 +1423,45 @@
         "type_auto_applied": false,
         "focus_auto_applied": false
       }
+    },
+    {
+      "id": "cap-4c9502f17f17",
+      "competitor": "Jeppesen",
+      "date": "2026-11-28",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "I'm thrilled to share that I've joined Jeppesen ForeFlight as SVP of Product Operations.",
+      "summary": "Well, here it is! I'm thrilled to share that I've joined Jeppesen ForeFlight as SVP of Product Operations.",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "ForeFlight",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY2llU216TmtJNElFR2pqNnotMTVQRzZ6cmZwVFdJZTM4SDNndThDQ3JyT2ZYRnBLUWxGbl9nZjRkTWFaaEtTSGZTMU9yRmNRdExWdWdodnlUdEdldGs3OURVSXpKc3Y4c3VDNnNtYWhjbWo1MEZRRXB2MnZOVllMdEVTLTRZbGh5ZzBMWVhYYnR5U3ZOYW8xbmhyTXhjM2N2VmNaY3p3THdNdjBhdTVfME5uTkk2c1VVWmMtZk5DQS01WXZQOVE?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief_status": "pending",
+      "ai_classification_status": "pending"
     },
     {
       "id": "browser-a059d75c51c7",
@@ -3128,6 +3520,45 @@
         "type_auto_applied": false,
         "focus_auto_applied": false
       }
+    },
+    {
+      "id": "cap-63270f76b447",
+      "competitor": "Jeppesen",
+      "date": "2026-11-17",
+      "date_is_estimated": false,
+      "type": "partnership",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.6000000000000001,
+      "headline": "Archer, ForeFlight Partner On AI-Based ATC Transcription",
+      "summary": "Jeppesen reported a partnership update: Archer, ForeFlight Partner On AI-Based ATC Transcription. Open the linked source to verify details and assess impact for Cathay Technologies.",
+      "source_channel": "rss",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "ForeFlight",
+      "why_it_matters": "Auto-captured signal — verify source and enrich into a battlecard before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaWNhcnpNTDhwRFFXMmNDRTB6NDh6Q0thSjdwUUxKSzBDRWE2eldlYnlON3VsMUVMLTlGZmtWYzVyU0lMZFVMZFZINnU0RE9tc24zSFdtcERGSkdycXN2b1NrdHpLbFhhdWUwdjlWdXFNU295UHBPUGVHdWlxT1ppRXlBanlqZmE0cU9EOHZXRmlPcTMyRXpwRE43RkdFY3ZVNnRvTVFxRHJvbnZMUUE?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "google_news",
+        "rss"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief_status": "pending",
+      "ai_classification_status": "pending"
     },
     {
       "id": "browser-fb0b5200ec10",
@@ -15219,6 +15650,45 @@
         "type_auto_applied": false,
         "focus_auto_applied": false
       }
+    },
+    {
+      "id": "cap-1fcb80774efe",
+      "competitor": "Jeppesen",
+      "date": "2026-07-13",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.6000000000000001,
+      "headline": "Jeppesen ForeFlight Simplifies Flight Planning With AI-Powered ClearNOTAMs App",
+      "summary": "Jeppesen reported a messaging shift update: Jeppesen ForeFlight Simplifies Flight Planning With AI-Powered ClearNOTAMs App. Open the linked source to verify details and assess impact for Cathay Technologies.",
+      "source_channel": "rss",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "ForeFlight",
+      "why_it_matters": "Auto-captured signal — verify source and enrich into a battlecard before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNXy1VanlJTXF6Z19sS0hOVUtvNHlBZVl1cHc4Vmx3V1hFZFFrajkzaXBNeks5YmVWSnYyRlR1Rk9MNGdtU29OU05ZMkJBMnlMbzJPajA0NHNibDJoODJsTnZQSXZjRTZuN1l6V1YyaGhQeENSRy1VQ0xvR2J6X2xUS0Y1NE53UWJadlczb2xoNHVtOXBnV0xEOHk0TG1fQ00xS3k5SDAwOFk?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "google_news",
+        "rss"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief_status": "pending",
+      "ai_classification_status": "pending"
     },
     {
       "id": "cap-947d694bcacb",
