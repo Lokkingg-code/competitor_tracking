@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:34:06Z",
+  "generated_at": "2026-12-10T21:33:09Z",
   "lookback_days": 365,
   "source_mode": "seed_plus_capture",
   "competitors": [
@@ -393,7 +393,7 @@
       "competitor": "Aviobook",
       "date": "2026-12-08",
       "date_is_estimated": false,
-      "type": "partnership",
+      "type": "messaging_shift",
       "priority": "medium",
       "severity": 3,
       "confidence": 0.65,
@@ -424,8 +424,32 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
-      "ai_classification_status": "pending"
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-10T21:33:59+00:00",
+        "source_sha256": "0977186f0dd10247025e0157592e69b40694b05924a92bd3571a1ebee89689a7",
+        "evidence_scope": "captured_preview_only",
+        "title": "Virgin Australia utilizes enhanced Aviobook EFB features for flight operations.",
+        "summary": "An article in Aircraft IT Operations describes how Virgin Australia enhanced its existing EFB to provide crews with integrated weight and balance loadsheets, live information updates, and a single view for OFP, gate assignments, and crew information."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-10T21:35:40+00:00",
+        "source_sha256": "0977186f0dd10247025e0157592e69b40694b05924a92bd3571a1ebee89689a7",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "partnership",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
     },
     {
       "id": "browser-f3e0010b0b23",
@@ -487,6 +511,68 @@
         "ai_evidence": "",
         "original_type": "product_launch",
         "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "cap-b530b70fcd70",
+      "competitor": "Jeppesen",
+      "date": "2026-12-06",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "https://lnkd.in/eV2nTwgn #AviateAR #EFB #FlightPlanning",
+      "summary": "Bret Koebbe walks through how to actually use ForeFlight on every flight - not just for planning, but for real cockpit workflow. https://lnkd.in/eV2nTwgn #AviateAR #EFB #FlightPlanning LinkedIn</",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "ForeFlight",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeGdTc2JYQ19VUWJaQnYyUzNZQWFpbHNRdEh0Tjg3dXYwLWFXd0s1WkphLWc1YWJOWk05bDFkSkVNVk85dktBX1hqLWdJVTN4c3hWOG4wQnprZVVacmN2cHVybXRteWlvYkV1R2U5b0lkNU5xUmtFR1I0a21OQjFMd0kzUGNKODVWZnU4bnZ0LWJmTFlYV0NRYVVkTVRSS29uOEhzYw?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-10T21:34:19+00:00",
+        "source_sha256": "2b80cbdf267bb2023c74f0ab054c3faf9c91f2134f2cc753e0322904ff7409df",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen promotes ForeFlight cockpit workflow usage.",
+        "summary": "Bret Koebbe demonstrates ForeFlight usage for cockpit workflows beyond flight planning. The content is promotional messaging; no concrete product development or contract changes are established."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-10T21:36:04+00:00",
+        "source_sha256": "2b80cbdf267bb2023c74f0ab054c3faf9c91f2134f2cc753e0322904ff7409df",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
         "focus_auto_applied": false
       }
     },
@@ -730,6 +816,68 @@
         "type_confidence": 0.9,
         "suggested_product_focus": "eff",
         "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "cap-98bdd4af48a8",
+      "competitor": "Aviobook",
+      "date": "2026-12-03",
+      "date_is_estimated": false,
+      "type": "partnership",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "Day 2 at the Aircraft IT Flight Ops Conference in London... and exciting partnership…",
+      "summary": "Day 2 at the Aircraft IT Flight Ops Conference in London... 🎉 We're proud to partner with Information Design to integrate aFuel into AvioBook, bringing digital fueling directly into the workflows pilots already know and trust.",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "AvioBook",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQakZOa21zN09wTjc5eHpaOFhycVF1aDQ5LXlUbEI3b2xHQXF3OGhDN1FpTS1ZTlpHMW8zVS0tSEw0TExKUmF1MnRvdTJrS241Q1JwR1g1X2Y3cGxGSXpDZUJrR1pyakFHS25uR0VtRFNyYTdVUXVnWnlZaHVDZzloWFlKZjhzSmJTc3pfR1h0ZGVMbW0yOEM3MEMwRkI1d2czVnRuc2lGMlE?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-10T21:34:35+00:00",
+        "source_sha256": "56d69cbf481de384f16c3a95bb0f124080284902359bdd8f2f07a4ee4857649d",
+        "evidence_scope": "captured_preview_only",
+        "title": "AvioBook partners with Information Design to integrate aFuel into AvioBook workflows.",
+        "summary": "AvioBook has partnered with Information Design to integrate aFuel into its platform. This integration incorporates digital fueling capabilities directly into existing pilot workflows."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-10T21:36:22+00:00",
+        "source_sha256": "56d69cbf481de384f16c3a95bb0f124080284902359bdd8f2f07a4ee4857649d",
+        "suggested_type": "partnership",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 0.9,
         "focus_rule_override": null,
         "is_ai_related": false,
         "ai_confidence": 1.0,
@@ -1460,8 +1608,31 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
-      "ai_classification_status": "pending"
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-10T21:34:59+00:00",
+        "source_sha256": "02fe919b0025a87450f67d7e69d27ad97f2a656e88cc2bb8e4b5fee0f870c436",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen appoints new SVP of Product Operations for ForeFlight.",
+        "summary": "Jeppesen announced the appointment of a new SVP of Product Operations for ForeFlight. This personnel change establishes no new product capabilities or customer developments."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-10T21:36:39+00:00",
+        "source_sha256": "02fe919b0025a87450f67d7e69d27ad97f2a656e88cc2bb8e4b5fee0f870c436",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
     },
     {
       "id": "browser-a059d75c51c7",
@@ -3557,8 +3728,31 @@
         "rss"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
-      "ai_classification_status": "pending"
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-10T21:35:18+00:00",
+        "source_sha256": "bd773417cd3263f076d2f323a3c7c6093304729eaff9ebf1500c5bcf537e5061",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen's ForeFlight partners with Archer for AI-based ATC transcription.",
+        "summary": "Jeppesen reports that ForeFlight is partnering with Archer to implement AI-based Air Traffic Control (ATC) transcription."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-10T21:37:01+00:00",
+        "source_sha256": "bd773417cd3263f076d2f323a3c7c6093304729eaff9ebf1500c5bcf537e5061",
+        "suggested_type": "partnership",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": true,
+        "ai_confidence": 1.0,
+        "ai_evidence": "AI-Based ATC Transcription",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
     },
     {
       "id": "browser-fb0b5200ec10",
@@ -20030,6 +20224,45 @@
         "title": "Palantir Technologies and Airbus extend strategic partnership for Skywise open data platform.",
         "summary": "Palantir Technologies and Airbus have extended their strategic partnership for several more years. The extension continues their collaboration on the Skywise open data platform, which supports over 50,000 users."
       }
+    },
+    {
+      "id": "cap-68e7812e0d8c",
+      "competitor": "Others",
+      "date": "2026-02-05",
+      "date_is_estimated": false,
+      "type": "product_launch",
+      "priority": "high",
+      "severity": 4,
+      "confidence": 0.65,
+      "headline": "🛫 That question has been front of mind as we kicked off our Practicum Project after the launch session at DCU Business School .",
+      "summary": "What does airline innovation really need to look like to work in practice? 🛫 That question has been front of mind as we kicked off our Practicum Project after the launch session at DCU Business School .",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "Flightman",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTlI2bVM4UjNweEZaSXVBbHZMVkszaTR3VFJxTE91dXlKRUdrOGk5ZXRWa2ZMeXI1NmJuNGN6RVJMRThfTERWWlFWTnJ0LWRlTGI0clZkZG5YYzRsdzRBbUE2RmFic3ozYndNNXREMUt1d0h2M1h3V0VLekdhbUZHME14VGFscDdRN2JFcWlMUHlMTG5jQThsX2w4eFZVWG5DblVEeEJNWC1IdmNTbFBEVlgyWTM5OENab09xbjgwR0RzX3lUTDJNU3NEQ2swZVk?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief_status": "pending",
+      "ai_classification_status": "pending"
     },
     {
       "id": "cap-d526316e878e",

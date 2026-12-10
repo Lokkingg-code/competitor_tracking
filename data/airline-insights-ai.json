@@ -2,90 +2,89 @@
   "schema_version": 1,
   "region_scheme": "mainland-china-rest-asia-v2",
   "entity_exclusion_version": 1,
-  "snapshot_generated_at": "2026-12-09T19:32:00+00:00",
-  "generated_at": "2026-12-09T19:39:02.810Z",
+  "snapshot_generated_at": "2026-12-10T21:29:42+00:00",
+  "generated_at": "2026-12-10T21:37:07.806Z",
   "model": "gemini-3.5-flash-lite",
   "overall": {
-    "headline": "Target Mainland China and Rest of Asia & Pacific First, De-Prioritize Sub-Saharan Africa",
+    "headline": "Target Mainland China and Rest of Asia & Pacific First",
     "observations": [
-      "Across **518** recorded airlines with **166** recorded EFB selections, **NavChina** leads with **38** recorded selections.",
-      "Mainland China shows complete coverage with **41** recorded EFB selections out of **41** airlines, dominated by **NavChina** at **37** recorded selections.",
-      "Rest of Asia & Pacific records **37** EFB selections across **102** airlines, featuring **Paper** at **7** and **AvioBook** at **6** recorded selections."
+      "In the overall sample of **518** airlines, **166** have recorded electronic flight folder selections, led by **NavChina** at **38** recorded selections and **In-house built** at **23** recorded selections.",
+      "Mainland China exhibits complete recorded coverage with **41** out of **41** airlines recorded, heavily featuring **NavChina** with **37** recorded selections, making it a prime candidate for immediate validation.",
+      "Rest of Asia & Pacific records **37** electronic flight folder entries across **102** airlines, featuring **Paper** with **7** recorded selections and **AvioBook** with **6** recorded selections."
     ],
-    "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Blanks mean unknown, not non-adoption."
+    "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Multiple selections can be recorded for one airline; blanks mean unknown, not non-adoption."
   },
   "regions": [
     {
       "name": "Europe & Central Asia",
-      "headline": "Diverse Vendor Distribution Led by In-House Solutions and AvioBook",
+      "headline": "Diverse Vendor Distribution Led by In-House and AvioBook Systems",
       "observations": [
-        "Out of **151** airlines, **35** have recorded EFB selections, led by **In-house built** with **7** and **AvioBook** with **6** recorded selections.",
-        "Planning systems show **15** recorded selections, split between **FlightKeys** and **Lido** at **5** recorded selections each."
+        "Out of **151** airlines, **35** have recorded electronic flight folder selections, led by **In-house built** with **7** recorded selections and **AvioBook** with **6** recorded selections.",
+        "Planning systems show **15** recorded selections out of **35** records, with **FlightKeys** and **Lido** leading with **5** recorded selections each."
       ],
-      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Blanks mean unknown, not non-adoption."
+      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Multiple selections can be recorded for one airline; blanks mean unknown, not non-adoption."
     },
     {
       "name": "Rest of Asia & Pacific",
-      "headline": "Fragmented EFB Landscape with Paper and AvioBook Leading Recorded Selections",
+      "headline": "Paper and AvioBook Form Core Baseline Among Recorded Prospect Sample",
       "observations": [
-        "From **102** airlines, **37** have recorded EFB selections, led by **Paper** at **7**, **AvioBook** at **6**, and **In-house built** at **6** recorded selections.",
-        "Planning records show **22** selections out of **102** airlines, with **NavBlue** at **10** and **Lido** at **9** recorded selections."
+        "Among **102** airlines, **37** have recorded electronic flight folder selections, featuring **Paper** with **7** recorded selections and both **AvioBook** and **In-house built** with **6** recorded selections each.",
+        "Flight planning systems are recorded for **22** airlines, with **NavBlue** at **10** recorded selections and **Lido** at **9** recorded selections."
       ],
-      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Blanks mean unknown, not non-adoption."
+      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Multiple selections can be recorded for one airline; blanks mean unknown, not non-adoption."
     },
     {
       "name": "North America",
-      "headline": "AvioBook Leads Limited Recorded EFB Prospect Sample",
+      "headline": "Sample is Insufficient for Directional Targeting Recommendations",
       "observations": [
-        "Among **58** airlines, **16** have recorded EFB selections, with **AvioBook** recording **5** and **In-house built** recording **3** selections.",
-        "Planning systems record **10** selections, where **FlightKeys** accounts for **6** recorded selections."
+        "With only **16** electronic flight folder records out of **58** airlines, evidence is insufficient to name a leading system or make a directional targeting recommendation.",
+        "Flight planning records are limited to **10** entries, led by **FlightKeys** with **6** recorded selections."
       ],
-      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Blanks mean unknown, not non-adoption."
+      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Multiple selections can be recorded for one airline; blanks mean unknown, not non-adoption."
     },
     {
       "name": "Latin America & Caribbean",
-      "headline": "Sample Too Small for Definitive Targeting Recommendations",
+      "headline": "Fragmented Electronic Flight Folder Selections Across Small Sample Size",
       "observations": [
-        "Out of **55** airlines, only **13** have recorded EFB selections, divided equally among **AvioBook**, **Flightman**, **In-house built**, and **Paper** at **2** recorded selections each.",
-        "Because the field-complete sample is under **5** for specific segments, evidence is insufficient."
+        "Out of **55** airlines, **13** have recorded electronic flight folder selections, evenly split with **AvioBook**, **Flightman**, **In-house built**, and **Paper** each registering **2** recorded selections.",
+        "Flight planning records total **10** selections, led by **Lido** with **4** recorded selections and **FlightKeys** with **2** recorded selections."
       ],
-      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Blanks mean unknown, not non-adoption."
+      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Multiple selections can be recorded for one airline; blanks mean unknown, not non-adoption."
     },
     {
       "name": "Middle East & North Africa",
-      "headline": "Balanced Distribution Across Multiple EFB Vendors",
+      "headline": "Balanced Prospect Distribution Across Multiple Competing Platforms",
       "observations": [
-        "Out of **52** airlines, **16** have recorded EFB selections, led by **Bytron Skybook**, **Jeppesen Aviator**, and **Paper** at **3** recorded selections each.",
-        "Planning records show **11** selections, with **Lido** and **NavBlue** each recording **3** selections."
+        "Out of **52** airlines, **16** have recorded electronic flight folder selections, featuring **Bytron Skybook**, **Jeppesen Aviator**, and **Paper** each with **3** recorded selections.",
+        "Flight planning is recorded for **11** airlines, led by **Lido** and **NavBlue** with **3** recorded selections each."
       ],
-      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Blanks mean unknown, not non-adoption."
+      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Multiple selections can be recorded for one airline; blanks mean unknown, not non-adoption."
     },
     {
       "name": "Sub-Saharan Africa",
-      "headline": "Insufficient Sample Size Prevents Directional Targeting",
+      "headline": "Sample is Insufficient for Directional Targeting Recommendations",
       "observations": [
-        "Out of **47** airlines, only **8** have recorded EFB selections, making the field-complete sample under **5** for granular segments.",
-        "Evidence is insufficient to name a leading system or make directional targeting recommendations."
+        "Out of **47** airlines, only **8** have recorded electronic flight folder selections, meaning evidence is insufficient to name a leading system or make a directional recommendation.",
+        "Flight planning records are present for only **4** airlines in this regional sample."
       ],
-      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Blanks mean unknown, not non-adoption."
+      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Multiple selections can be recorded for one airline; blanks mean unknown, not non-adoption."
     },
     {
       "name": "Mainland China",
-      "headline": "Complete Regional Coverage Dominated by NavChina",
+      "headline": "Complete Regional Sample Shows Heavy Concentration in NavChina",
       "observations": [
-        "All **41** airlines have recorded EFB selections, with **NavChina** accounting for **37** and **In-house built** accounting for **4** recorded selections.",
-        "Planning records are absent with **0** recorded selections across all **41** airlines."
+        "All **41** airlines in this region have recorded electronic flight folder selections, with **NavChina** accounting for **37** recorded selections and **In-house built** accounting for **4** recorded selections.",
+        "Flight planning records are entirely unrecorded with **0** entries out of **41** airlines."
       ],
-      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Blanks mean unknown, not non-adoption."
+      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Multiple selections can be recorded for one airline; blanks mean unknown, not non-adoption."
     },
     {
       "name": "Unmapped",
-      "headline": "Complete Lack of Recorded Field Data",
+      "headline": "Sample is Insufficient for Directional Targeting Recommendations",
       "observations": [
-        "Among **12** airlines, **0** have recorded EFB or planning selections.",
-        "Evidence is insufficient to name a leading system or make directional targeting recommendations."
+        "This category contains **12** airlines with **0** recorded electronic flight folder selections and **0** flight planning selections, meaning evidence is insufficient for targeting."
       ],
-      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Blanks mean unknown, not non-adoption."
+      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Multiple selections can be recorded for one airline; blanks mean unknown, not non-adoption."
     }
   ]
 }
