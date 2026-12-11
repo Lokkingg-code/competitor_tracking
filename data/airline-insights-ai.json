@@ -2,89 +2,90 @@
   "schema_version": 1,
   "region_scheme": "mainland-china-rest-asia-v2",
   "entity_exclusion_version": 1,
-  "snapshot_generated_at": "2026-12-10T21:29:42+00:00",
-  "generated_at": "2026-12-10T21:37:07.806Z",
+  "snapshot_generated_at": "2026-12-11T22:31:42+00:00",
+  "generated_at": "2026-12-11T22:40:01.394Z",
   "model": "gemini-3.5-flash-lite",
   "overall": {
-    "headline": "Target Mainland China and Rest of Asia & Pacific First",
+    "headline": "Target Mainland China and Rest of Asia & Pacific first; treat Sub-Saharan Africa and Unmapped as weak coverage.",
     "observations": [
-      "In the overall sample of **518** airlines, **166** have recorded electronic flight folder selections, led by **NavChina** at **38** recorded selections and **In-house built** at **23** recorded selections.",
-      "Mainland China exhibits complete recorded coverage with **41** out of **41** airlines recorded, heavily featuring **NavChina** with **37** recorded selections, making it a prime candidate for immediate validation.",
-      "Rest of Asia & Pacific records **37** electronic flight folder entries across **102** airlines, featuring **Paper** with **7** recorded selections and **AvioBook** with **6** recorded selections."
+      "In the overall sample of **518** airlines, Electronic Flight Folder (EFF) is recorded for **166** carriers, led by **NavChina** with **38** recorded selections.",
+      "Mainland China shows complete recording with **41** EFF records, where **NavChina** accounts for **37** recorded selections, contrasting with broader regional totals.",
+      "Sub-Saharan Africa has only **8** EFF records across **47** airlines, and Unmapped has **0** records out of **12** airlines, indicating insufficient coverage to prioritize."
     ],
-    "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Multiple selections can be recorded for one airline; blanks mean unknown, not non-adoption."
+    "caveat": "This Airtable list represents a prospect sample rather than the total market, and multiple selections can be recorded per airline."
   },
   "regions": [
     {
       "name": "Europe & Central Asia",
-      "headline": "Diverse Vendor Distribution Led by In-House and AvioBook Systems",
+      "headline": "Flag Carriers and LCCs show distributed usage across In-house built systems and AvioBook.",
       "observations": [
-        "Out of **151** airlines, **35** have recorded electronic flight folder selections, led by **In-house built** with **7** recorded selections and **AvioBook** with **6** recorded selections.",
-        "Planning systems show **15** recorded selections out of **35** records, with **FlightKeys** and **Lido** leading with **5** recorded selections each."
+        "Out of **151** airlines, EFF data is recorded for **35** carriers, with **In-house built** systems leading with **7** recorded selections.",
+        "Flight planning is recorded for **15** airlines, showing **FlightKeys** and **Lido** tied at **5** recorded selections each."
       ],
-      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Multiple selections can be recorded for one airline; blanks mean unknown, not non-adoption."
+      "caveat": "Blanks represent unknown data rather than non-adoption in this prospect sample."
     },
     {
       "name": "Rest of Asia & Pacific",
-      "headline": "Paper and AvioBook Form Core Baseline Among Recorded Prospect Sample",
+      "headline": "Diverse recording highlights Paper and AvioBook as notable selections alongside NavBlue for planning.",
       "observations": [
-        "Among **102** airlines, **37** have recorded electronic flight folder selections, featuring **Paper** with **7** recorded selections and both **AvioBook** and **In-house built** with **6** recorded selections each.",
-        "Flight planning systems are recorded for **22** airlines, with **NavBlue** at **10** recorded selections and **Lido** at **9** recorded selections."
+        "Among **102** airlines, EFF is recorded for **37** carriers, with **Paper** and **AvioBook** registering **7** and **6** recorded selections.",
+        "Flight planning is recorded for **22** airlines, where **NavBlue** leads with **10** recorded selections out of **22** planning records."
       ],
-      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Multiple selections can be recorded for one airline; blanks mean unknown, not non-adoption."
+      "caveat": "Multiple selections are possible per airline, and blanks indicate unknown recording status."
     },
     {
       "name": "North America",
-      "headline": "Sample is Insufficient for Directional Targeting Recommendations",
+      "headline": "AvioBook leads recorded EFF selections while FlightKeys dominates recorded planning.",
       "observations": [
-        "With only **16** electronic flight folder records out of **58** airlines, evidence is insufficient to name a leading system or make a directional targeting recommendation.",
-        "Flight planning records are limited to **10** entries, led by **FlightKeys** with **6** recorded selections."
+        "Out of **58** airlines, EFF is recorded for **16** carriers, with **AvioBook** accounting for **5** recorded selections.",
+        "Flight planning is recorded for **10** airlines, where **FlightKeys** registers **6** recorded selections."
       ],
-      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Multiple selections can be recorded for one airline; blanks mean unknown, not non-adoption."
+      "caveat": "This dataset is a prospect sample and does not capture the entire market."
     },
     {
       "name": "Latin America & Caribbean",
-      "headline": "Fragmented Electronic Flight Folder Selections Across Small Sample Size",
+      "headline": "Small sample sizes across segments limit clear directional targeting recommendations.",
       "observations": [
-        "Out of **55** airlines, **13** have recorded electronic flight folder selections, evenly split with **AvioBook**, **Flightman**, **In-house built**, and **Paper** each registering **2** recorded selections.",
-        "Flight planning records total **10** selections, led by **Lido** with **4** recorded selections and **FlightKeys** with **2** recorded selections."
+        "Out of **55** airlines, EFF is recorded for **13** carriers, with **AvioBook**, **Flightman**, **In-house built**, and **Paper** tied at **2** recorded selections each.",
+        "Flight planning is recorded for **10** airlines, led by **Lido** with **4** recorded selections."
       ],
-      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Multiple selections can be recorded for one airline; blanks mean unknown, not non-adoption."
+      "caveat": "Evidence is insufficient to establish leading vendor preferences due to low segment counts."
     },
     {
       "name": "Middle East & North Africa",
-      "headline": "Balanced Prospect Distribution Across Multiple Competing Platforms",
+      "headline": "Bytron Skybook, Jeppesen Aviator, and Paper share leading recorded EFF counts.",
       "observations": [
-        "Out of **52** airlines, **16** have recorded electronic flight folder selections, featuring **Bytron Skybook**, **Jeppesen Aviator**, and **Paper** each with **3** recorded selections.",
-        "Flight planning is recorded for **11** airlines, led by **Lido** and **NavBlue** with **3** recorded selections each."
+        "Among **52** airlines, EFF is recorded for **16** carriers, with **Bytron Skybook**, **Jeppesen Aviator**, and **Paper** each recording **3** selections.",
+        "Flight planning is recorded for **11** airlines, featuring **Lido** and **NavBlue** with **3** recorded selections each."
       ],
-      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Multiple selections can be recorded for one airline; blanks mean unknown, not non-adoption."
+      "caveat": "Blank entries signify unknown data rather than confirmed non-adoption."
     },
     {
       "name": "Sub-Saharan Africa",
-      "headline": "Sample is Insufficient for Directional Targeting Recommendations",
+      "headline": "Evidence is insufficient due to low field-complete sample size.",
       "observations": [
-        "Out of **47** airlines, only **8** have recorded electronic flight folder selections, meaning evidence is insufficient to name a leading system or make a directional recommendation.",
-        "Flight planning records are present for only **4** airlines in this regional sample."
+        "Out of **47** airlines, EFF is recorded for only **8** carriers, with **IFS EFBOne** leading at **2** recorded selections.",
+        "Flight planning is recorded for only **4** airlines, with **Lido** registering **2** recorded selections."
       ],
-      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Multiple selections can be recorded for one airline; blanks mean unknown, not non-adoption."
+      "caveat": "Field-complete sample is under 5 for key segments; no leading system or directional recommendation is made."
     },
     {
       "name": "Mainland China",
-      "headline": "Complete Regional Sample Shows Heavy Concentration in NavChina",
+      "headline": "NavChina dominates recorded EFF selections within a fully recorded regional sample.",
       "observations": [
-        "All **41** airlines in this region have recorded electronic flight folder selections, with **NavChina** accounting for **37** recorded selections and **In-house built** accounting for **4** recorded selections.",
-        "Flight planning records are entirely unrecorded with **0** entries out of **41** airlines."
+        "Out of **41** airlines, EFF is recorded for all **41** carriers, with **NavChina** representing **37** recorded selections.",
+        "Flight planning is recorded for **0** airlines, meaning no planning selections are available for analysis."
       ],
-      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Multiple selections can be recorded for one airline; blanks mean unknown, not non-adoption."
+      "caveat": "Planning fields lack recorded entries, restricting comparisons to EFF selections only."
     },
     {
       "name": "Unmapped",
-      "headline": "Sample is Insufficient for Directional Targeting Recommendations",
+      "headline": "Sample is insufficient with zero recorded technology selections.",
       "observations": [
-        "This category contains **12** airlines with **0** recorded electronic flight folder selections and **0** flight planning selections, meaning evidence is insufficient for targeting."
+        "Out of **12** airlines in this group, EFF is recorded for **0** carriers and planning is recorded for **0** carriers.",
+        "No vendor selections or carrier segment details are available to evaluate technology usage."
       ],
-      "caveat": "Treat this Airtable list as a prospect sample, not the whole market. Multiple selections can be recorded for one airline; blanks mean unknown, not non-adoption."
+      "caveat": "Evidence is insufficient to provide actionable market insights for this group."
     }
   ]
 }

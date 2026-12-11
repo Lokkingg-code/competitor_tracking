@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:33:09Z",
+  "generated_at": "2026-12-11T22:35:40Z",
   "lookback_days": 365,
   "source_mode": "seed_plus_capture",
   "competitors": [
@@ -12,6 +12,132 @@
     "Others"
   ],
   "signals": [
+    {
+      "id": "cap-da82d9da009b",
+      "competitor": "Bytron Skybook",
+      "date": "2026-12-10",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "high",
+      "severity": 4,
+      "confidence": 0.65,
+      "headline": "One alert. One flight recalled. Fleet-wide disruption avoided. Nesma Airlines wanted to improve situational…",
+      "summary": "Nesma Airlines wanted to improve situational awareness within its OCC, ensuring dispatchers could stay informed of critical NOTAM changes even after a flight had been released. Using skybook N LinkedIn",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "Bytron Skybook",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQemdIeV9jTHkzTVRobUxvNmpNeFRXYjhYcUsyYVp0emVlMFB1cUVCWkFSZXhzRmhYZFE4aUZxTGNLdXd3YmQweFk3a1NvZGNGNzloaHVmTlUyMl9vY0xRRmd0WE54Z1pwQzhQb2ljLUF2S1pMNmMzdTJUWTFURzNzYzUxYTZuTlN0Mk5PbnJKdUpRWERITkRJNlZnSk85bUMya0pvNDNwSQ?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-11T22:36:11+00:00",
+        "source_sha256": "83295e16b038834dfd4062abcb85016c96a7def76d60d90c91a9539853b52d8b",
+        "evidence_scope": "captured_preview_only",
+        "title": "Bytron Skybook promotes Nesma Airlines' use of its platform for OCC situational awareness and NOTAM monitoring.",
+        "summary": "Bytron Skybook's messaging highlights how Nesma Airlines uses its platform to improve situational awareness within the Operations Control Center. The content focuses on managing critical NOTAM changes after flight release to avoid disruptions. No new product releases or contract details are established."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-11T22:38:05+00:00",
+        "source_sha256": "83295e16b038834dfd4062abcb85016c96a7def76d60d90c91a9539853b52d8b",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "product_launch",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "browser-c46eb9d8cdd4",
+      "competitor": "Others",
+      "date": "2026-12-10",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "low",
+      "severity": 2,
+      "confidence": 0.65,
+      "headline": "Wherever your next flight takes you, your charts should already be there.",
+      "summary": "With Talora Navigation Charts, one subscription gives you navigation charts for more than 32,000 airports worldwide, all in one EFB. #NavigationCharts #EFB #Talora #Aviation #Pilots",
+      "source_channel": "linkedin",
+      "source_origin": "linkedin",
+      "product_focus": "efb",
+      "product": null,
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Bright Data collector",
+          "url": "https://www.linkedin.com/posts/talora-efb_navigationcharts-efb-talora-activity-7536756516318564352-hpUA"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "brightdata_linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-11T22:36:30+00:00",
+        "source_sha256": "0df5ade35aa35446ff14a81a6608f52dfa1f25ad30ceefff12a9109ea288e9ee",
+        "evidence_scope": "captured_preview_only",
+        "title": "Talora promotes Navigation Charts subscription for EFB coverage of over 32,000 airports.",
+        "summary": "Talora promotes its Navigation Charts subscription, which provides coverage for over 32,000 airports within a single EFB. No concrete development or new product release is established."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-11T22:38:26+00:00",
+        "source_sha256": "0df5ade35aa35446ff14a81a6608f52dfa1f25ad30ceefff12a9109ea288e9ee",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "efb",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "product_launch",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
+    },
     {
       "id": "cap-322719749c15",
       "competitor": "Jeppesen",
@@ -447,6 +573,69 @@
         "ai_confidence": 1.0,
         "ai_evidence": "",
         "original_type": "partnership",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "cap-f3cf367b2bdf",
+      "competitor": "Aviobook",
+      "date": "2026-12-08",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "We're following up on every conversation we had at our AvioBook booth at Aircraft IT Flight Ops Conference last week.",
+      "summary": "We're following up on every conversation we had at our AvioBook booth at Aircraft IT Flight Ops Conference last week. And there's more good news: our customer Virgin Australia is featured in the ne <font color=\"#6f",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "AvioBook",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY2FaYzZvSjRWS3lWZ0MxTC1IT2hXRENWWENPdUlGSERkQU1ZdV84eHhFSXN6TGlDRlFEa05lT0F1c1FRQS1DWGRnNm5fMlk5TkRWRGRHUFJnUWpBT3ZvMTI0QXFaWmZfVFhBZzdVT0xxWHVmUmJQU0IxWEdVMlRPNG5HR3A2dmFoei02UE9IWjNScDAxaC1rZXo0b1RDZ0h1dGpJcmNyai1IV2hIcWJV?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-11T22:36:56+00:00",
+        "source_sha256": "a315c7f13416ce83198235aa5cea5756db17bd1182ae7f3abdcf4dd6866b5b9d",
+        "evidence_scope": "captured_preview_only",
+        "title": "Aviobook promotes Aircraft IT Flight Ops Conference presence and Virgin Australia feature.",
+        "summary": "Aviobook is following up on its presence at the Aircraft IT Flight Ops Conference and mentions a feature involving customer Virgin Australia. No concrete product releases, deployments, or contract changes are established."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-11T22:38:43+00:00",
+        "source_sha256": "a315c7f13416ce83198235aa5cea5756db17bd1182ae7f3abdcf4dd6866b5b9d",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "feature_change",
         "type_auto_applied": true,
         "focus_auto_applied": false
       }
@@ -1500,6 +1689,68 @@
         "source_sha256": "ceb4ab12dc448770ffb830c9a827737ec9726f12a3872d8bd0e63872b8f152f5",
         "suggested_type": "partnership",
         "type_confidence": 1.0,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "cap-632f41c54971",
+      "competitor": "Jeppesen",
+      "date": "2026-12-01",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "Is your iPad easing your cockpit workload or adding to it? Sporty’s flight instructor…",
+      "summary": "Sporty’s flight instructor Bret Koebbe will cover cockpit iPad setup, interpreting ADS-B weather and using ForeFlight for preflight planning in a free webinar on Wednesday, Dec. The s",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "ForeFlight",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMllwWklVQVItMW54bE9FbE8zTzBzRERFa0JyZTV2RWN4VS1OazJBbjVYdmluWXZIXzYzNjJiN1VwUjhPd2RrZ3cxM213bWxiM0twVUZ4ZV81S1R5MmI2eUFoVmJObU8yTHBYQTRqcmtmeXhyeXR0N3M3Q1RmdWtOTW5UY0x2dlVpUlc5LUtuaWVDTWZNZERCNGxPT3RsRWZwX2JZS1dncnBDZllrMGx5bG55YVl0R3du?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-11T22:37:21+00:00",
+        "source_sha256": "294c40106fbf6303f75f529eb925fc436bd93c12d3fe92f0fc0f4f3c0cce15aa",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen promotes ForeFlight usage via a Sporty's webinar on cockpit iPad setup.",
+        "summary": "Sporty's instructor Bret Koebbe will host a free webinar covering cockpit iPad setup, ADS-B weather interpretation, and ForeFlight preflight planning. No concrete product development or commercial changes are established."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-11T22:39:14+00:00",
+        "source_sha256": "294c40106fbf6303f75f529eb925fc436bd93c12d3fe92f0fc0f4f3c0cce15aa",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.95,
         "suggested_product_focus": "eff",
         "focus_confidence": 1.0,
         "focus_rule_override": null,
@@ -14046,7 +14297,6 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
       "ai_classification": {
         "classification_version": 1,
         "model": "gemma-4-26b-a4b-it",
@@ -14063,6 +14313,15 @@
         "original_type": "partnership",
         "type_auto_applied": true,
         "focus_auto_applied": false
+      },
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-11T22:37:43+00:00",
+        "source_sha256": "101551ee05e378e4d7c9f783cdf9e7ed5659879398723a9bc15381d4989ff620",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen launches digital IFR clearance delivery in ForeFlight in collaboration with the FAA.",
+        "summary": "Jeppesen introduced mobile clearance delivery for ForeFlight at AirVenture 2026. Developed with the FAA, the feature allows pilots to request and receive IFR clearances digitally within the app via a single button."
       }
     },
     {
@@ -15882,7 +16141,22 @@
       ],
       "ai_enrichment_status": "pending",
       "ai_brief_status": "pending",
-      "ai_classification_status": "pending"
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-11T22:39:47+00:00",
+        "source_sha256": "fb88b65e5739024a1089cfa443062ef41c354b6c21558706f5c313dc8b0c12c5",
+        "suggested_type": "product_launch",
+        "type_confidence": 0.7,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": true,
+        "ai_confidence": 1.0,
+        "ai_evidence": "AI-Powered ClearNOTAMs App",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
     },
     {
       "id": "cap-947d694bcacb",
@@ -19017,6 +19291,45 @@
         "title": "Lufthansa Systems promotes presence at Routes Asia in Xi’an with partner LIFT.",
         "summary": "Lufthansa Systems highlights its participation in the Routes Asia event in Xi’an alongside partner LIFT - Airline Planning Solutions. No concrete product updates or customer contract announcements are established."
       },
+      "ai_classification_status": "pending"
+    },
+    {
+      "id": "cap-962aefa20973",
+      "competitor": "Jeppesen",
+      "date": "2026-04-14",
+      "date_is_estimated": false,
+      "type": "product_launch",
+      "priority": "high",
+      "severity": 4,
+      "confidence": 0.65,
+      "headline": "GNSS jamming and spoofing is becoming more prevalent and affecting flight crews all around…",
+      "summary": "GNSS jamming and spoofing is becoming more prevalent and affecting flight crews all around the world to some extent, especially in Europe and the Middle East. As part of today's public release of #JeppesenForeFlight FliteDeck Pro 5.2 release, we have add <font color=\"#",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "ForeFlight FliteDeck Pro",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYXo5M01Fb25sNEl3X21kNkp1QzRISnZTdUoxN1BmcVhKRVJtT2lkZWpWbk9meFg0a0F3cjJDMFI5MElQS1gtcHJPSFpFZEoxaDk0WXhpa3VOTElmUjVMZXBsWnlaS3htcnpUMUZtcGtuQl92U0huU2toZE4xeThHS0d4dmg5Yk9OWDBVZ3VudGx3WE5oTHlSYjBlZDdISk5SekMybnJJM21oUFJJZzM5MncwUU0?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief_status": "pending",
       "ai_classification_status": "pending"
     },
     {

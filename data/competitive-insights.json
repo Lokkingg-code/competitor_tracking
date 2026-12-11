@@ -2,164 +2,161 @@
   "schema_version": 3,
   "status": "ready",
   "model": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-09T19:38:54+00:00",
-  "window_start": "2025-12-10",
-  "window_end": "2026-12-09",
-  "source_signal_count": 302,
-  "lead": "Competitive intelligence signals across EFB, flight planning, dispatch, and crew systems reveal active vendor product launches and targeted airline customer wins. LCC adoption is clearly demonstrated by carriers such as MY FREIGHTER (Centrum Air) and fastjet adopting IFS EFBOne.",
+  "generated_at": "2026-12-11T22:39:57+00:00",
+  "window_start": "2025-12-12",
+  "window_end": "2026-12-11",
+  "source_signal_count": 307,
+  "lead": "Aviation software vendors actively captured diverse customer adoptions, product updates, and corporate realignments across EFB, flight planning, and crew management sectors. Supplier engagement varied notably in volume, with Jeppesen and Bytron Skybook leading capture counts while securing key carrier relationships.",
   "insights": [
     {
       "category": "customer_adoption",
-      "title": "IFS Secures Multiple LCC and Regional/Hybrid EFB Wins",
-      "finding": "IFS expanded its customer base by deploying IFS EFBOne to MY FREIGHTER (Centrum Air) and securing fastjet and TUS Airways.",
+      "title": "IFS EFBOne secures multi-carrier wins including LCC representation",
+      "finding": "IFS secured multiple customer wins for its IFS EFBOne platform, including selections by fastjet and TUS Airways, as well as an adoption by MY FREIGHTER (Centrum Air).",
       "evidence_ids": [
-        "browser-cb2fca77cee3",
         "browser-9a9036fcf9da",
+        "browser-cb2fca77cee3",
         "cap-ab53f449704f"
       ],
-      "aviation_context": "MY FREIGHTER (Centrum Air) and fastjet are classified as low-cost carriers (LCCs), while TUS Airways is classified as hybrid/leisure.",
-      "caveat": "Captured records represent visible announcements rather than total market share."
+      "aviation_context": "fastjet is an African low-cost carrier (LCC); MY FREIGHTER (Centrum Air) is classified as an LCC, while TUS Airways is classed as hybrid/leisure.",
+      "caveat": "Captured relationship milestones represent vendor-reported announcements rather than total global deployments."
     },
     {
       "category": "product_news",
-      "title": "Jeppesen Expands ForeFlight Ecosystem with Crew Tracking Optimizer",
-      "finding": "Jeppesen launched the Crew Tracking Optimizer add-on for ForeFlight Crew Tracking to assist airline Operations Control Centers (OCCs) with crew disruption recovery.",
+      "title": "Jeppesen expands ForeFlight suite with Crew Tracking Optimizer",
+      "finding": "Jeppesen announced and launched the Crew Tracking Optimizer add-on for ForeFlight to automate airline crew disruption recovery in Operations Control Centers.",
       "evidence_ids": [
         "cap-322719749c15",
         "cap-df0c774ef9d4"
       ],
-      "aviation_context": "Crew tracking and OCC disruption recovery tools target operational resilience for airlines.",
-      "caveat": "Specific airline deployment metrics were not disclosed in the launch notices."
-    },
-    {
-      "category": "strategy",
-      "title": "Lufthansa Systems Explores Divestment of Core Product Units",
-      "finding": "Lufthansa Systems explored the potential sale of its Lido and NetLine business units for approximately €1bn.",
-      "evidence_ids": [
-        "cap-7a2be3b4dd1c"
-      ],
-      "aviation_context": "Lido and NetLine power flight planning, routing, and crew management for numerous global carriers.",
-      "caveat": "Financial outcomes or definitive transaction closure details remain unconfirmed in the text."
-    },
-    {
-      "category": "product_news",
-      "title": "Aviobook and Bytron Skybook Roll Out EFB and Cabin Enhancements",
-      "finding": "Aviobook and Bytron Skybook released software updates featuring customizable messages, dashboard configurations, and NOTAM modules.",
-      "evidence_ids": [
-        "browser-fb0b5200ec10",
-        "browser-09b8ffe5dc70",
-        "cap-305f232bd987"
-      ],
-      "aviation_context": "EFB and cabin management enhancements streamline cockpit and crew workflows.",
-      "caveat": "Features reflect vendor-reported updates and do not measure adoption rates."
+      "aviation_context": "Automated crew tracking tools interface directly with OCC workflows for recovery management.",
+      "caveat": "Functional effectiveness depends on specific airline schedule integration depth."
     },
     {
       "category": "customer_adoption",
-      "title": "Navblue Expands TransNusa Partnership for Skywise Integration",
-      "finding": "TransNusa expanded its collaboration with Navblue to adopt Skywise Core X2 and Skywise Fleet Performance+ for integrated flight and technical operations.",
+      "title": "Aviobook expands carrier footprint with Royal Air Maroc agreement",
+      "finding": "Thales signed a five-year agreement with Royal Air Maroc to equip its pilots with the AvioBook Flight EFB platform.",
       "evidence_ids": [
-        "browser-cc81837bbf5f",
-        "cap-5c0bfdebae79"
+        "browser-c4e4a3967528"
       ],
-      "aviation_context": "Integrating flight operations and technical fleet health supports centralized OCC and engineering workflows.",
-      "caveat": "Captured text emphasizes initial deployment rather than long-term operational impact."
+      "aviation_context": "Royal Air Maroc operates as a network carrier utilizing digital EFB solutions for cockpit document management.",
+      "caveat": "Terms of rollout schedule across fleet types are not detailed in the record."
+    },
+    {
+      "category": "product_news",
+      "title": "Lufthansa Systems introduces NetLine One integrated planning",
+      "finding": "Lufthansa Systems launched NetLine One, an integrated offering designed to connect airline planning and operations around shared business objectives.",
+      "evidence_ids": [
+        "cap-00feb5d8a8bb"
+      ],
+      "aviation_context": "Integrated planning platforms combine schedule planning and operational control data.",
+      "caveat": "Adoption metrics and launch customer identities were not stated in the announcement."
+    },
+    {
+      "category": "strategy",
+      "title": "Lufthansa Systems explores strategic divestment of aviation software units",
+      "finding": "Lufthansa Systems reportedly explored a sale of its Lido and NetLine business units for approximately €1bn.",
+      "evidence_ids": [
+        "cap-7a2be3b4dd1c"
+      ],
+      "aviation_context": "Lido and NetLine provide widely used flight planning, navigation, and operations software across global airlines.",
+      "caveat": "Financial press reports reflect preliminary exploration rather than finalized corporate restructuring."
     }
   ],
   "activity_summaries": [
     {
       "competitor": "Aviobook",
       "monthly": {
-        "main_movement": "Aviobook released AvioBook Cabin connection updates and enhanced NOTAM modules.",
+        "main_movement": "Aviobook updated AvioBook Cabin with an enhanced passenger connection view.",
         "evidence_ids": [
           "browser-fb0b5200ec10"
         ],
-        "trend_context": "The vendor consistently captures steady feature updates and major carrier contract wins.",
+        "trend_context": "Aviobook maintained consistent capture activity highlighted by platform releases and the Royal Air Maroc agreement.",
         "context_evidence_ids": [
           "browser-09b8ffe5dc70",
           "browser-0fe1e9140e52",
           "browser-c4e4a3967528"
         ],
-        "captured_signals": 14,
-        "linkedin_captures": 14
+        "captured_signals": 15,
+        "linkedin_captures": 15
       },
       "quarterly": {
-        "main_movement": "Aviobook captured multiple EFB feature enhancements and a five-year agreement with Royal Air Maroc.",
+        "main_movement": "Aviobook captured multiple feature changes and a multi-year EFB agreement with Royal Air Maroc.",
         "evidence_ids": [
           "browser-09b8ffe5dc70",
           "browser-0fe1e9140e52",
           "browser-c4e4a3967528",
           "browser-fb0b5200ec10"
         ],
-        "trend_context": "Quarterly activity highlights sustained product iterations paired with strategic airline agreements.",
+        "trend_context": "Context is unavailable.",
         "context_evidence_ids": [],
-        "captured_signals": 28,
-        "linkedin_captures": 28
+        "captured_signals": 30,
+        "linkedin_captures": 30
       },
       "yearly": {
-        "main_movement": "Aviobook maintained regular capture volume centered on EFB cabin modules and airline contract wins.",
+        "main_movement": "Aviobook progressed EFB software updates and secured a major multi-year carrier agreement.",
         "evidence_ids": [
           "browser-09b8ffe5dc70",
           "browser-0fe1e9140e52",
           "browser-c4e4a3967528",
           "browser-fb0b5200ec10"
         ],
-        "trend_context": "The rolling year demonstrates continuous platform development and customer acquisition.",
+        "trend_context": "Aviobook advanced cabin and briefing EFB capabilities throughout the rolling year.",
         "context_evidence_ids": [
           "browser-09b8ffe5dc70",
           "browser-0fe1e9140e52",
           "browser-c4e4a3967528",
           "browser-fb0b5200ec10"
         ],
-        "captured_signals": 33,
-        "linkedin_captures": 29
+        "captured_signals": 35,
+        "linkedin_captures": 31
       }
     },
     {
       "competitor": "Bytron Skybook",
       "monthly": {
-        "main_movement": "Bytron Aviation Systems released skybook 1.53.0 with OTP dashboard customization and fuel density settings.",
+        "main_movement": "Bytron Aviation Systems released skybook 1.53.0 with OTP dashboard customization and EFB fuel density settings.",
         "evidence_ids": [
           "cap-305f232bd987"
         ],
-        "trend_context": "Bytron maintains a steady cadence of EFB platform releases and ground portal updates.",
+        "trend_context": "Bytron Skybook continued iterative EFB and Ground Portal updates alongside operational messaging promotions.",
         "context_evidence_ids": [
           "cap-71365b84a950",
           "cap-9d51eeb7dfe2",
           "cap-b87dd0917c27"
         ],
-        "captured_signals": 16,
-        "linkedin_captures": 15
+        "captured_signals": 15,
+        "linkedin_captures": 14
       },
       "quarterly": {
-        "main_movement": "Bytron advanced EFB messaging capabilities and released version 1.53.0 with extended customization options.",
+        "main_movement": "Bytron Skybook released software updates featuring customizable dashboard settings and messaging integrations.",
         "evidence_ids": [
           "cap-305f232bd987",
           "cap-71365b84a950",
           "cap-9d51eeb7dfe2",
           "cap-b87dd0917c27"
         ],
-        "trend_context": "Quarterly reports emphasize EFB connectivity between dispatchers and flight crews.",
+        "trend_context": "Context is unavailable.",
         "context_evidence_ids": [],
-        "captured_signals": 27,
-        "linkedin_captures": 25
+        "captured_signals": 28,
+        "linkedin_captures": 26
       },
       "yearly": {
-        "main_movement": "Bytron maintained consistent product release cycles and highlighted multi-AOC deployment flexibility.",
+        "main_movement": "Bytron Skybook delivered regular version updates and highlighted multi-AOC EFB deployments.",
         "evidence_ids": [
           "cap-305f232bd987",
           "cap-71365b84a950",
           "cap-9d51eeb7dfe2",
           "cap-b87dd0917c27"
         ],
-        "trend_context": "The rolling year shows steady product evolution and operational messaging.",
+        "trend_context": "Bytron Skybook rolled out successive platform updates and highlighted multi-region customer usage.",
         "context_evidence_ids": [
           "cap-305f232bd987",
           "cap-71365b84a950",
           "cap-9d51eeb7dfe2",
           "cap-b87dd0917c27"
         ],
-        "captured_signals": 34,
-        "linkedin_captures": 28
+        "captured_signals": 35,
+        "linkedin_captures": 29
       }
     },
     {
@@ -167,7 +164,7 @@
       "monthly": {
         "main_movement": "No substantive movement captured in this period.",
         "evidence_ids": [],
-        "trend_context": "Earlier in the rolling year, IFS secured notable EFB platform wins across multiple airline segments.",
+        "trend_context": "IFS previously secured key EFB platform deployments with fastjet, MY FREIGHTER, and TUS Airways.",
         "context_evidence_ids": [
           "browser-9a9036fcf9da",
           "browser-cb2fca77cee3",
@@ -180,25 +177,20 @@
       "quarterly": {
         "main_movement": "No substantive movement captured in this period.",
         "evidence_ids": [],
-        "trend_context": "The quarterly window captures prior customer acquisition momentum for IFS EFBOne.",
-        "context_evidence_ids": [
-          "browser-9a9036fcf9da",
-          "browser-cb2fca77cee3",
-          "cap-541011120c72",
-          "cap-ab53f449704f"
-        ],
+        "trend_context": "Context is unavailable.",
+        "context_evidence_ids": [],
         "captured_signals": 3,
         "linkedin_captures": 3
       },
       "yearly": {
-        "main_movement": "IFS secured key customer adoptions for IFS EFBOne across LCC and regional airline operators.",
+        "main_movement": "IFS secured multiple airline customer wins for its IFS EFBOne electronic flight bag solution.",
         "evidence_ids": [
           "browser-9a9036fcf9da",
           "browser-cb2fca77cee3",
           "cap-541011120c72",
           "cap-ab53f449704f"
         ],
-        "trend_context": "The rolling year highlights targeted market penetration in the EFB sector.",
+        "trend_context": "IFS captured prominent EFB wins across diverse airline operational models during the year.",
         "context_evidence_ids": [
           "browser-9a9036fcf9da",
           "browser-cb2fca77cee3",
@@ -212,41 +204,36 @@
     {
       "competitor": "Jeppesen",
       "monthly": {
-        "main_movement": "Jeppesen launched the Crew Tracking Optimizer add-on for ForeFlight to support OCC disruption recovery.",
+        "main_movement": "Jeppesen launched the Crew Tracking Optimizer add-on for ForeFlight to automate crew disruption recovery.",
         "evidence_ids": [
           "cap-322719749c15",
           "cap-8f4be32d45d0",
           "cap-df0c774ef9d4"
         ],
-        "trend_context": "Jeppesen maintained a high volume of product releases, regulatory milestones, and airline agreements throughout the year.",
+        "trend_context": "Jeppesen maintained high capture volume through product launches, defense authorizations, and major airline dispatch selections.",
         "context_evidence_ids": [
           "cap-da9edaf974cf",
           "cap-eede314fcaab",
           "jep-2026-04-29-dispatch-2026-2",
           "jep-2026-06-01-korean-dispatch"
         ],
-        "captured_signals": 25,
-        "linkedin_captures": 12
+        "captured_signals": 27,
+        "linkedin_captures": 14
       },
       "quarterly": {
-        "main_movement": "Jeppesen launched the Crew Tracking Optimizer and expanded operational partnerships including Saxon Air.",
+        "main_movement": "Jeppesen expanded its ForeFlight and crew management product offerings with new tracking optimization tools.",
         "evidence_ids": [
           "cap-322719749c15",
           "cap-8f4be32d45d0",
-          "cap-df0c774ef9d4",
-          "cap-eede314fcaab"
+          "cap-df0c774ef9d4"
         ],
-        "trend_context": "Quarterly activity reflects continuous ecosystem expansion and major dispatch system rollouts.",
-        "context_evidence_ids": [
-          "cap-da9edaf974cf",
-          "jep-2026-04-29-dispatch-2026-2",
-          "jep-2026-06-01-korean-dispatch"
-        ],
-        "captured_signals": 67,
-        "linkedin_captures": 35
+        "trend_context": "Context is unavailable.",
+        "context_evidence_ids": [],
+        "captured_signals": 68,
+        "linkedin_captures": 36
       },
       "yearly": {
-        "main_movement": "Jeppesen achieved extensive product expansion, regulatory authorizations, and major fleet dispatch agreements.",
+        "main_movement": "Jeppesen executed numerous product launches, regulatory authorizations, and major airline flight planning agreements.",
         "evidence_ids": [
           "cap-322719749c15",
           "cap-8f4be32d45d0",
@@ -256,7 +243,7 @@
           "jep-2026-04-29-dispatch-2026-2",
           "jep-2026-06-01-korean-dispatch"
         ],
-        "trend_context": "The rolling year establishes Jeppesen as an active market leader in flight planning and crew optimization.",
+        "trend_context": "Jeppesen sustained strong activity across regulatory milestones, dispatch wins, and ForeFlight expansions.",
         "context_evidence_ids": [
           "cap-322719749c15",
           "cap-8f4be32d45d0",
@@ -266,18 +253,18 @@
           "jep-2026-04-29-dispatch-2026-2",
           "jep-2026-06-01-korean-dispatch"
         ],
-        "captured_signals": 123,
-        "linkedin_captures": 60
+        "captured_signals": 126,
+        "linkedin_captures": 63
       }
     },
     {
       "competitor": "Lufthansa Systems",
       "monthly": {
-        "main_movement": "Lufthansa Systems launched the NetLine One integrated planning and operations offering.",
+        "main_movement": "Lufthansa Systems launched NetLine One to integrate airline planning and operations.",
         "evidence_ids": [
           "cap-00feb5d8a8bb"
         ],
-        "trend_context": "Lufthansa Systems has balanced product launches with customer implementations and potential divestment reports.",
+        "trend_context": "Lufthansa Systems advanced integrated planning offerings alongside Lido mPilot chart enhancements and customer deployments.",
         "context_evidence_ids": [
           "browser-0384fbd2ed67",
           "browser-16f3824401f5",
@@ -288,11 +275,11 @@
           "cap-7a2be3b4dd1c",
           "cap-f9e077e6e9b0"
         ],
-        "captured_signals": 7,
-        "linkedin_captures": 7
+        "captured_signals": 5,
+        "linkedin_captures": 5
       },
       "quarterly": {
-        "main_movement": "Lufthansa Systems introduced NetLine One while advancing Lido Flight 4D implementations and exploring unit sales.",
+        "main_movement": "Lufthansa Systems introduced NetLine One and highlighted ongoing Lido Flight 4D implementations and corporate unit evaluations.",
         "evidence_ids": [
           "browser-7d8392514ccb",
           "browser-92bda83d10db",
@@ -300,18 +287,13 @@
           "cap-7a2be3b4dd1c",
           "cap-f9e077e6e9b0"
         ],
-        "trend_context": "Quarterly activity underscores strategic portfolio realignment alongside ongoing customer deployments.",
-        "context_evidence_ids": [
-          "browser-0384fbd2ed67",
-          "browser-16f3824401f5",
-          "browser-88d9d3627aee",
-          "cap-3da496f57068"
-        ],
+        "trend_context": "Context is unavailable.",
+        "context_evidence_ids": [],
         "captured_signals": 26,
         "linkedin_captures": 26
       },
       "yearly": {
-        "main_movement": "Lufthansa Systems expanded Lido mPilot and Flight 4D deployments while announcing strategic restructuring initiatives.",
+        "main_movement": "Lufthansa Systems released new planning software, deployed Lido solutions, and explored strategic divestment options.",
         "evidence_ids": [
           "browser-0384fbd2ed67",
           "browser-16f3824401f5",
@@ -323,7 +305,7 @@
           "cap-7a2be3b4dd1c",
           "cap-f9e077e6e9b0"
         ],
-        "trend_context": "The rolling year reflects active global airline engagement and corporate portfolio evaluation.",
+        "trend_context": "Lufthansa Systems maintained steady engagement through product introductions, airline implementations, and M&A reports.",
         "context_evidence_ids": [
           "browser-0384fbd2ed67",
           "browser-16f3824401f5",
@@ -335,8 +317,8 @@
           "cap-7a2be3b4dd1c",
           "cap-f9e077e6e9b0"
         ],
-        "captured_signals": 47,
-        "linkedin_captures": 46
+        "captured_signals": 46,
+        "linkedin_captures": 45
       }
     },
     {
@@ -344,7 +326,7 @@
       "monthly": {
         "main_movement": "No substantive movement captured in this period.",
         "evidence_ids": [],
-        "trend_context": "Navblue launched digital flight training solutions and secured TransNusa agreements earlier in the year.",
+        "trend_context": "Navblue previously announced digital training solutions, Skywise integrations, and customer adoptions by TransNusa and Pan Am.",
         "context_evidence_ids": [
           "browser-cc81837bbf5f",
           "cap-0081b8a23f8e",
@@ -355,29 +337,23 @@
           "cap-c783586c0440",
           "cap-dd22235f8f28"
         ],
-        "captured_signals": 2,
-        "linkedin_captures": 2
+        "captured_signals": 1,
+        "linkedin_captures": 1
       },
       "quarterly": {
-        "main_movement": "Navblue expanded digital training solutions and integrated flight operations contracts with TransNusa.",
+        "main_movement": "Navblue expanded Skywise collaborations and integrated flight and technical operations for airline customers.",
         "evidence_ids": [
           "browser-cc81837bbf5f",
           "cap-01e4ed7689a6",
           "cap-5c0bfdebae79"
         ],
-        "trend_context": "Quarterly updates emphasize Skywise portfolio expansion and regional customer adoption.",
-        "context_evidence_ids": [
-          "cap-0081b8a23f8e",
-          "cap-4f107cda915f",
-          "cap-a83afe41b236",
-          "cap-c783586c0440",
-          "cap-dd22235f8f28"
-        ],
+        "trend_context": "Context is unavailable.",
+        "context_evidence_ids": [],
         "captured_signals": 22,
         "linkedin_captures": 12
       },
       "yearly": {
-        "main_movement": "Navblue advanced its Skywise integration strategy and secured key customer agreements for return-to-service and fleet performance.",
+        "main_movement": "Navblue integrated with Skywise, launched digital training solutions, and secured customer wins with TransNusa and Pan Am.",
         "evidence_ids": [
           "browser-cc81837bbf5f",
           "cap-0081b8a23f8e",
@@ -388,7 +364,7 @@
           "cap-c783586c0440",
           "cap-dd22235f8f28"
         ],
-        "trend_context": "The rolling year highlights organizational alignment with Airbus Skywise and targeted commercial wins.",
+        "trend_context": "Navblue progressed organizational integration with Skywise and expanded digital suite deployments.",
         "context_evidence_ids": [
           "browser-cc81837bbf5f",
           "cap-0081b8a23f8e",
@@ -399,8 +375,8 @@
           "cap-c783586c0440",
           "cap-dd22235f8f28"
         ],
-        "captured_signals": 49,
-        "linkedin_captures": 23
+        "captured_signals": 47,
+        "linkedin_captures": 22
       }
     },
     {
@@ -408,8 +384,10 @@
       "monthly": {
         "main_movement": "No substantive movement captured in this period.",
         "evidence_ids": [],
-        "trend_context": "Context is unavailable.",
-        "context_evidence_ids": [],
+        "trend_context": "Others captured limited academic and practicum project announcements related to airline innovation.",
+        "context_evidence_ids": [
+          "cap-68e7812e0d8c"
+        ],
         "captured_signals": 6,
         "linkedin_captures": 6
       },
@@ -418,16 +396,20 @@
         "evidence_ids": [],
         "trend_context": "Context is unavailable.",
         "context_evidence_ids": [],
-        "captured_signals": 7,
-        "linkedin_captures": 7
+        "captured_signals": 8,
+        "linkedin_captures": 8
       },
       "yearly": {
-        "main_movement": "No substantive movement captured in this period.",
-        "evidence_ids": [],
-        "trend_context": "Context is unavailable.",
-        "context_evidence_ids": [],
-        "captured_signals": 7,
-        "linkedin_captures": 7
+        "main_movement": "Captured Signals reflected academic and industry practicum project launches involving flight operations concepts.",
+        "evidence_ids": [
+          "cap-68e7812e0d8c"
+        ],
+        "trend_context": "Others recorded occasional innovation project postings across the rolling year.",
+        "context_evidence_ids": [
+          "cap-68e7812e0d8c"
+        ],
+        "captured_signals": 9,
+        "linkedin_captures": 9
       }
     }
   ],
