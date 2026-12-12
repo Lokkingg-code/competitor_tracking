@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:35:40Z",
+  "generated_at": "2026-12-12T21:13:50Z",
   "lookback_days": 365,
   "source_mode": "seed_plus_capture",
   "competitors": [
@@ -12,6 +12,68 @@
     "Others"
   ],
   "signals": [
+    {
+      "id": "browser-930041087448",
+      "competitor": "Others",
+      "date": "2026-12-11",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "low",
+      "severity": 2,
+      "confidence": 0.65,
+      "headline": "Final approach briefing.",
+      "summary": "With Talora Navigation Charts, every screen starts with one question: what does the pilot need right now? #EFB #Pilots #NavigationCharts #Talora #SituationalAwareness",
+      "source_channel": "linkedin",
+      "source_origin": "linkedin",
+      "product_focus": "efb",
+      "product": null,
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Bright Data collector",
+          "url": "https://www.linkedin.com/posts/talora-efb_efb-pilots-navigationcharts-activity-7537110078982754305-rc89"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "brightdata_linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-12T21:14:07+00:00",
+        "source_sha256": "be38f58ea8994e0f73d9fcdef45dd1d26f512d244e7b671c474b6183ce7791e2",
+        "evidence_scope": "captured_preview_only",
+        "title": "Talora promotes Talora Navigation Charts' focus on pilot situational awareness.",
+        "summary": "Talora uses promotional messaging to highlight the pilot-centric design of Talora Navigation Charts. No concrete product updates, releases, or customer developments are established."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-12T21:15:59+00:00",
+        "source_sha256": "be38f58ea8994e0f73d9fcdef45dd1d26f512d244e7b671c474b6183ce7791e2",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "efb",
+        "focus_confidence": 0.8,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
     {
       "id": "cap-da82d9da009b",
       "competitor": "Bytron Skybook",
@@ -1758,6 +1820,70 @@
         "ai_confidence": 1.0,
         "ai_evidence": "",
         "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "cap-81dfd8f878f4",
+      "competitor": "Jeppesen",
+      "date": "2026-12-01",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "The Jeppesen ForeFlight Commercial Aviation Go-to-Market Team is seeking a dynamic and collaborative Solutions…",
+      "summary": "The Jeppesen ForeFlight Commercial Aviation Go-to-Market Team is seeking a dynamic and collaborative Solutions Engineerspecializing in Flight Planning & Dispatch and Flight Deck solutions. The ideal candidate should possess a strong technical backgro <font color=\"",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "ForeFlight",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNW0yN1R4OWdrc2dhTGpRQk5CWXYyTHdPbWl0WHJJQ28ydVRFQlAtcHZtMU1Ub0xBZk05Z01VQjZERVZSNk82T19hVDBXaGtRWXV4TzNRbG5MdXEtS0U0YnNBeHRkRDNJNkc3Uy1QZlV4Vm9xWlBvSWtzdEcyRjVPaTd5VlE2RHlvT2pDMjNBWnozU1Itb1VmNXdPOExCalc3WjhMbnBLQXl6cmVUWmhWLXNUcGFESHc3?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-12T21:14:25+00:00",
+        "source_sha256": "392c898957f4d72a849f5115b7ef8699185cea8f9b57a5cefa3fefc66e5bc634",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen recruits Solutions Engineer for ForeFlight Commercial Aviation flight planning and flight deck solutions.",
+        "summary": "Jeppesen is seeking a Solutions Engineer for its ForeFlight Commercial Aviation Go-to-Market Team, specializing in Flight Planning & Dispatch and Flight Deck solutions. This job posting does not establish any new product releases or customer agreements."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-12T21:16:23+00:00",
+        "source_sha256": "392c898957f4d72a849f5115b7ef8699185cea8f9b57a5cefa3fefc66e5bc634",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": "eff_competitor_watchlist",
+        "model_suggested_product_focus": "other",
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "partnership",
+        "type_auto_applied": true,
         "focus_auto_applied": false
       }
     },
@@ -5379,6 +5505,68 @@
         "evidence_scope": "captured_preview_only",
         "title": "IndiGo adopts Navblue's Skywise A320 Virtual Procedure Trainer for emergency training.",
         "summary": "IndiGo has adopted Navblue's Skywise A320 Virtual Procedure Trainer for use in emergency training."
+      }
+    },
+    {
+      "id": "cap-4b412faff96f",
+      "competitor": "Jeppesen",
+      "date": "2026-11-05",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.6000000000000001,
+      "headline": "Jeppesen Foreflight Ends Paper Charts",
+      "summary": "Jeppesen reported a messaging shift update: Jeppesen Foreflight Ends Paper Charts. Open the linked source to verify details and assess impact for Cathay Technologies.",
+      "source_channel": "rss",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "ForeFlight",
+      "why_it_matters": "Auto-captured signal — verify source and enrich into a battlecard before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JYlhPdE4wMUh0dWVtQ09xc3d1VlBaQklEQUphWXBpYW8yX1BpcUVYemgxWXJTX0ZYT3lvSEMybXpfZkJ1N3RYSEpxLW5iTUc4UW80R2lLRGtjMk0?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "google_news",
+        "rss"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-12T21:14:44+00:00",
+        "source_sha256": "53096628919139ce73c050cc508e68ff7c51d5fa71060e62ca8ff212696f8288",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen announces end of paper chart support for ForeFlight.",
+        "summary": "Jeppesen is ending the use of paper charts within ForeFlight. The provided text does not specify a transition timeline or technical details regarding the change."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-12T21:16:51+00:00",
+        "source_sha256": "53096628919139ce73c050cc508e68ff7c51d5fa71060e62ca8ff212696f8288",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
       }
     },
     {
@@ -14086,6 +14274,69 @@
       }
     },
     {
+      "id": "cap-5084a6ac7c24",
+      "competitor": "Jeppesen",
+      "date": "2026-08-21",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "low",
+      "severity": 2,
+      "confidence": 0.65,
+      "headline": "Years in the making, building off decades of leadership in flight planning and flight…",
+      "summary": "Years in the making, building off decades of leadership in flight planning and flight operations, Jeppesen Dispatch from Jeppesen ForeFlight is landing with operators across the globe. LinkedIn",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "ForeFlight",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdG9oZUFzNWF6dGs3Q0hDLTAxQ1lVWWF1TG9GUXRqMDRHdWEzVzdqLXBMNVdsVkR4cTZPNHRTeHMtbHJTLUxqWW4zYVpCZWd2OVNaMjJ6TUxQeXpZaU1BWHM5V2ZKWE9rRXZ0RXRsQUtLcWNqeXBrUjJGWG5lQzg3N2dyT1UycXJFckpDSF9iZXNpNkQ0WUJDQ1BSd3pSUHZrTHd3cFRHRDdHVTJFeHVaMVlmelp3WHN4Q0JrTA?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-12T21:15:10+00:00",
+        "source_sha256": "eb499b5680e29bdb5e4d116c5e422125aaff1d12316ccbf879156b9c7258ae13",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen introduces Jeppesen Dispatch within the ForeFlight product suite.",
+        "summary": "Jeppesen is promoting the availability of Jeppesen Dispatch to global operators. The text does not establish specific customer names, contract terms, or deployment details."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-12T21:17:17+00:00",
+        "source_sha256": "eb499b5680e29bdb5e4d116c5e422125aaff1d12316ccbf879156b9c7258ae13",
+        "suggested_type": "product_launch",
+        "type_confidence": 0.7,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "original_product_focus": "other",
+        "focus_auto_applied": true
+      }
+    },
+    {
       "id": "browser-2d207adfbd7d",
       "competitor": "Lufthansa Systems",
       "date": "2026-08-19",
@@ -16140,7 +16391,6 @@
         "rss"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
       "ai_classification": {
         "classification_version": 1,
         "model": "gemma-4-26b-a4b-it",
@@ -16156,6 +16406,15 @@
         "ai_evidence": "AI-Powered ClearNOTAMs App",
         "type_auto_applied": false,
         "focus_auto_applied": false
+      },
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-12T21:15:28+00:00",
+        "source_sha256": "fb88b65e5739024a1089cfa443062ef41c354b6c21558706f5c313dc8b0c12c5",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen introduces AI-powered ClearNOTAMs app for ForeFlight flight planning.",
+        "summary": "Jeppesen has announced the ClearNOTAMs application for its ForeFlight product. The app uses AI to simplify flight planning processes."
       }
     },
     {
@@ -19071,7 +19330,7 @@
       "summary": "Airbus expands its Skywise Digital Centre of Excellence in Gdańsk, uniting flight ops and data to drive aviation efficiency and sustainability",
       "source_channel": "press_release",
       "source_origin": "press_release",
-      "product_focus": "other",
+      "product_focus": "adjacent",
       "product": null,
       "why_it_matters": "Direct press release — higher confidence source for competitor product and customer moves.",
       "segment": "Unknown",
@@ -19103,7 +19362,23 @@
         "title": "Navblue expands Skywise Digital Centre of Excellence in Gdańsk.",
         "summary": "Navblue is expanding its Skywise Digital Centre of Excellence in Gdańsk. The expansion aims to integrate flight operations and data to drive aviation efficiency and sustainability."
       },
-      "ai_classification_status": "pending"
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-12T21:17:46+00:00",
+        "source_sha256": "04f0221f1dc7f2baea75ab1c8850e2375f2fd88132d5d8d3037fc508c9270ff4",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "adjacent",
+        "focus_confidence": 0.8,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "original_product_focus": "other",
+        "focus_auto_applied": true
+      }
     },
     {
       "id": "cap-4ad4b3828906",
@@ -20160,6 +20435,45 @@
         "title": "Bytron Aviation Systems releases Skybook 1.49.0 featuring offline voyage sync and new ATIS/ATC keyboard.",
         "summary": "Skybook 1.49.0 introduces a new ATIS/ATC keyboard, Delay Code search, and quicklink modules. The update also includes offline voyage sync and enhanced Record Vault editing and filtering functionality."
       },
+      "ai_classification_status": "pending"
+    },
+    {
+      "id": "cap-36ec736a0f2e",
+      "competitor": "Lufthansa Systems",
+      "date": "2026-03-10",
+      "date_is_estimated": false,
+      "type": "partnership",
+      "priority": "low",
+      "severity": 2,
+      "confidence": 0.65,
+      "headline": "Delivered in close partnership with Lufthansa Systems.",
+      "summary": "𝑻𝒉𝒓𝒐𝒖𝒈𝒉 𝒆𝒙𝒆𝒄𝒖𝒕𝒊𝒐𝒏, 𝒍𝒆𝒈𝒂𝒄𝒚 𝒊𝒔 𝒃𝒖𝒊𝒍𝒕 Yesterday we successfully went live with Netline OPS++ for DHL Express. Delivered in close partnership with Lufthansa Systems.",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "adjacent",
+      "product": null,
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcFM5WmVibTk3OUh2UzhIWjNKTVRTTVBHQWc4S0xoM1ZCeDl2Vy16Q2h5OW1oVklkb3N0Z2xiZU1JOTY4dm9YZ0IzRzMwdVNIeWZRbWlrd1ViMTZQelRpbHRFVDktZ0hoRkh2RFBQZ2FYQXIwb2ZRSmlBVThoX1RMT3UyWnlLNnhwSzVidDZxU1J6R0VxVU5CWE5iZm5sT2JERjVzUklZVHdlbzJmaTA4OFpfQmRLN3MwTmxLZ0xWWjAxLTg1cmItaVRR?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief_status": "pending",
       "ai_classification_status": "pending"
     },
     {
