@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T21:13:50Z",
-  "raw_capture_at": "2026-12-12T21:08:58.590811+00:00",
+  "generated_at": "2026-12-16T01:43:37Z",
+  "raw_capture_at": "2026-12-16T01:40:02.617963+00:00",
   "status": "healthy",
   "required_public_sources": [
     {
@@ -27,13 +27,13 @@
       "kind": "newsroom",
       "url": "https://www.bytron.aero/release-notes/",
       "status": "healthy",
-      "captured_items": 6,
+      "captured_items": 5,
       "errors": []
     }
   ],
   "manual_linkedin": {
     "mode": "brightdata_api",
-    "captured_at": "2026-12-12T21:09:05.813704Z",
+    "captured_at": "2026-12-16T01:40:10.743842Z",
     "captured_items": 2,
     "status": "available"
   },

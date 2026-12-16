@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:13:50Z",
+  "generated_at": "2026-12-16T01:43:37Z",
   "lookback_days": 365,
   "source_mode": "seed_plus_capture",
   "competitors": [
@@ -12,6 +12,239 @@
     "Others"
   ],
   "signals": [
+    {
+      "id": "cap-fbb9c7746055",
+      "competitor": "Lufthansa Systems",
+      "date": "2026-12-15",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "low",
+      "severity": 2,
+      "confidence": 0.65,
+      "headline": "54 aspiring young talents, one seasoned airline process trainer, two companies, one busy city…",
+      "summary": "54 aspiring young talents, one seasoned airline process trainer, two companies, one busy city (Bengaluru) and one calm campus (Infosys@Electronic City). Obviously a good mixture to ramp up the teams for #NetLine and #Lido at Lufthansa Systems India & In LinkedIn",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "adjacent",
+      "product": null,
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS3ZCZlc2WWR3bDl5VDZyRUdBanNrVFlHNzhHU09RMTN3UzhPUVdnRHZzTUMwQ01BdmtrRlJOb2x2OEpYQkdJeDFzLTJFTGtVRXZNWElNenJhbEVyb3FHUG9LT2RETXRHT2ZiT3YyTWRGeXozdGIwc2h2VDhySkFNWmRQMkpQNERaOWpsOFFoeGNMS0Y4WTNZakJZcXI?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-16T01:44:14+00:00",
+        "source_sha256": "a467f3cfc59e43d68b7e26dd6d281a1338bc7f4978e500f9142e9e399db077e3",
+        "evidence_scope": "captured_preview_only",
+        "title": "Lufthansa Systems promotes scaling NetLine and Lido teams through talent training in Bengaluru.",
+        "summary": "Lufthansa Systems describes training 54 new talents and one trainer in Bengaluru to support NetLine and Lido. The post focuses on team ramp-up activities, but no concrete product release or new customer contract is established."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-16T01:48:07+00:00",
+        "source_sha256": "a467f3cfc59e43d68b7e26dd6d281a1338bc7f4978e500f9142e9e399db077e3",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "adjacent",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "browser-50efccd24964",
+      "competitor": "Bytron Skybook",
+      "date": "2026-12-15",
+      "date_is_estimated": false,
+      "type": "feature_change",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "NEW skybook updates to support your operations...",
+      "summary": "✈️ • Fuel Density Default option • Keep Screen Awake mode • ATIS & ATC enhanced cursor • Device Sync upgrade See all of our new updates... https://lnkd.in/eGfhu_pB #airlines #avgeek #aviationindustry #aviation #efb",
+      "source_channel": "linkedin",
+      "source_origin": "linkedin",
+      "product_focus": "eff",
+      "product": "Bytron Skybook",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Bright Data collector",
+          "url": "https://www.linkedin.com/posts/bytron_airlines-avgeek-aviationindustry-activity-7538574333464510464-A6RW"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "brightdata_linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-16T01:44:36+00:00",
+        "source_sha256": "cfbcaa8f0193e73cab9555b6dc2aea9026584d717c6c938723d67d260003d556",
+        "evidence_scope": "captured_preview_only",
+        "title": "Bytron Skybook releases updates including Fuel Density Default, Keep Screen Awake mode, enhanced ATIS/ATC cursor, and Device Sync upgrade.",
+        "summary": "Bytron Skybook has introduced several software updates for its platform. These changes include a Fuel Density Default option, a Keep Screen Awake mode, enhanced cursors for ATIS and ATC, and a device synchronization upgrade."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-16T01:48:26+00:00",
+        "source_sha256": "cfbcaa8f0193e73cab9555b6dc2aea9026584d717c6c938723d67d260003d556",
+        "suggested_type": "feature_change",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "cap-8a6d34c2f615",
+      "competitor": "Jeppesen",
+      "date": "2026-12-14",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "Keeping the right tail on the right flight is a daily puzzle for airline operations teams.",
+      "summary": "Keeping the right tail on the right flight is a daily puzzle for airline operations teams. In the latest issue of Aircraft IT, Jeppesen ForeFlight Product Manager Ajit R.",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "ForeFlight",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMjc4bm5jb1R5MVcxV3lEdmp5SVB1b3Y5ZXR1Z3hEOVVrUDJQdF91dmllbXZvWmlNVTJOaHdCQURBTTUyU01SZEU3d1dNNWtGMTc4eE9waVlvZU04M0VRdUtZRWE2OXp6Zk9QUUpBY3pqMEprbVBlNlk5M191V0RzS1k0Tk5zbmFQLS1DcHZJRGtaX1NwemRteDZhZXlwenlSem5JZG1ldW50RC16VUNBRVk0Yk9XMG0teFhqRV9UUU9HVGU1Rmc?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-16T01:44:51+00:00",
+        "source_sha256": "6824662eb7bf150bbfa50450fb5bfa2c16271a02e9a4b169f540ec8ef1c08224",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen discusses tail assignment challenges in Aircraft IT publication.",
+        "summary": "Jeppesen ForeFlight Product Manager Ajit R. discusses aircraft tail assignment in the Aircraft IT publication. No new product releases, customer wins, or concrete technical updates are established."
+      },
+      "ai_classification_status": "pending"
+    },
+    {
+      "id": "cap-3bdb57fbdab3",
+      "competitor": "Bytron Skybook",
+      "date": "2026-12-14",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "Quality isn’t just our promise. It’s our standard. 🏆 We are proud to announce…",
+      "summary": "🏆 We are proud to announce our ISO 9001:2015 certification, marking a significant milestone in our commitment to quality management, operational excellence and customer satisfaction. At Skybook Global, we co <f",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "Bytron Skybook",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX3NHTnFueHFlSGRoMGR5QVFmaXFSXzB0NkpQajJLTjNhZVlVdlZjNF9yUVMzZnVhNjcyeFBEYzVld3UzZ2lHaG9QZ3FaU3JvVTVjS2RSOFJQWWxXUi1TODdvMXJLNmxsSnY4UnlNRkZSV2dNaElaNGZBdlF4QXpNSk9mdkhMajF0T2N0Nm44NEFXVlc4WUR1eDh4cTZUUWMwQjdqNWp2ajZMc0RjcGFpTzh6MEx2U283b3c?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-16T01:45:10+00:00",
+        "source_sha256": "0bc3ecc18850a4d17ad2195a58d7fde379fbe1957db03294bc451ebcd20d347d",
+        "evidence_scope": "captured_preview_only",
+        "title": "Bytron Skybook announces ISO 9001:2015 certification.",
+        "summary": "Bytron Skybook announced it has achieved ISO 9001:2015 certification. This certification pertains to the company's quality management and operational excellence standards."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-16T01:49:03+00:00",
+        "source_sha256": "0bc3ecc18850a4d17ad2195a58d7fde379fbe1957db03294bc451ebcd20d347d",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
     {
       "id": "browser-930041087448",
       "competitor": "Others",
@@ -14279,8 +14512,8 @@
       "date": "2026-08-21",
       "date_is_estimated": false,
       "type": "messaging_shift",
-      "priority": "low",
-      "severity": 2,
+      "priority": "medium",
+      "severity": 3,
       "confidence": 0.65,
       "headline": "Years in the making, building off decades of leadership in flight planning and flight…",
       "summary": "Years in the making, building off decades of leadership in flight planning and flight operations, Jeppesen Dispatch from Jeppesen ForeFlight is landing with operators across the globe. LinkedIn",
@@ -18408,6 +18641,69 @@
         "ai_confidence": 1.0,
         "ai_evidence": "",
         "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "cap-1b6cb92b937a",
+      "competitor": "Jeppesen",
+      "date": "2026-05-13",
+      "date_is_estimated": false,
+      "type": "feature_change",
+      "priority": "high",
+      "severity": 4,
+      "confidence": 0.65,
+      "headline": "Give pilots a clear, geographical representation of potential atmospheric hazards with the new High-Level…",
+      "summary": "Give pilots a clear, geographical representation of potential atmospheric hazards with the new High-Level Significant Weather layer in Jeppesen FliteDeck Pro. Available in version 5.2, this new feature includes forecasts for four meteorologic factors:",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "ForeFlight FliteDeck Pro",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMS15TEV4S2k1QWVzUXlSM05wYTJtV2tzWld1a3dtQ2pXR3lUWFNCUXpBY05fR3Mzd09weE1ScnltY3ozRElLcF9tS2s0RmltQm9heFVrR2lnU2lWMk1TV2ZoQ25LbUwxZi1IZWZsSThtZEJWcW5hZGxqeXVNaEYzT3ZwRUhKTXZ0MXViUlVqNkRpdlJHT19Ic2xScFRqYUtwMzhVc0hWcHlSTWhCVUUwRDdaVnNoZzFaWUFGQnlzVWhGNGNRQkM4dEtsSWY?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-16T01:46:00+00:00",
+        "source_sha256": "5d13f53dac82e1410e85df1be55b0f6df6679de354e96a41b3e22367416ef945",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen releases FliteDeck Pro version 5.2 featuring a High-Level Significant Weather layer.",
+        "summary": "Jeppesen released version 5.2 of FliteDeck Pro, introducing a High-Level Significant Weather layer. This feature provides geographical representations of four meteorological factors to assist pilots in identifying atmospheric hazards."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-16T01:49:43+00:00",
+        "source_sha256": "5d13f53dac82e1410e85df1be55b0f6df6679de354e96a41b3e22367416ef945",
+        "suggested_type": "feature_change",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "product_launch",
+        "type_auto_applied": true,
         "focus_auto_applied": false
       }
     },
