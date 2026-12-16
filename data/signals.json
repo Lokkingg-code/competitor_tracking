@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:43:37Z",
+  "generated_at": "2026-12-16T16:27:01Z",
   "lookback_days": 365,
   "source_mode": "seed_plus_capture",
   "competitors": [
@@ -12,6 +12,68 @@
     "Others"
   ],
   "signals": [
+    {
+      "id": "cap-dc9f6a969e08",
+      "competitor": "Jeppesen",
+      "date": "2026-12-16",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.6000000000000001,
+      "headline": "How Jeppesen FliteDeck Pro’s Briefing Module brings the electronic flight folder into the EFB",
+      "summary": "Jeppesen reported a messaging shift update: How Jeppesen FliteDeck Pro’s Briefing Module brings the electronic flight folder into the EFB. Open the linked source to verify details and assess impact for Cathay Technologies.",
+      "source_channel": "rss",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "ForeFlight FliteDeck Pro",
+      "why_it_matters": "Auto-captured signal — verify source and enrich into a battlecard before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV0lWRWlsZzJ5ZlB4SHhlOGlKS3V5cG95XzdVOURXWUVJLVpKMEhqNjc1ejlYX2JuZVZMTGRGTWd0di1FalFKaTNwWHB3RDAtYjVaOVNsNnhhXzFBSF9ITlpnSUdwa0xKNlJFQlllRWNhSVNYTGRNWVNPLXkweF83dU5OLWFvYm5qYUVqQkxOOHIycFBhSjZJYlNMSmlSbDFBamNldkVJZm9UcUZ6MnliczQwc0E4SVdFWjR3ZlFUNnpOcE9FbEpsd2FKSlhTbnJjM05mR3ppMEZ2a28?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "google_news",
+        "rss"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-16T16:28:10+00:00",
+        "source_sha256": "ccc930d392492424d6b95e2f69988f37781402faf31b97f0b28b622c3007872a",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen promotes FliteDeck Pro Briefing Module functionality.",
+        "summary": "Jeppesen describes how the FliteDeck Pro Briefing Module integrates electronic flight folders into the EFB. No new product release or customer deployment is established."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-16T16:30:25+00:00",
+        "source_sha256": "ccc930d392492424d6b95e2f69988f37781402faf31b97f0b28b622c3007872a",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
     {
       "id": "cap-fbb9c7746055",
       "competitor": "Lufthansa Systems",
@@ -181,7 +243,22 @@
         "title": "Jeppesen discusses tail assignment challenges in Aircraft IT publication.",
         "summary": "Jeppesen ForeFlight Product Manager Ajit R. discusses aircraft tail assignment in the Aircraft IT publication. No new product releases, customer wins, or concrete technical updates are established."
       },
-      "ai_classification_status": "pending"
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-16T16:30:58+00:00",
+        "source_sha256": "6824662eb7bf150bbfa50450fb5bfa2c16271a02e9a4b169f540ec8ef1c08224",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
     },
     {
       "id": "cap-3bdb57fbdab3",
@@ -4360,6 +4437,68 @@
         "is_ai_related": true,
         "ai_confidence": 1.0,
         "ai_evidence": "AI-Based ATC Transcription",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "cap-7c55e14dc3be",
+      "competitor": "Jeppesen",
+      "date": "2026-11-17",
+      "date_is_estimated": false,
+      "type": "partnership",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.6000000000000001,
+      "headline": "Jeppesen ForeFlight Partners With Archer Aviation to Bring AI Transcription of ATC Radio Calls to ForeFlight Mobile",
+      "summary": "Jeppesen reported a partnership update: Jeppesen ForeFlight Partners With Archer Aviation to Bring AI Transcription of ATC Radio Calls to ForeFlight Mobile. Open the linked source to verify details and assess impact for Cathay Technologies.",
+      "source_channel": "rss",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "ForeFlight",
+      "why_it_matters": "Auto-captured signal — verify source and enrich into a battlecard before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12cVpETnhjcEMyZzRRODNoWXFkTHJvdi1UYV9MaFVKS2xJNGxBcjl3ZTg4aXlONjltdHpVVGpkT200VkVpX1F4MU16STFkMDkwWGg1TEtsRXg3bnZvTHFXYWxoMEdQeDU1Mm10YnE4OTIxMVE?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "google_news",
+        "rss"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-16T16:28:32+00:00",
+        "source_sha256": "ff83a5c2001af1cda83c25da3acb0297c723d1c76a1cfdc5bc3bf90e2e4480d5",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen partners with Archer Aviation to bring AI transcription of ATC radio calls to ForeFlight Mobile.",
+        "summary": "Jeppesen is partnering with Archer Aviation to integrate AI transcription of ATC radio calls into the ForeFlight Mobile application."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-16T16:31:14+00:00",
+        "source_sha256": "ff83a5c2001af1cda83c25da3acb0297c723d1c76a1cfdc5bc3bf90e2e4480d5",
+        "suggested_type": "partnership",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": true,
+        "ai_confidence": 1.0,
+        "ai_evidence": "AI Transcription of ATC Radio Calls",
         "type_auto_applied": false,
         "focus_auto_applied": false
       }
@@ -15586,6 +15725,69 @@
       }
     },
     {
+      "id": "cap-6b12a17f82d4",
+      "competitor": "Aviobook",
+      "date": "2026-07-29",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "AVIOBOOK's Meteomatics Integration Shows Why Weather-Data Architecture Is Becoming the EFB Differentiator My analysis…",
+      "summary": "AVIOBOOK's Meteomatics Integration Shows Why Weather-Data Architecture Is Becoming the EFB Differentiator My analysis here 👉🏻 https://lnkd.in/gwg-48Et #EFB #FlightOps #AviationTechnology #WeatherData LinkedIn",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "AvioBook",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1cxZEZCOG9NdFRUYmpOOHBNbXVtRmhveVhnNFhDSFhUR2x1cktUdF93WnFvNVpkakZ4cWwtQ0c1bEdDZXpNV1BWNTVFbEZpb2tsN09fS2RLVVJZaktpY2RjdGFkdHFfbFYtVWl6cVBud1hLamtZQ0RlcVBKRGg1Wmd3ZTVNWEdkQkVCTXZhQ1hvS0VJdTVFUmVvbUpvazZ0RURrX3lGOVVGM1RqTUE2T2ZB?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-16T16:29:05+00:00",
+        "source_sha256": "5cee9957f3384c78a16b223aab0ce0b04955b173b5d3214327b6734c4fcb5394",
+        "evidence_scope": "captured_preview_only",
+        "title": "Aviobook promotes Meteomatics integration within AvioBook via weather-data architecture analysis.",
+        "summary": "The post analyzes Aviobook's integration with Meteomatics, positioning weather-data architecture as a differentiator for Electronic Flight Bags (EFB). No concrete product release or customer contract is established."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-16T16:31:51+00:00",
+        "source_sha256": "5cee9957f3384c78a16b223aab0ce0b04955b173b5d3214327b6734c4fcb5394",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.8,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "partnership",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
+    },
+    {
       "id": "cap-f37bb149ce93",
       "competitor": "Jeppesen",
       "date": "2026-07-28",
@@ -19681,7 +19883,7 @@
       "competitor": "Jeppesen",
       "date": "2026-04-21",
       "date_is_estimated": false,
-      "type": "product_launch",
+      "type": "feature_change",
       "priority": "high",
       "severity": 4,
       "confidence": 0.6000000000000001,
@@ -19721,7 +19923,23 @@
         "title": "Jeppesen introduces Emergency Glide Mode for ForeFlight.",
         "summary": "Jeppesen has introduced an Emergency Glide Mode feature for ForeFlight. This functionality is intended to assist pilots during engine-failure situations."
       },
-      "ai_classification_status": "pending"
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-16T16:32:16+00:00",
+        "source_sha256": "2fd83880c96a6c192499ee20d4b217e3f8e339445a03ed3de121b8cb814549f6",
+        "suggested_type": "feature_change",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "product_launch",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
     },
     {
       "id": "cap-c9b0ff7f8b95",
@@ -19900,8 +20118,16 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
-      "ai_classification_status": "pending"
+      "ai_classification_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-16T16:29:32+00:00",
+        "source_sha256": "0cae09fe16fbb2926a145bd628f9feaef3729aa675d5a5273363202a9f26cb85",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen announces ForeFlight FliteDeck Pro 5.2 release.",
+        "summary": "Jeppesen announces the public release of ForeFlight FliteDeck Pro 5.2, noting the increasing prevalence of GNSS jamming and spoofing. The provided text does not specify the new features or functional changes included in this release."
+      }
     },
     {
       "id": "cap-104a70dfc459",
@@ -20769,8 +20995,16 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
-      "ai_classification_status": "pending"
+      "ai_classification_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-16T16:30:00+00:00",
+        "source_sha256": "bb303ce629c89c561d89c4686d872d069fc9269772b36c89d487700d24705e8f",
+        "evidence_scope": "captured_preview_only",
+        "title": "Lufthansa Systems completes Netline OPS++ deployment for DHL Express.",
+        "summary": "Lufthansa Systems reports the successful go-live of Netline OPS++ for DHL Express. The deployment was delivered in partnership with Lufthansa Systems."
+      }
     },
     {
       "id": "cap-41bf2a75a720",
