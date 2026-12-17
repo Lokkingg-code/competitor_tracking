@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:27:01Z",
+  "generated_at": "2026-12-17T12:02:20Z",
   "lookback_days": 365,
   "source_mode": "seed_plus_capture",
   "competitors": [
@@ -66,6 +66,68 @@
         "type_confidence": 0.9,
         "suggested_product_focus": "eff",
         "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "browser-3116e6e50558",
+      "competitor": "Others",
+      "date": "2026-12-16",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "low",
+      "severity": 2,
+      "confidence": 0.65,
+      "headline": "A new aircraft type.",
+      "summary": "For most flight operations, that's when chart management starts to hurt: new chart packages, new device configurations, another round of manual work. #EFB #FlightOps #NavigationCharts #Scalability #Talora",
+      "source_channel": "linkedin",
+      "source_origin": "linkedin",
+      "product_focus": "efb",
+      "product": null,
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Bright Data collector",
+          "url": "https://www.linkedin.com/posts/talora-efb_efb-flightops-navigationcharts-activity-7538902539002597376-Y9P1"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "brightdata_linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-17T12:03:56+00:00",
+        "source_sha256": "c43628f54f7a5685cc6393d8f8f3f2ae103c074385a4b615032355c4e70f646b",
+        "evidence_scope": "captured_preview_only",
+        "title": "Talora promotes content regarding chart management challenges during aircraft type transitions.",
+        "summary": "Talora discusses the manual workload and device configuration challenges associated with managing navigation charts for new aircraft types. No concrete product release or change is established."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-17T12:06:41+00:00",
+        "source_sha256": "c43628f54f7a5685cc6393d8f8f3f2ae103c074385a4b615032355c4e70f646b",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "efb",
+        "focus_confidence": 0.8,
         "focus_rule_override": null,
         "is_ai_related": false,
         "ai_confidence": 1.0,
@@ -4874,6 +4936,69 @@
         "ai_confidence": 1.0,
         "ai_evidence": "",
         "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "cap-0dbc7e7305f0",
+      "competitor": "Lufthansa Systems",
+      "date": "2026-11-12",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "low",
+      "severity": 2,
+      "confidence": 0.65,
+      "headline": "Discover What's New in NetLine at the Slot Conference in Budapest!",
+      "summary": "Lufthansa Systems reported a partnership update: Discover What's New in NetLine at the Slot Conference in Budapest!. Open the linked source to verify details and assess impact for Cathay Technologies.",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "adjacent",
+      "product": null,
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaGtrTF9CZHZ0QUhFYTBEcG8tc1BEVzF0VmVxWFk1MkphRUhuZjJBQ19DU1FHVFlZelNMLWhRNVJLNTM0MkpEa2dHR3pYc3dlVElzY2I1OGVXc3JZdlhZU3gyUVFpRkM1RjN2MjRGeWR5dVJNUEFUWm0tU2dwY2RDZDAxXzVDbkJCZDdDcktNbUttM1lMUjNrZzlRQnRNVDUyU0JVLVVydlAtai1BWjIzZU5PN3h3dHEzUldaMWFjRQ?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-17T12:04:24+00:00",
+        "source_sha256": "090f886dfe50e7a100f5f3cebc8b4eade25bdf2e6ce0547d2fd34fc9353c27c5",
+        "evidence_scope": "captured_preview_only",
+        "title": "Lufthansa Systems promotes NetLine at the Slot Conference in Budapest.",
+        "summary": "Lufthansa Systems is promoting its NetLine product at the Slot Conference in Budapest. The text does not establish any new product developments or releases."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-17T12:07:10+00:00",
+        "source_sha256": "090f886dfe50e7a100f5f3cebc8b4eade25bdf2e6ce0547d2fd34fc9353c27c5",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "adjacent",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "partnership",
+        "type_auto_applied": true,
         "focus_auto_applied": false
       }
     },
@@ -19100,6 +19225,60 @@
       }
     },
     {
+      "id": "cap-bb44cbf18e66",
+      "competitor": "Jeppesen",
+      "date": "2026-05-04",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "As a Turkish Airlines Crew Planning Team, we attended the CDP event in Gothenburg hosted by Jeppesen ForeFlight.",
+      "summary": "As a Turkish Airlines Crew Planning Team, we attended the CDP event in Gothenburg hosted by Jeppesen ForeFlight. I had the chance to connect with professionals from Jeppesen Team and different airlines.",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "ForeFlight",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVnE0VkxvYURiZnA1ZFpXMzhFR0Z1ZXlUYVp0NjU2aXZQdVRCaUVBMnZLakZPYkg3RC1kbUFLS3hrZE9Pd09VamQza0tLLWpQaEVsWnFaaVhRdHZKbUNkZU1lQTZwaWtxb3ZpNEd5bk5WZ0JSV0xVLXBReE81REM3enotbGRLazZZWjFGRDNqLTRUcEN4Uk1HSXVPV21LLUhwSDNtUEdEc3pmQTdSRGdUSlhBZFV6dXgxWHQ1TWN5QkpycTVrWDlCNmRXNWJmMjd3XzRr?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief_status": "pending",
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-17T12:07:35+00:00",
+        "source_sha256": "e33787af2c3ae0f39b0254e9a15fce26ea8ea1583df128ad125032ec8f199178",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
       "id": "jep-2026-04-29-dispatch-2026-2",
       "competitor": "Jeppesen",
       "date": "2026-04-29",
@@ -19986,7 +20165,22 @@
         "title": "Jeppesen promotes ForeFlight's role in terminal airspace reimagining for the Airports Authority of India (AAI).",
         "summary": "Jeppesen highlights ForeFlight's support for the Airports Authority of India (AAI) regarding terminal airspace reimagining. The text is promotional and establishes no new contract, product release, or specific deployment details."
       },
-      "ai_classification_status": "pending"
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-17T12:08:23+00:00",
+        "source_sha256": "f9f3d7d7f10fe52b307a377f5a711afdeb756130cd70fd1f314ebf93ff54cb94",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.7,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
     },
     {
       "id": "cap-0081b8a23f8e",
@@ -20182,6 +20376,53 @@
         "reason": "User-defined EFF competitor/product watchlist; explicit Connect, unrelated ForeFlight, hiring, and adjacent-system exceptions are preserved.",
         "reviewed_at": "2026-10-16T03:19:34+00:00"
       }
+    },
+    {
+      "id": "cap-99f410154302",
+      "competitor": "Navblue",
+      "date": "2026-04-10",
+      "date_is_estimated": false,
+      "type": "partnership",
+      "priority": "low",
+      "severity": 2,
+      "confidence": 0.65,
+      "headline": "Airbus has launched a dedicated Skywise subsidiary, integrating its Skywise digital services and Navblue…",
+      "summary": "Airbus has launched a dedicated Skywise subsidiary, integrating its Skywise digital services and Navblue flight operations tools to help airlines streamline operations. Skywise CEO Marc Lemeilleur highlights the importance of integrated",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "other",
+      "product": null,
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONm9ncFcyOGFRQWlJX2hNTks4NXg5YUtuX09KQ0ZqTVpEZlRRTFN6RkNaaC1LRHMtUC1HOEpyTUhoOGJxNkNRck1aR2ZIYTdZeUp5TmJueU0xajZjVXg0cG9xa3k3eTRhUUMzUkt2Q1g1YTB4b0pwaUtUeUY1OWo5VnZlano3NVRlOGdaa2xIeE9lY3lwRnNKbl8xSHpnMFVQUTdmRlVGbzJ3U3ZtbnpTUDUwc01lT1F0X2N3aWxqNE5rYjVDdXU1Y01wbVJTZkpaQUd3UEptdw?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-17T12:05:36+00:00",
+        "source_sha256": "fba45ec1c14b826a8f5ed5f6c912ef5558cf608ba295e9b7bafb21e949e64b64",
+        "evidence_scope": "captured_preview_only",
+        "title": "Navblue flight operations tools integrated into newly launched Airbus Skywise subsidiary.",
+        "summary": "Airbus has launched a dedicated Skywise subsidiary that integrates Skywise digital services with Navblue flight operations tools. This move aims to help airlines streamline operations through integrated digital and flight operation services."
+      },
+      "ai_classification_status": "pending"
     },
     {
       "id": "cap-dd22235f8f28",
@@ -21418,8 +21659,16 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
-      "ai_classification_status": "pending"
+      "ai_classification_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-17T12:06:16+00:00",
+        "source_sha256": "8140a689ec83a0d11cfac5088b09b27df7b26bea3f7b665a969c6681c4b5f3f6",
+        "evidence_scope": "captured_preview_only",
+        "title": "Flightman initiates Practicum Project at DCU Business School regarding airline innovation.",
+        "summary": "Flightman has started a Practicum Project at DCU Business School to explore airline innovation. No concrete product developments, contract terms, or new deployments are established."
+      }
     },
     {
       "id": "cap-d526316e878e",
