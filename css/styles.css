@@ -1485,3 +1485,53 @@ code {
     color: var(--text-muted);
   }
 }
+
+.rfp-page .metrics { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.rfp-page .metric-focus { border-top-color: var(--gold); }
+.rfp-focus { display: inline-flex; align-items: center; padding: 2px 7px; border: 1px solid currentColor; border-radius: var(--radius-control); font: 600 11px "IBM Plex Mono", ui-monospace, monospace; }
+.rfp-focus-eff { color: var(--gold); background: color-mix(in srgb, var(--gold) 14%, transparent); }
+.rfp-focus-planning { color: var(--teal-bright); }
+.rfp-focus-efb, .rfp-focus-adjacent { color: var(--text-muted); border-color: var(--border-strong); font-weight: 500; }
+.rfp-page .metric .value { font-family: "IBM Plex Mono", ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+.rfp-toolbar { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px 14px; }
+.rfp-toolbar .control { flex: 0 1 180px; }
+.rfp-toolbar .rfp-search { flex: 1 1 260px; }
+.rfp-toggle { display: inline-flex; align-items: center; gap: 8px; min-height: 38px; font-size: 13px; font-weight: 600; cursor: pointer; }
+.rfp-toggle input { width: 16px; height: 16px; margin: 0; accent-color: var(--teal); }
+.rfp-panel { overflow: hidden; }
+.rfp-list { display: grid; }
+.rfp-row { display: grid; grid-template-columns: 104px minmax(0, 1fr) 128px 92px minmax(0, 0.55fr); gap: 14px; align-items: start; padding: 12px 16px; border-top: 1px solid var(--border); }
+.rfp-row.header { padding-block: 9px; border-top: 0; color: var(--text-muted); font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+#rfpRows .rfp-row:hover { background: var(--bg-row-hover); }
+.rfp-notice { display: grid; gap: 4px; min-width: 0; }
+.rfp-title { font-weight: 600; overflow-wrap: anywhere; }
+.rfp-title a { color: var(--text); text-decoration: none; }
+.rfp-title a:hover, .rfp-title a:focus-visible { color: var(--teal-bright); text-decoration: underline; }
+.rfp-notice small { color: var(--text-muted); font-size: 12px; overflow-wrap: anywhere; }
+.rfp-status { display: inline-flex; align-items: center; gap: 6px; padding: 3px 8px; border: 1px solid currentColor; border-radius: var(--radius-control); font: 500 11px "IBM Plex Mono", ui-monospace, monospace; text-transform: uppercase; white-space: nowrap; }
+.rfp-status::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.rfp-status-open { color: var(--ok); }
+.rfp-status-planned { color: var(--gold); }
+.rfp-status-awarded { color: var(--teal-bright); }
+.rfp-status-closed, .rfp-status-unknown { color: var(--text-muted); }
+.rfp-status-cancelled { color: var(--risk); }
+.rfp-deadline { display: grid; gap: 2px; font-size: 12px; font-variant-numeric: tabular-nums; }
+.rfp-deadline small { color: var(--text-muted); font-size: 11px; }
+.rfp-deadline.is-urgent small { color: var(--amber); font-weight: 600; }
+.rfp-value { font: 500 12px "IBM Plex Mono", ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+.rfp-chips { display: flex; flex-wrap: wrap; gap: 5px; min-width: 0; }
+.rfp-empty { margin: 0; padding: 18px 16px; color: var(--text-muted); }
+.rfp-footer #rfpSources { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+.rfp-source::before { content: "●"; margin-right: 5px; }
+.rfp-source-ok::before { color: var(--ok); }
+.rfp-source-error::before { color: var(--risk); }
+.rfp-source-skipped::before { color: var(--text-muted); }
+
+@media (max-width: 860px) {
+  .rfp-page .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rfp-row.header { display: none; }
+  .rfp-row { grid-template-columns: minmax(0, 1fr) auto; gap: 8px 12px; }
+  .rfp-row > :nth-child(2), .rfp-row > :nth-child(5) { grid-column: 1 / -1; }
+  .rfp-row > :nth-child(3) { grid-row: 1; grid-column: 2; text-align: right; }
+  .rfp-row > :nth-child(4):not(:empty) { grid-column: 1 / -1; }
+}

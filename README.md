@@ -49,6 +49,24 @@ Required GitHub Actions secrets and optional configuration:
 - `BRIGHTDATA_API_KEY`: required for Bright Data LinkedIn capture.
 - `GEMINI_API_KEY`: used for AI enrichment and generated insight summaries.
 - `SEARXNG_BASE_URL`: optional Actions variable for public-news search through a SearXNG instance.
+- `SAM_GOV_API_KEY`: optional secret that adds US federal opportunities to the RFP radar.
+
+### RFP Radar
+
+`scripts/capture/capture_rfps.py` writes `data/rfps.json` for the **RFP radar** page. It searches public procurement notices for EFB, electronic flight folder, flight planning, dispatch, briefing and aeronautical-chart work, and records named competitors:
+
+- TED (EU), Find a Tender (UK), CanadaBuys, SECOP II (Colombia), PNCP (Brazil) and World Bank notices need no keys. EFF, EFB and flight-planning terms are also searched in Spanish, Portuguese and other EU languages.
+- With `AIRTABLE_API_TOKEN`, `scripts/export_rfp_portals.py` exports each airline's Airtable **RFP Website** to the git-ignored `data/raw/capture_rfp-portals.json`; the capture then checks those public pages for EFF, EFB and flight-planning notices. Only matching notice links are published; the portal list stays out of git, and login-only or bot-protected portals are counted as blocked, not bypassed.
+- SAM.gov (US) runs when `SAM_GOV_API_KEY` is set; SearXNG adds web discovery when `SEARXNG_BASE_URL` is set.
+- Search phrases, relevance patterns and exclusions live in `scripts/capture/rfp_sources.json`.
+- Awards and closed notices stay for the lookback window (default 730 days); open notices without a deadline close after 60 days.
+- Find a Tender is scanned incrementally from the previous run, up to 15 pages per run; the first 30-day backfill catches up over several daily runs.
+
+Private airlines usually run invitation-only RFPs, so this view covers public buyers (state carriers, air forces, airports, regulators) rather than the whole market.
+
+```sh
+python3 scripts/capture/capture_rfps.py
+```
 
 Add secrets under **Settings → Secrets and variables → Actions**. Never put API keys in source files or commit them. For model names and AI behavior, see [docs/AI_CONNECTION.md](docs/AI_CONNECTION.md).
 

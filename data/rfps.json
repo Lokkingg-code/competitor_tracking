@@ -1,0 +1,613 @@
+{
+  "generated_at": "2026-11-26T02:08:38+00:00",
+  "lookback_days": 730,
+  "sources": [
+    {
+      "source": "ted",
+      "label": "TED · EU",
+      "status": "ok",
+      "count": 14,
+      "message": null
+    },
+    {
+      "source": "find_tender",
+      "label": "Find a Tender · UK",
+      "status": "ok",
+      "count": 0,
+      "message": null
+    },
+    {
+      "source": "canadabuys",
+      "label": "CanadaBuys · Canada",
+      "status": "ok",
+      "count": 0,
+      "message": null
+    },
+    {
+      "source": "secop",
+      "label": "SECOP II · Colombia",
+      "status": "ok",
+      "count": 4,
+      "message": null
+    },
+    {
+      "source": "pncp",
+      "label": "PNCP · Brazil",
+      "status": "ok",
+      "count": 1,
+      "message": null
+    },
+    {
+      "source": "world_bank",
+      "label": "World Bank",
+      "status": "ok",
+      "count": 0,
+      "message": null
+    },
+    {
+      "source": "airline_portal",
+      "label": "Airline portals · Airtable",
+      "status": "skipped",
+      "count": 0,
+      "message": "No Airtable RFP Website list (needs AIRTABLE_API_TOKEN)"
+    },
+    {
+      "source": "sam_gov",
+      "label": "SAM.gov · US",
+      "status": "skipped",
+      "count": 0,
+      "message": "SAM_GOV_API_KEY is not set"
+    },
+    {
+      "source": "searxng",
+      "label": "SearXNG web search",
+      "status": "skipped",
+      "count": 0,
+      "message": "SEARXNG_BASE_URL is not set"
+    }
+  ],
+  "cursors": {
+    "find_tender": {
+      "scanned_to": "2026-11-02T09:33:07+00:00",
+      "complete": false,
+      "pages": 15
+    }
+  },
+  "count": 19,
+  "items": [
+    {
+      "id": "rfp-ted-3b7fcd9bf0ab",
+      "source": "ted",
+      "source_label": "TED · EU",
+      "native_id": "d5cf6dd8-c8c8-4bdf-8b58-24b8364f81a8",
+      "title": "Poland – Aviation ground support software package – Zakup licencji i aktualizacji dokumentacji nawigacyjnej niezbędnej do wykonywania operacji lotniczych przez Lotnicze Pogotowie Ratunkowe w podziale na zadania",
+      "summary": "1) dostawa licencji oraz aktualizacji EFB (Electronic Flight Bag) dla samolotów, w zakresie oprogramowania do planowania lotów z funkcją DISPATCH + ANALIZA PASA + Active NavLog + Tracking dla 2 samolotów LJ75 oraz jednego samolotu P180. Bazy danych kart podejść obejmujące swoim zakresem: • Worldwide (WW IFR + VFR EUROPE) wraz z aktualizacjami dla 8 jednoczesnych użytkowników ( LJ75 szt. 2 – Garmin) . • EUR, EEU, MES, MIL(EUROPE) (IFR) wraz z aktualizacjami dla 4 jednoczesnych użytkowników ( P180 szt. 1 – Proline 21 ). 2) dostawa licencji oraz aktualizacji EFB (Electronic Flight Bag) dla śmigłowców, w zakresie oprogramowania do planowania lotów z funkcją DISPATCH dla 27 śmigłowców EC135. Bazy danych kart podejść obejmujące swoim zakresem: • EAS+GER (IFR) + CENTRAL EUR (VFR) oraz wraz z aktualizacjami dla 80 jednoczesnych użytkowników. 3) dostawa licencji oraz aktualizacji programu do planowania lotów VFR do użycia jako pomoc w planowaniu i nawigowaniu w lotach VFR. 1) dostawa Bazy NavData oraz mapy IFIS dla samolotu P180 Piaggio Avanti II (Rockwell Collins) wraz z aktualizacją deklinacji magnetycznej. 2) dostawa Systemu EGPWS oraz deklinacji magnetycznej dla samolotu P180 Piaggio Av",
+      "url": "https://ted.europa.eu/en/notice/-/detail/816835-2026",
+      "buyer": "Lotnicze Pogotowie Ratunkowe",
+      "country": "POL",
+      "region": "Europe",
+      "published": "2026-11-24",
+      "deadline": "2026-12-14",
+      "status": "open",
+      "notice_type": "cn-standard",
+      "value": null,
+      "matched_terms": [
+        "Flight planning",
+        "EFB",
+        "Aeronautical charts"
+      ],
+      "competitors": [],
+      "supplier": "",
+      "first_seen": "2026-11-25T09:43:07+00:00",
+      "last_seen": "2026-11-26T02:08:38+00:00",
+      "focus": "planning"
+    },
+    {
+      "id": "rfp-ted-89bc6c07cc54",
+      "source": "ted",
+      "source_label": "TED · EU",
+      "native_id": "37e1a9ac-f17e-40ae-8d1a-bdeb4ed01bc4",
+      "title": "Poland – Database and operating software package – Dostawa produktów nawigacyjnych",
+      "summary": "1. Przedmiotem zamówienia jest dostawa produktów nawigacyjnych. 2. W ramach niniejszego zamówienia, Zamawiający przewiduje zamówienie podstawowe oraz - zgodnie z art. 441 ust. 1 Ustawy - zamówienie w ramach opcji. 3. Zamówienie podstawowe obejmuje: 1) Dostęp do bazy danych nawigacyjnych Jeppesen do FMS Navigation Database ARINC 424 lub równoważne – licencja dla 16 samolotów C-295M; 2) Subskrypcja rocznej aktualizacji Navdata region: Central Europe i Europa Wschodnia (International) urządzenia GPS 155XL lub równoważne, zabudowanych na wojskowych statkach powietrznych: dla śmigłowców stacjonujących w 3. GPR: 1 śmigłowiec Mi-8; 3) Subskrypcja rocznej aktualizacji Navdata region: Central Europe i Europa Wschodnia NAVIGATION DATE - (International) wraz z OBSTACLE - Worldwide, SafeTaxi, Basemap, Terrain (Atlantic North), FliteCharts dla urządzenia GPS GTN 625Xi lub równoważne, zabudowanych na wojskowych statkach powietrznych: dla wszystkich śmigłowców stacjonujących w 3. GPR: 3 śmigłowce Mi-8. 4. Zamówienie w ramach opcji obejmuje: 1) Dostawę Fore Flight Dispatch lub równoważne – licencja dla wszystkich samolotów stacjonujących w 8.BLTr. – 24 samoloty.",
+      "url": "https://ted.europa.eu/en/notice/-/detail/778152-2026",
+      "buyer": "8. Baza Lotnictwa Transportowego w Krakowie - Balicach",
+      "country": "POL",
+      "region": "Europe",
+      "published": "2026-11-09",
+      "deadline": null,
+      "status": "open",
+      "notice_type": "cn-standard",
+      "value": null,
+      "matched_terms": [
+        "Flight dispatch",
+        "Aeronautical charts"
+      ],
+      "competitors": [
+        "Jeppesen",
+        "ForeFlight"
+      ],
+      "supplier": "",
+      "first_seen": "2026-11-25T09:43:07+00:00",
+      "last_seen": "2026-11-26T02:08:38+00:00",
+      "focus": "planning"
+    },
+    {
+      "id": "rfp-ted-f072cf6a7d69",
+      "source": "ted",
+      "source_label": "TED · EU",
+      "native_id": "363e2737-bf56-4b0b-849b-99e9a3a3191e",
+      "title": "Poland – Database and operating software package – Dostawa aktualizacji map i baz danych do samolotów CASA C-295M i M-28B/PT GC w ramach 3 zadań",
+      "summary": "Przedmiotem zamówienia jest aktualizacja bazy danych nawigacyjnych do systemu Rockwell Collins Przedmiotem zamówienia jest aktualizacja bazy danych terenu do systemu Honeywell 1.Przedmiotem zamówienia jest aktualizacja map i baz danych nawigacyjnych do systemu EuroAvionics",
+      "url": "https://ted.europa.eu/en/notice/-/detail/745083-2026",
+      "buyer": "8. Baza Lotnictwa Transportowego w Krakowie - Balicach",
+      "country": "POL",
+      "region": "Europe",
+      "published": "2026-10-27",
+      "deadline": null,
+      "status": "open",
+      "notice_type": "cn-standard",
+      "value": null,
+      "matched_terms": [
+        "Jeppesen"
+      ],
+      "competitors": [],
+      "supplier": "",
+      "first_seen": "2026-11-25T09:43:07+00:00",
+      "last_seen": "2026-11-26T02:08:38+00:00",
+      "focus": "adjacent"
+    },
+    {
+      "id": "rfp-ted-d0fca89f069f",
+      "source": "ted",
+      "source_label": "TED · EU",
+      "native_id": "dfaa22f7-2986-4726-abac-74ac9daeb419",
+      "title": "Romania – Data supply services – REVIZIE PENTRU DOCUMENTAȚIA DE ZBOR – HĂRȚI DE NAVIGAȚIE ȘI UP-DATE A BAZELOR DE DATE DE NAVIGAȚIE AERIANĂ PENTRU PERIOADA 2026 - 2028",
+      "summary": "1. Abonament Jeppesen NavData Garmin GNS 400/500 – acoperire internațională - 4 buc 2. Abonament Jeppesen NavData Garmin GNS 400/500 – acoperire Statele Unite și Canada - 2 buc 3. Abonament Garmin NavData pentru GPSMAP 695 acoperire - 8 buc 4. Abonament Garmin International Standard PilotPak pentru An-26/An-30 - 8 buc 5. Abonament Garmin Europe Database Bundle pentru IAR 330 L-RK - 10 buc 6. Abonament acces actualizare echipamente avionică Garmin (An-26/An-30 și IAR 330 L-RK) - 5 buc 1. Abonamente hărți electronice Jeppesen pentru aplicația ForeFlight MFB – acoperire globală (Worldwide) - 40 buc 1. Abonament ForeFlight MFB (Military Flight Bag) ONE - 40 buc 2. Abonament SkyDemon Corporate - 20 buc 3. Abonament Garmin Pilot Premium - 10 buc 4. Abonament acces Flight Radar 24 GOLD - 5 buc",
+      "url": "https://ted.europa.eu/en/notice/-/detail/419410-2026",
+      "buyer": "UNITATEA MILITARA 01961",
+      "country": "ROU",
+      "region": "Europe",
+      "published": "2026-06-18",
+      "deadline": null,
+      "status": "awarded",
+      "notice_type": "can-standard",
+      "value": {
+        "amount": 307282.5,
+        "currency": "RON"
+      },
+      "matched_terms": [
+        "Aeronautical charts"
+      ],
+      "competitors": [
+        "Jeppesen",
+        "ForeFlight"
+      ],
+      "supplier": "",
+      "first_seen": "2026-11-25T09:43:07+00:00",
+      "last_seen": "2026-11-26T02:08:38+00:00",
+      "focus": "adjacent"
+    },
+    {
+      "id": "rfp-ted-70f2f5f4f89f",
+      "source": "ted",
+      "source_label": "TED · EU",
+      "native_id": "d8fd9de8-7303-4737-a0ee-ace58057ee89",
+      "title": "Netherlands – IT services: consulting, software development, Internet and support – Military Flight Planning Tool",
+      "summary": "The scope of the contract involves the Delivery, Integration, Installation, Maintenance and make Ready for Use of a Military Flight Planning Tool comprising of software and staff services. The Military Flight Planning Tool is a specialized software application designed to assist personnel in efficiently planning and executing flight missions. It integrates various data sources and functionalities, including weather forecasts, airspace restrictions, aircraft performance parameters, mission objectives, and logistical considerations. This tool aids in optimizing flight routes, fuel consumption, air-to-air refuelling and mission timelines while ensuring compliance with safety regulations and operational requirements.",
+      "url": "https://ted.europa.eu/en/notice/-/detail/112650-2026",
+      "buyer": "Ministerie van Defensie",
+      "country": "NLD",
+      "region": "Europe",
+      "published": "2026-02-17",
+      "deadline": null,
+      "status": "awarded",
+      "notice_type": "can-standard",
+      "value": {
+        "amount": 19279910.0,
+        "currency": "EUR"
+      },
+      "matched_terms": [
+        "Flight planning"
+      ],
+      "competitors": [],
+      "supplier": "",
+      "first_seen": "2026-11-25T09:43:07+00:00",
+      "last_seen": "2026-11-26T02:08:38+00:00",
+      "focus": "planning"
+    },
+    {
+      "id": "rfp-ted-d1cd194d400d",
+      "source": "ted",
+      "source_label": "TED · EU",
+      "native_id": "d1807556-1f40-43cf-9ce6-71346f6a4bd3",
+      "title": "Poland – Database and operating software package – Dostawa produktów nawigacyjnych",
+      "summary": "1. Przedmiotem zamówienia jest dostawa produktów nawigacyjnych, obejmująca: 1) Dostawa Fore Flight Dispatch lub równoważne – licencja dla wszystkich samolotów stacjonujących w 8.BLTr. – 24 samoloty; 2) Dostęp do bazy danych nawigacyjnych Jeppesen do FMS Navigation Database ARINC 424 lub równoważne – licencja dla 16 samolotów C-295M; 3) Subskrypcja rocznej aktualizacji Navdata region: Central Europe i Europa Wschodnia (International) urządzenia GPS 155XL zabudowanych na wojskowych statkach powietrznych lub równoważne: dla śmigłowców stacjonujących w 3. GPR: 2 śmigłowce Mi-8; 4) Subskrypcja rocznej aktualizacji Navdata region: Central Europe i Europa Wschodnia NAVIGATION DATE - (International) wraz z OBSTACLE - Worldwide, SafeTaxi, Basemap, Terrain (Atlantic North), FliteCharts dla urządzenia GPS GTN 625Xi zabudowanych na wojskowych statkach powietrznych lub równoważne: dla wszystkich śmigłowców stacjonujących w 3. GPR: 2 śmigłowiec Mi-8.",
+      "url": "https://ted.europa.eu/en/notice/-/detail/859676-2025",
+      "buyer": "8. Baza Lotnictwa Transportowego w Krakowie - Balicach",
+      "country": "POL",
+      "region": "Europe",
+      "published": "2025-12-23",
+      "deadline": null,
+      "status": "awarded",
+      "notice_type": "can-standard",
+      "value": null,
+      "matched_terms": [
+        "Flight dispatch",
+        "Aeronautical charts"
+      ],
+      "competitors": [
+        "Jeppesen",
+        "ForeFlight"
+      ],
+      "supplier": "",
+      "first_seen": "2026-11-25T09:43:07+00:00",
+      "last_seen": "2026-11-26T02:08:38+00:00",
+      "focus": "planning"
+    },
+    {
+      "id": "rfp-ted-701320884904",
+      "source": "ted",
+      "source_label": "TED · EU",
+      "native_id": "65db4db1-772b-4ec6-91f6-88559d25e949",
+      "title": "Poland – Database and operating software package – Dostawa aktualizacji map i baz danych do samolotów CASA C-295M i M-28B/PT GC w ramach 3 zadań",
+      "summary": "1. Przedmiotem zamówienia jest dostawa następujących baz danych: 1.1 Zadanie nr 1: - FMS Navigation Database Subscription (EAP West coverage), typ bazy danych: PZL-C-22-ILS- Europe/Asia/Pacific Subscription, format danych ODL i MPS lub równoważna 1. Przedmiotem zamówienia jest dostawa następujących baz danych: 1.1 Zadanie nr 2: - EGPWS Terrain Database Subscription: Atlantic (A)/Pacific (P)/Americas (N) coverage lub równoważna - EGPWS Terrain Database Subscription: Worldwide coverage lub równoważna 1. Przedmiotem zamówienia jest dostawa następujących baz danych: 1.1 Zadanie nr 3: - EuroAvionics Maps Subscription lub równoważna - EuroAvionics Database Subscription: Jeppesen Air Navigation Database - obszar Świat lub równoważna - EuroAvionics Database Subscription: Jeppesen Obstacle Database - obszar Europa lub równoważna",
+      "url": "https://ted.europa.eu/en/notice/-/detail/858155-2025",
+      "buyer": "8. Baza Lotnictwa Transportowego w Krakowie - Balicach",
+      "country": "POL",
+      "region": "Europe",
+      "published": "2025-12-23",
+      "deadline": null,
+      "status": "awarded",
+      "notice_type": "can-standard",
+      "value": null,
+      "matched_terms": [
+        "Aeronautical charts"
+      ],
+      "competitors": [
+        "Jeppesen"
+      ],
+      "supplier": "",
+      "first_seen": "2026-11-25T09:43:07+00:00",
+      "last_seen": "2026-11-26T02:08:38+00:00",
+      "focus": "adjacent"
+    },
+    {
+      "id": "rfp-ted-f5fe88142def",
+      "source": "ted",
+      "source_label": "TED · EU",
+      "native_id": "4e52fc41-9da2-4a1f-a476-6791f32f8d06",
+      "title": "Poland – Aviation ground support software package – Zakup licencji i aktualizacja dokumentacji nawigacyjnej niezbędnej do wykonywania operacji lotniczych przez Lotnicze Pogotowie Ratunkowe w podziale na zadania",
+      "summary": "1) Dostawa licencji oraz aktualizacji EFB (Electronic Flight Bag) dla samolotów, w zakresie oprogramowania do planowania lotów z funkcją DISPATCH + ANALIZA PASA + Active NavLog + Tracking dla 2 samolotów LJ75 oraz jednego samolotu P180. Bazy danych kart podejść obejmujące swoim zakresem: • Worldwide (WW IFR + VFR EUROPE) wraz z aktualizacjami dla 8 jednoczesnych użytkowników ( LJ75 szt. 2 – Garmin) . • EUR, EEU, MES, MIL(EUROPE) (IFR) wraz z aktualizacjami dla 4 jednoczesnych użytkowników ( P180 szt. 1 – Proline 21 ). 2) Dostawa licencji oraz aktualizacji EFB (Electronic Flight Bag) dla śmigłowców, w zakresie oprogramowania do planowania lotów z funkcją DISPATCH dla 27 śmigłowców EC135. Bazy danych kart podejść obejmujące swoim zakresem: • EAS+GER (IFR) + CENTRAL EUR (VFR) oraz wraz z aktualizacjami dla 76 jednoczesnych użytkowników. 3) Dostawa licencji oraz aktualizacji programu do planowania lotów VFR do użycia jako pomoc w planowaniu i nawigowaniu w lotach VFR. 1) Bazy NavData oraz mapy IFIS dla samolotu P180 Piaggio Avanti II (Rockwell Collins) wraz z aktualizacją deklinacji magnetycznej. 2) Systemu EGPWS oraz deklinacji magnetycznej dla samolotu P180 Piaggio Avanti II. 1) Bazy",
+      "url": "https://ted.europa.eu/en/notice/-/detail/817842-2025",
+      "buyer": "Lotnicze Pogotowie Ratunkowe",
+      "country": "POL",
+      "region": "Europe",
+      "published": "2025-12-10",
+      "deadline": null,
+      "status": "awarded",
+      "notice_type": "can-standard",
+      "value": null,
+      "matched_terms": [
+        "Flight planning",
+        "EFB",
+        "Aeronautical charts"
+      ],
+      "competitors": [],
+      "supplier": "",
+      "first_seen": "2026-11-25T09:43:07+00:00",
+      "last_seen": "2026-11-26T02:08:38+00:00",
+      "focus": "planning"
+    },
+    {
+      "id": "rfp-pncp-cac7946e25e9",
+      "source": "pncp",
+      "source_label": "PNCP · Brazil",
+      "native_id": "00394494000136-1-001151/2025",
+      "title": "Serviço para acesso a Código de uso, por meio de assinatura anual, para o Aplicativo FOREFLIGHT Mobile EFB, pacote BUSINESSS PERFORMANCE, com adicional de acesso aos documentos/cartas de procedimentos IFR com cobertura para a América do Sul",
+      "summary": "Serviço para acesso a Código de uso, por meio de assinatura anual, para o Aplicativo FOREFLIGHT Mobile EFB, pacote BUSINESSS PERFORMANCE, com adicional de acesso aos documentos/cartas de procedimentos IFR com cobertura para a América do Sul conforme referência JEPPESEN “SOUTH AMERICA ELETRONIC CHARTS, todos em formato eletrônico, com atualização periódica, com acesso ao Runway Analysis para aeronave Beechcraft King Air 300/350/350i, conforme condições do Termo de Referência",
+      "url": "https://pncp.gov.br/app/editais/00394494000136/2025/1151",
+      "buyer": "MINISTERIO DA JUSTICA E SEGURANCA PUBLICA",
+      "country": "BRA",
+      "region": "Latin America",
+      "published": "2025-10-03",
+      "deadline": null,
+      "status": "awarded",
+      "notice_type": "Pregão - Eletrônico",
+      "value": {
+        "amount": 325000.0,
+        "currency": "BRL"
+      },
+      "matched_terms": [
+        "EFB"
+      ],
+      "competitors": [
+        "Jeppesen",
+        "ForeFlight"
+      ],
+      "supplier": "",
+      "first_seen": "2026-11-26T02:08:38+00:00",
+      "last_seen": "2026-11-26T02:08:38+00:00",
+      "focus": "efb"
+    },
+    {
+      "id": "rfp-ted-aa7194690fc5",
+      "source": "ted",
+      "source_label": "TED · EU",
+      "native_id": "5688a255-69c7-471c-8455-ab467ccd6e66",
+      "title": "Romania – Database software package – Servicii NavData - servicii de date de navigație pentru aplicațiile nedestinate zborurilor/ non-flight NAVDATA",
+      "summary": "Servicii NavData - servicii de date de navigație pentru aplicațiile nedestinate zborurilor/ non-flight NAVDATA",
+      "url": "https://ted.europa.eu/en/notice/-/detail/645468-2025",
+      "buyer": "R.A. ROMATSA - ADMINISTRATIA ROMANA A SERVICIILOR DE TRAFIC AERIAN",
+      "country": "ROU",
+      "region": "Europe",
+      "published": "2025-10-02",
+      "deadline": null,
+      "status": "awarded",
+      "notice_type": "veat",
+      "value": null,
+      "matched_terms": [
+        "Aeronautical charts"
+      ],
+      "competitors": [],
+      "supplier": "",
+      "first_seen": "2026-11-25T09:43:07+00:00",
+      "last_seen": "2026-11-26T02:08:38+00:00",
+      "focus": "adjacent"
+    },
+    {
+      "id": "rfp-ted-05e60a31a281",
+      "source": "ted",
+      "source_label": "TED · EU",
+      "native_id": "657125e5-392b-4680-a1a8-91dc27bc3f6f",
+      "title": "Italy – Tablet computer – Procedura aperta ai sensi dell’art. 71 del D.lgs. n. 36/2023, su Piattaforma ASP del portale “Acquisti in rete” del MEF per l’acquisizione di apparati sistema Electronic Flight Bag (EFB) – E.F. 2024 – Importo massimo € 343.389,00 IVA non imponibile ai sensi dell’art. 8 bis del DPR n. 633/1972.",
+      "summary": "Fornitura di apparati sistema Electronic Flight Bag (EFB)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/69480-2025",
+      "buyer": "MINISTERO DELLA DIFESA - Aeronautica Militare - Ufficio Generale Centro di Responsabilità Amministrativa",
+      "country": "ITA",
+      "region": "Europe",
+      "published": "2025-01-31",
+      "deadline": null,
+      "status": "awarded",
+      "notice_type": "can-standard",
+      "value": {
+        "amount": 343389.0,
+        "currency": "EUR"
+      },
+      "matched_terms": [
+        "EFB"
+      ],
+      "competitors": [],
+      "supplier": "",
+      "first_seen": "2026-11-25T09:43:07+00:00",
+      "last_seen": "2026-11-26T02:08:38+00:00",
+      "focus": "efb"
+    },
+    {
+      "id": "rfp-ted-79df7bbba75f",
+      "source": "ted",
+      "source_label": "TED · EU",
+      "native_id": "14889b30-e434-49d8-b310-4518fb93fd94",
+      "title": "Slovakia – Software maintenance and repair services – Aktualizácia navigačných databáz a údajov zmenovej služby – Electronic Flight Bag",
+      "summary": "Aktualizácia navigačných databáz a údajov zmenovej služby pre stacionárne a mobilné zariadenia na obdobie od 1.1.2025 do 31.12.2027.",
+      "url": "https://ted.europa.eu/en/notice/-/detail/21494-2025",
+      "buyer": "Ministerstvo obrany Slovenskej republiky",
+      "country": "SVK",
+      "region": "Europe",
+      "published": "2025-01-13",
+      "deadline": null,
+      "status": "awarded",
+      "notice_type": "can-standard",
+      "value": {
+        "amount": 723824.72,
+        "currency": "EUR"
+      },
+      "matched_terms": [
+        "EFB"
+      ],
+      "competitors": [],
+      "supplier": "",
+      "first_seen": "2026-11-25T09:43:07+00:00",
+      "last_seen": "2026-11-26T02:08:38+00:00",
+      "focus": "efb"
+    },
+    {
+      "id": "rfp-ted-23d592bd8b6e",
+      "source": "ted",
+      "source_label": "TED · EU",
+      "native_id": "27d69a8e-3709-4ac8-aa61-a35fa7f995aa",
+      "title": "Poland – Aviation ground support software package – Zakup licencji i aktualizacja dokumentacji nawigacyjnej niezbędnej do wykonywania operacji lotniczych przez Lotnicze Pogotowie Ratunkowe w podziale na zadania",
+      "summary": "1) Dostarczenie licencji oraz aktualizacji EFB (Electronic Flight Bag) dla samolotów, w zakresie oprogramowania do planowania lotów z funkcją DISPATCH + ANALIZA PASA + Active NavLog + Tracking dla 2 samolotów LJ75 oraz jednego samolotu P180. Bazy danych kart podejść obejmujące swoim zakresem: • Worldwide (WW IFR + VFR EUROPE) wraz z aktualizacjami dla 8 jednoczesnych użytkowników ( LJ75 szt. 2 – Garmin) . • EUR, EEU, MES, MIL(EUROPE) (IFR) wraz z aktualizacjami dla 4 jednoczesnych użytkowników ( P180 szt. 1 – Proline 21 ). 2) Dostarczenie licencji oraz aktualizacji EFB (Electronic Flight Bag) dla śmigłowców, w zakresie oprogramowania do planowania lotów z funkcją DISPATCH dla 27 śmigłowców EC135. Bazy danych kart podejść obejmujące swoim zakresem: • EAS+GER (IFR) + CENTRAL EUR (VFR) oraz wraz z aktualizacjami dla 76 jednoczesnych użytkowników. 3) Dostarczenie licencji oraz aktualizacji programu do planowania lotów VFR do użycia jako pomoc w planowaniu i nawigowaniu w lotach VFR. 1) Baza NavData oraz mapy IFIS dla samolotu P180 Piaggio Avanti II (Rockwell Collins) wraz z aktualizacją deklinacji magnetycznej. 2) System EGPWS oraz deklinacji magnetycznej dla samolotu P180 Piaggio Avan",
+      "url": "https://ted.europa.eu/en/notice/-/detail/790076-2024",
+      "buyer": "Lotnicze Pogotowie Ratunkowe",
+      "country": "POL",
+      "region": "Europe",
+      "published": "2024-12-23",
+      "deadline": null,
+      "status": "awarded",
+      "notice_type": "can-standard",
+      "value": null,
+      "matched_terms": [
+        "Flight planning",
+        "EFB",
+        "Aeronautical charts"
+      ],
+      "competitors": [],
+      "supplier": "",
+      "first_seen": "2026-11-25T09:43:07+00:00",
+      "last_seen": "2026-11-26T02:08:38+00:00",
+      "focus": "planning"
+    },
+    {
+      "id": "rfp-ted-3a9d1221173a",
+      "source": "ted",
+      "source_label": "TED · EU",
+      "native_id": "ed3c465e-d4bf-450f-88de-27761bfd3efd",
+      "title": "Italy – Software package and information systems – FASC 288 Abbonamento annuale licenza applicativo software Foreflight Military Flight Bag Performance e licenza per impiego cartografia elettronica aeronautica Jeppesen",
+      "summary": "6713632 - lotto 1",
+      "url": "https://ted.europa.eu/en/notice/-/detail/764303-2026",
+      "buyer": "MARISTAER GROTTAGLIE",
+      "country": "ITA",
+      "region": "Europe",
+      "published": "2026-11-04",
+      "deadline": "2026-11-09",
+      "status": "closed",
+      "notice_type": "cn-standard",
+      "value": {
+        "amount": 180000.0,
+        "currency": "EUR"
+      },
+      "matched_terms": [],
+      "competitors": [
+        "Jeppesen",
+        "ForeFlight"
+      ],
+      "supplier": "",
+      "first_seen": "2026-11-25T09:43:07+00:00",
+      "last_seen": "2026-11-26T02:08:38+00:00",
+      "focus": "adjacent"
+    },
+    {
+      "id": "rfp-secop-22c93e79462d",
+      "source": "secop",
+      "source_label": "SECOP II · Colombia",
+      "native_id": "CO1.REQ.11043160",
+      "title": "SUMAN- SUSCRIPCIÓN NAV DATA JEPPESEN APLICABLE A LAS AERONAVES DE LA FAC",
+      "summary": "No definido",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10897882",
+      "buyer": "FUERZA AEROESPACIAL COLOMBIANA",
+      "country": "COL",
+      "region": "Latin America",
+      "published": "2026-09-15",
+      "deadline": null,
+      "status": "closed",
+      "notice_type": "Contratación régimen especial",
+      "value": {
+        "amount": 2524987831.0,
+        "currency": "COP"
+      },
+      "matched_terms": [
+        "Aeronautical charts"
+      ],
+      "competitors": [
+        "Jeppesen"
+      ],
+      "supplier": "",
+      "first_seen": "2026-11-26T02:08:38+00:00",
+      "last_seen": "2026-11-26T02:08:38+00:00",
+      "focus": "adjacent"
+    },
+    {
+      "id": "rfp-ted-9f00c526bd0d",
+      "source": "ted",
+      "source_label": "TED · EU",
+      "native_id": "a5081d2e-de92-48ff-b88b-8346fdf2fcac",
+      "title": "Poland – Systems support services – Usługa dostarczenia licencji oraz wsparcia technicznego na produkty nawigacyjne JMCS oraz Fore Flight Military Flight Bag One",
+      "summary": "1. Przedmiotem zamówienia jest usługa dostarczenia licencji oraz wsparcia technicznego na produkty nawigacyjne JMCS (The Jeppesen Military Chart Service) (lub równoważne) oraz Fore Flight Military Flight Bag One (lub równoważne). 2. Szczegółowy opis przedmiotu zamówienia zostanie udostępniony Wykonawcom zaproszonym do złożenia oferty na drugim etapie postępowania. 3. Szczegółowe warunki realizacji zamówienia zawarte zostaną w projektowanych postanowieniach umowy, które zostaną udostępnione na drugim etapie postępowania Wykonawcom zaproszonym do złożenia oferty.",
+      "url": "https://ted.europa.eu/en/notice/-/detail/579359-2026",
+      "buyer": "3 Regionalna Baza Logistyczna",
+      "country": "POL",
+      "region": "Europe",
+      "published": "2026-08-21",
+      "deadline": null,
+      "status": "closed",
+      "notice_type": "cn-standard",
+      "value": null,
+      "matched_terms": [],
+      "competitors": [
+        "Jeppesen",
+        "ForeFlight"
+      ],
+      "supplier": "",
+      "first_seen": "2026-11-25T09:43:07+00:00",
+      "last_seen": "2026-11-26T02:08:38+00:00",
+      "focus": "adjacent"
+    },
+    {
+      "id": "rfp-secop-13885572ad81",
+      "source": "secop",
+      "source_label": "SECOP II · Colombia",
+      "native_id": "CO1.REQ.8756566",
+      "title": "SUSCRIPCIÓN NAV DATA JEPPESEN APLICABLE A LAS AERONAVES DE LA FAC.",
+      "summary": "No definido",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.8623698",
+      "buyer": "FUERZA AEROESPACIAL COLOMBIANA",
+      "country": "COL",
+      "region": "Latin America",
+      "published": "2025-08-19",
+      "deadline": null,
+      "status": "closed",
+      "notice_type": "Contratación régimen especial",
+      "value": {
+        "amount": 3226509000.0,
+        "currency": "COP"
+      },
+      "matched_terms": [
+        "Aeronautical charts"
+      ],
+      "competitors": [
+        "Jeppesen"
+      ],
+      "supplier": "",
+      "first_seen": "2026-11-26T02:08:38+00:00",
+      "last_seen": "2026-11-26T02:08:38+00:00",
+      "focus": "adjacent"
+    },
+    {
+      "id": "rfp-secop-1a28875fbe10",
+      "source": "secop",
+      "source_label": "SECOP II · Colombia",
+      "native_id": "CO1.REQ.8157632",
+      "title": "Contratar el licenciamiento de acceso y uso a una plataforma para consultar y acceder en la web desde cualquier dispositivo; y licencias para aplicación",
+      "summary": "Contratar el licenciamiento de acceso y uso a una plataforma para consultar y acceder en la web desde cualquier dispositivo, y licencias para aplicación de ipad que permitan el planeamiento de vuelo, despacho de vuelo y predicción de disponibilidad satelital (Raim Prediction) de la flota de aeronaves ATR 42-600, ATR 42-500, ATR 72-600 y ERJ-145LR.",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.8032768",
+      "buyer": "SERVICIO AEREO A TERRITORIOS NACIONALES S.A.",
+      "country": "COL",
+      "region": "Latin America",
+      "published": "2025-04-23",
+      "deadline": null,
+      "status": "closed",
+      "notice_type": "Contratación régimen especial",
+      "value": {
+        "amount": 903070000.0,
+        "currency": "COP"
+      },
+      "matched_terms": [
+        "Flight planning",
+        "Flight dispatch"
+      ],
+      "competitors": [],
+      "supplier": "",
+      "first_seen": "2026-11-26T02:08:38+00:00",
+      "last_seen": "2026-11-26T02:08:38+00:00",
+      "focus": "planning"
+    },
+    {
+      "id": "rfp-secop-fa30179ac4d7",
+      "source": "secop",
+      "source_label": "SECOP II · Colombia",
+      "native_id": "CO1.REQ.8125053",
+      "title": "Contratar el licenciamiento de un software para sistema operativo WINDOWS",
+      "summary": "Contratar el licenciamiento de un software para sistema operativo WINDOWS, junto con una extensión para uso en EFB-IPAD, existentes en el mercado. estas herramientas deberán permitir realizar los análisis y cálculos de rendimiento durante las fases de despegue, vuelo y aterrizaje de las aeronaves de la flota ATR-42-500/600 y ATR-72-600 operadas por SATENA.",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.8000880",
+      "buyer": "SERVICIO AEREO A TERRITORIOS NACIONALES S.A.",
+      "country": "COL",
+      "region": "Latin America",
+      "published": "2025-04-14",
+      "deadline": null,
+      "status": "closed",
+      "notice_type": "Contratación régimen especial",
+      "value": {
+        "amount": 154169424.0,
+        "currency": "COP"
+      },
+      "matched_terms": [
+        "EFB"
+      ],
+      "competitors": [],
+      "supplier": "",
+      "first_seen": "2026-11-26T02:08:38+00:00",
+      "last_seen": "2026-11-26T02:08:38+00:00",
+      "focus": "efb"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate" />
+  <title>RFP Radar · Cathay Technologies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=75" />
+</head>
+<body class="rfp-page">
+  <div class="app">
+    <header class="topbar">
+      <div class="topbar-utility">
+        <span class="system-name">Cathay Technologies</span>
+        <time id="rfpUpdated" class="last-update">Procurement snapshot</time>
+      </div>
+      <div class="brand-block">
+        <p class="eyebrow"><span class="live-dot"></span>Public procurement · Tenders, RFIs and awards</p>
+        <h1>RFP Radar</h1>
+        <nav class="primary-nav" aria-label="Dashboard views">
+          <a class="primary-nav-link" href="index.html">Signal feed</a>
+          <a class="primary-nav-link" href="matrix.html">Market matrix</a>
+          <a class="primary-nav-link" href="airline-insights.html">Airline insights</a>
+          <a class="primary-nav-link is-active" href="rfps.html" aria-current="page">RFP radar</a>
+          <a class="primary-nav-link" href="references.html">Reference library</a>
+        </nav>
+      </div>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch theme">
+        <span class="theme-icon" aria-hidden="true">☼</span>
+        <span class="theme-label">Light mode</span>
+      </button>
+    </header>
+
+    <section class="metrics rfp-metrics" id="rfpMetrics" aria-label="Procurement summary"></section>
+
+    <section class="rfp-toolbar" aria-label="RFP filters">
+      <label class="control rfp-search">
+        <span>Search</span>
+        <input id="rfpSearch" type="search" placeholder="Buyer, title, country or provider" autocomplete="off" />
+      </label>
+      <label class="control">
+        <span>Focus</span>
+        <select id="rfpFocus">
+          <option value="all">All topics</option>
+          <option value="eff">EFF</option>
+          <option value="planning">Flight planning</option>
+          <option value="efb">EFB</option>
+          <option value="adjacent">Adjacent</option>
+        </select>
+      </label>
+      <label class="control">
+        <span>Status</span>
+        <select id="rfpStatus">
+          <option value="all">All statuses</option>
+          <option value="open">Open</option>
+          <option value="planned">Planned</option>
+          <option value="awarded">Awarded</option>
+          <option value="closed">Closed</option>
+          <option value="cancelled">Cancelled</option>
+          <option value="unknown">Unconfirmed</option>
+        </select>
+      </label>
+      <label class="control">
+        <span>Region</span>
+        <select id="rfpRegion"><option value="all">All regions</option></select>
+      </label>
+      <label class="control">
+        <span>Source</span>
+        <select id="rfpSource"><option value="all">All sources</option></select>
+      </label>
+      <label class="rfp-toggle" for="rfpCompetitorOnly">
+        <input id="rfpCompetitorOnly" type="checkbox" />
+        <span>Names a competitor</span>
+      </label>
+    </section>
+
+    <section class="panel rfp-panel" aria-labelledby="rfpListHeading">
+      <div class="panel-head">
+        <h2 id="rfpListHeading">Procurement notices</h2>
+        <p id="rfpCount" class="muted" aria-live="polite">—</p>
+      </div>
+      <div class="rfp-list" role="table" aria-label="Procurement notices">
+        <div class="rfp-row header" role="row">
+          <span role="columnheader">Status</span>
+          <span role="columnheader">Notice</span>
+          <span role="columnheader">Deadline</span>
+          <span role="columnheader">Value</span>
+          <span role="columnheader">Signals</span>
+        </div>
+        <div id="rfpRows" role="rowgroup"></div>
+      </div>
+    </section>
+
+    <footer class="footer rfp-footer">
+      <p id="rfpSources" class="muted">Loading sources…</p>
+      <p class="muted">Public notices only · Invitation-only airline RFPs are not published</p>
+    </footer>
+  </div>
+  <script src="js/rfps.js?v=3" type="module"></script>
+</body>
+</html>

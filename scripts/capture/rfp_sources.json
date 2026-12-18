@@ -1,0 +1,73 @@
+{
+  "search_phrases": [
+    "electronic flight folder",
+    "flight folder",
+    "briefing pack",
+    "crew briefing",
+    "operational flight plan",
+    "flight documentation",
+    "Flightman",
+    "eFlightManager",
+    "AvioBook",
+    "Skybook",
+    "flight planning",
+    "flight dispatch",
+    "Flugplanung",
+    "planowanie lotów",
+    "vluchtplanning",
+    "planification des vols",
+    "pianificazione dei voli",
+    "planificación de vuelos",
+    "Lufthansa Systems",
+    "NAVBLUE",
+    "ForeFlight",
+    "Jeppesen",
+    "electronic flight bag",
+    "aeronautical charts"
+  ],
+  "focus_order": ["eff", "planning", "efb", "adjacent"],
+  "terms": [
+    { "label": "Electronic flight folder", "focus": "eff", "pattern": "\\belectronic\\s+flight\\s+folders?\\b|\\bflight\\s*folders?\\b|\\bEFF\\s*Core\\b|\\bcarpeta\\s+(electr[oó]nica\\s+)?de\\s+vuelo|\\bpasta\\s+(eletr[oô]nica\\s+)?de\\s+voo|电子飞行(文件夹|资料|文档)" },
+    { "label": "Briefing & flight documents", "focus": "eff", "pattern": "\\b(crew|pilot|flight|dispatch)\\s+briefing\\b|\\bbriefing\\s+packs?\\b|\\boperational\\s+flight\\s+plans?\\b|\\bflight\\s+release\\b|\\b(electronic\\s+)?flight\\s+document(s|ation)\\b|\\bdocumentaci[oó]n\\s+de\\s+vuelo|\\bdocumenta[cç][aã]o\\s+de\\s+voo|\\bbriefing\\s+de\\s+(vuelo|voo)|航前讲评" },
+    { "label": "EFF product", "focus": "eff", "pattern": "\\bAvio\\s*Book\\b|\\bSky\\s*book\\b|\\bBytron\\b|\\bFlightman\\b|\\beFlightManager\\b|\\bmBriefing\\b|\\bLogipad\\b|\\bTopwings?\\b|\\bEFB\\s*One\\b" },
+    { "label": "Flight planning", "focus": "planning", "pattern": "\\bflight[\\s-]+plan(ning)?\\s+(system|software|solution|tool)s?\\b|\\bflight[\\s-]+planning\\b|\\bFlugplanung|\\bplanowani\\w*\\s+lot\\w*|\\bvluchtplanning|\\bplanification\\s+des\\s+vols|\\bpianificazione\\s+de[li]{1,2}\\s+vol\\w*|\\bplanificaci[oó]n\\s+de(l)?\\s+vuelos?|\\bplanificare\\w*\\s+a\\s+zbor\\w*|\\bLido\\s*Flight\\b|\\bplaneamiento\\s+de\\s+vuelo|\\bplanejamento\\s+de\\s+voo|飞行计划" },
+    { "label": "Flight dispatch", "focus": "planning", "pattern": "\\bflight\\s+dispatch\\b|\\bflight\\s+following\\b|\\bdespacho\\s+(operacional\\s+)?de\\s+(vuelo|voo)s?|航班签派|飞行签派" },
+    { "label": "EFB", "focus": "efb", "pattern": "\\belectronic\\s+flight\\s+bags?\\b|\\bEFBs?\\b|\\bmalet[ií]n\\s+(electr[oó]nico\\s+)?de\\s+vuelo|\\bmaleta\\s+(eletr[oô]nica\\s+)?de\\s+voo|\\bbolsa\\s+de\\s+vuelo\\s+electr[oó]nica|电子飞行包" },
+    { "label": "Flight operations software", "focus": "adjacent", "pattern": "\\bflight\\s+op(eration)?s\\s+(software|system|solution)s?\\b" },
+    { "label": "Aeronautical charts", "focus": "adjacent", "pattern": "\\baeronautical\\s+(charts?|data|information)\\b|\\bnavigation\\s+(data(base)?s?|charts?)\\b|\\bNav\\s*Data\\b|\\bcartas\\s+(aeron[aá]uticas|de\\s+(navegaci[oó]n|rota|área|area))|\\bbase\\s+de\\s+datos\\s+de\\s+navegaci[oó]n|\\bbanco\\s+de\\s+dados\\s+de\\s+navega[cç][aã]o" }
+  ],
+  "competitors": [
+    { "name": "Jeppesen", "pattern": "\\bJeppesen\\b" },
+    { "name": "ForeFlight", "pattern": "\\bFore\\s*Flight\\b" },
+    { "name": "Lufthansa Systems", "pattern": "\\bLufthansa\\s+Systems\\b|\\bLido\\s*(flight|mPilot|mBriefing|eRoute)" },
+    { "name": "AvioBook", "pattern": "\\bAvio\\s*Book\\b" },
+    { "name": "Navblue", "pattern": "\\bNAVBLUE\\b" },
+    { "name": "Bytron Skybook", "pattern": "\\bSky\\s*book\\b|\\bBytron\\b" },
+    { "name": "Boeing Flight Folder", "pattern": "\\bBoeing\\s+Flight\\s*Folder\\b" },
+    { "name": "Flightman", "pattern": "\\bFlightman\\b" },
+    { "name": "CAE", "pattern": "\\beFlightManager\\b" }
+  ],
+  "aviation_context": "aviat|aeronaut|aircraft|airline|airport|airfield|aerodrome|flight|cockpit|navigat|nawigac|navigaz|navegac|lotnic|\\blot(ów|y|u)\\b|luftfahrt|flug|lufthavn|flyg|luchtvaart|vlucht|aéro|avion|\\bvols?\\b|\\bvol[io]\\b|\\bvuelo|zbor|ilmailu|letadl|leteck|aeronave|a[eé]re[oa]|\\bvoo\\b|piloto|avia[cç][aã]o|aviaci[oó]n|航空|飞行|航行",
+  "exclusions": [
+    "\\b(tiquetes|pasajes|passagens|boletos)\\s+a[eé]reos?\\b|\\b(aerolevantamento|fotogram\\w+|aerofotogram\\w+)\\b|\\bremotamente\\s+pilotad\\w+|\\bRPAS?\\b|\\bdrones?\\b|\\bquadros?\\s+brancos?\\b|\\bmaterial\\s+de\\s+(expediente|escrit[oó]rio|consumo)\\b|\\bmobili[aá]rio\\b|\\butiles\\s+de\\s+oficina\\b",
+    "\\b(drones?|UAVs?|UAS|unmanned|RPAS|lidar|aerial\\s+survey)\\b",
+    "\\b(air\\s*fares?|flight\\s+tickets?|travel\\s+management|field\\s+trip|charter\\s+flights?\\s+for)\\b",
+    "\\b(flights?\\s+(from|to)\\s+[A-Z]{3}\\b)",
+    "\\b(re-?bagging|waste|bin\\s+bags?)\\b"
+  ],
+  "national_queries": {
+    "secop": ["EFB", "electronic flight bag", "maletín de vuelo", "carpeta de vuelo", "flight folder", "planeamiento de vuelo", "despacho de vuelo", "Jeppesen", "ForeFlight", "Lufthansa Systems", "NAVBLUE", "AvioBook", "cartas aeronáuticas"],
+    "pncp": ["\"flight folder\"", "\"pasta de voo\"", "\"electronic flight bag\"", "\"maleta de voo\"", "\"planejamento de voo\"", "ForeFlight", "Jeppesen"]
+  },
+  "searxng_queries": [
+    "\"electronic flight folder\" tender",
+    "\"electronic flight folder\" RFP airline",
+    "\"flight folder\" airline RFP",
+    "\"flight planning system\" tender airline",
+    "\"crew briefing\" software tender",
+    "电子飞行包 招标",
+    "电子飞行文件夹 招标",
+    "飞行计划系统 招标 航空公司",
+    "\"maletín electrónico de vuelo\" licitación"
+  ]
+}
