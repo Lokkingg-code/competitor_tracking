@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-26T02:08:38+00:00",
+  "generated_at": "2026-12-18T11:41:45+00:00",
   "lookback_days": 730,
   "sources": [
     {
       "source": "ted",
       "label": "TED · EU",
       "status": "ok",
-      "count": 14,
+      "count": 15,
       "message": null
     },
     {
@@ -27,14 +27,14 @@
       "source": "secop",
       "label": "SECOP II · Colombia",
       "status": "ok",
-      "count": 4,
+      "count": 5,
       "message": null
     },
     {
       "source": "pncp",
       "label": "PNCP · Brazil",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "message": null
     },
     {
@@ -47,9 +47,15 @@
     {
       "source": "airline_portal",
       "label": "Airline portals · Airtable",
-      "status": "skipped",
+      "status": "ok",
       "count": 0,
-      "message": "No Airtable RFP Website list (needs AIRTABLE_API_TOKEN)"
+      "message": "30 of 38 portals readable; 5 need login or block bots",
+      "portals": {
+        "portals": 38,
+        "ok": 30,
+        "unreachable": 3,
+        "blocked": 5
+      }
     },
     {
       "source": "sam_gov",
@@ -68,38 +74,69 @@
   ],
   "cursors": {
     "find_tender": {
-      "scanned_to": "2026-11-02T09:33:07+00:00",
+      "scanned_to": "2026-11-23T11:41:45+00:00",
       "complete": false,
       "pages": 15
     }
   },
-  "count": 19,
+  "count": 21,
   "items": [
     {
-      "id": "rfp-ted-3b7fcd9bf0ab",
+      "id": "rfp-secop-793d06f6d5eb",
+      "source": "secop",
+      "source_label": "SECOP II · Colombia",
+      "native_id": "CO1.REQ.11493021",
+      "title": "SUSCRIPCIÓN JEPPESEN JMCS/FORE FLIGHT MILITARY FLIGHT BAG AND DISPATCH",
+      "summary": "No definido",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11345236",
+      "buyer": "FUERZA AEROESPACIAL COLOMBIANA",
+      "country": "COL",
+      "region": "Latin America",
+      "published": "2026-12-09",
+      "deadline": null,
+      "status": "open",
+      "notice_type": "Contratación régimen especial",
+      "value": {
+        "amount": 6212862962.0,
+        "currency": "COP"
+      },
+      "matched_terms": [],
+      "competitors": [
+        "Jeppesen",
+        "ForeFlight"
+      ],
+      "supplier": "",
+      "first_seen": "2026-12-18T11:41:45+00:00",
+      "last_seen": "2026-12-18T11:41:45+00:00",
+      "focus": "adjacent"
+    },
+    {
+      "id": "rfp-ted-3cc1d297bb9d",
       "source": "ted",
       "source_label": "TED · EU",
-      "native_id": "d5cf6dd8-c8c8-4bdf-8b58-24b8364f81a8",
-      "title": "Poland – Aviation ground support software package – Zakup licencji i aktualizacji dokumentacji nawigacyjnej niezbędnej do wykonywania operacji lotniczych przez Lotnicze Pogotowie Ratunkowe w podziale na zadania",
-      "summary": "1) dostawa licencji oraz aktualizacji EFB (Electronic Flight Bag) dla samolotów, w zakresie oprogramowania do planowania lotów z funkcją DISPATCH + ANALIZA PASA + Active NavLog + Tracking dla 2 samolotów LJ75 oraz jednego samolotu P180. Bazy danych kart podejść obejmujące swoim zakresem: • Worldwide (WW IFR + VFR EUROPE) wraz z aktualizacjami dla 8 jednoczesnych użytkowników ( LJ75 szt. 2 – Garmin) . • EUR, EEU, MES, MIL(EUROPE) (IFR) wraz z aktualizacjami dla 4 jednoczesnych użytkowników ( P180 szt. 1 – Proline 21 ). 2) dostawa licencji oraz aktualizacji EFB (Electronic Flight Bag) dla śmigłowców, w zakresie oprogramowania do planowania lotów z funkcją DISPATCH dla 27 śmigłowców EC135. Bazy danych kart podejść obejmujące swoim zakresem: • EAS+GER (IFR) + CENTRAL EUR (VFR) oraz wraz z aktualizacjami dla 80 jednoczesnych użytkowników. 3) dostawa licencji oraz aktualizacji programu do planowania lotów VFR do użycia jako pomoc w planowaniu i nawigowaniu w lotach VFR. 1) dostawa Bazy NavData oraz mapy IFIS dla samolotu P180 Piaggio Avanti II (Rockwell Collins) wraz z aktualizacją deklinacji magnetycznej. 2) dostawa Systemu EGPWS oraz deklinacji magnetycznej dla samolotu P180 Piaggio Av",
-      "url": "https://ted.europa.eu/en/notice/-/detail/816835-2026",
-      "buyer": "Lotnicze Pogotowie Ratunkowe",
+      "native_id": "7e69c43f-4141-47f1-8ff2-eb93324abc8c",
+      "title": "Poland – Database and operating software package – Dostawa produktów nawigacyjnych",
+      "summary": "1. Przedmiotem zamówienia jest dostawa produktów nawigacyjnych, obejmująca: 1) Dostęp do bazy danych nawigacyjnych Jeppesen do FMS Navigation Database ARINC 424 lub równoważne – licencja dla 16 samolotów C-295M; 2) Subskrypcja rocznej aktualizacji Navdata region: Central Europe i Europa Wschodnia (International) urządzenia GPS 155XL lub równoważne, zabudowanych na wojskowych statkach powietrznych: dla śmigłowców stacjonujących w 3. GPR: 1 śmigłowiec Mi-8; 3) Subskrypcja rocznej aktualizacji Navdata region: Central Europe i Europa Wschodnia NAVIGATION DATE - (International) wraz z OBSTACLE - Worldwide, SafeTaxi, Basemap, Terrain (Atlantic North), FliteCharts dla urządzenia GPS GTN 625Xi lub równoważne, zabudowanych na wojskowych statkach powietrznych: dla wszystkich śmigłowców stacjonujących w 3. GPR: 3 śmigłowce Mi-8. 4) Dostawę Fore Flight Dispatch lub równoważne – licencja dla wszystkich samolotów stacjonujących w 8.BLTr. – 24 samoloty.",
+      "url": "https://ted.europa.eu/en/notice/-/detail/848995-2026",
+      "buyer": "8. Baza Lotnictwa Transportowego w Krakowie - Balicach",
       "country": "POL",
       "region": "Europe",
-      "published": "2026-11-24",
-      "deadline": "2026-12-14",
+      "published": "2026-12-07",
+      "deadline": null,
       "status": "open",
       "notice_type": "cn-standard",
       "value": null,
       "matched_terms": [
-        "Flight planning",
-        "EFB",
+        "Flight dispatch",
         "Aeronautical charts"
       ],
-      "competitors": [],
+      "competitors": [
+        "Jeppesen",
+        "ForeFlight"
+      ],
       "supplier": "",
-      "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-11-26T02:08:38+00:00",
+      "first_seen": "2026-12-18T11:41:45+00:00",
+      "last_seen": "2026-12-18T11:41:45+00:00",
       "focus": "planning"
     },
     {
@@ -128,7 +165,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-11-26T02:08:38+00:00",
+      "last_seen": "2026-12-18T11:41:45+00:00",
       "focus": "planning"
     },
     {
@@ -138,14 +175,14 @@
       "native_id": "363e2737-bf56-4b0b-849b-99e9a3a3191e",
       "title": "Poland – Database and operating software package – Dostawa aktualizacji map i baz danych do samolotów CASA C-295M i M-28B/PT GC w ramach 3 zadań",
       "summary": "Przedmiotem zamówienia jest aktualizacja bazy danych nawigacyjnych do systemu Rockwell Collins Przedmiotem zamówienia jest aktualizacja bazy danych terenu do systemu Honeywell 1.Przedmiotem zamówienia jest aktualizacja map i baz danych nawigacyjnych do systemu EuroAvionics",
-      "url": "https://ted.europa.eu/en/notice/-/detail/745083-2026",
+      "url": "https://ted.europa.eu/en/notice/-/detail/864175-2026",
       "buyer": "8. Baza Lotnictwa Transportowego w Krakowie - Balicach",
       "country": "POL",
       "region": "Europe",
-      "published": "2026-10-27",
+      "published": "2026-12-11",
       "deadline": null,
-      "status": "open",
-      "notice_type": "cn-standard",
+      "status": "awarded",
+      "notice_type": "can-standard",
       "value": null,
       "matched_terms": [
         "Jeppesen"
@@ -153,7 +190,33 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-11-26T02:08:38+00:00",
+      "last_seen": "2026-12-18T11:41:45+00:00",
+      "focus": "adjacent"
+    },
+    {
+      "id": "rfp-ted-9f00c526bd0d",
+      "source": "ted",
+      "source_label": "TED · EU",
+      "native_id": "a5081d2e-de92-48ff-b88b-8346fdf2fcac",
+      "title": "Poland – Systems support services – Usługa dostarczenia licencji oraz wsparcia technicznego na produkty nawigacyjne JMCS oraz Fore Flight Military Flight Bag One",
+      "summary": "1. Przedmiotem zamówienia jest usługa dostarczenia licencji oraz wsparcia technicznego na produkty nawigacyjne JMCS (The Jeppesen Military Chart Service) (lub równoważne) oraz Fore Flight Military Flight Bag One (lub równoważne). 2. Szczegółowy opis przedmiotu zamówienia zostanie udostępniony Wykonawcom zaproszonym do złożenia oferty na drugim etapie postępowania. 3. Szczegółowe warunki realizacji zamówienia zawarte zostaną w projektowanych postanowieniach umowy, które zostaną udostępnione na drugim etapie postępowania Wykonawcom zaproszonym do złożenia oferty.",
+      "url": "https://ted.europa.eu/en/notice/-/detail/840523-2026",
+      "buyer": "3 Regionalna Baza Logistyczna",
+      "country": "POL",
+      "region": "Europe",
+      "published": "2026-12-03",
+      "deadline": null,
+      "status": "awarded",
+      "notice_type": "can-standard",
+      "value": null,
+      "matched_terms": [],
+      "competitors": [
+        "Jeppesen",
+        "ForeFlight"
+      ],
+      "supplier": "",
+      "first_seen": "2026-11-25T09:43:07+00:00",
+      "last_seen": "2026-12-18T11:41:45+00:00",
       "focus": "adjacent"
     },
     {
@@ -184,7 +247,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-11-26T02:08:38+00:00",
+      "last_seen": "2026-12-18T11:41:45+00:00",
       "focus": "adjacent"
     },
     {
@@ -212,7 +275,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-11-26T02:08:38+00:00",
+      "last_seen": "2026-12-18T11:41:45+00:00",
       "focus": "planning"
     },
     {
@@ -241,7 +304,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-11-26T02:08:38+00:00",
+      "last_seen": "2026-12-18T11:41:45+00:00",
       "focus": "planning"
     },
     {
@@ -268,7 +331,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-11-26T02:08:38+00:00",
+      "last_seen": "2026-12-18T11:41:45+00:00",
       "focus": "adjacent"
     },
     {
@@ -295,7 +358,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-11-26T02:08:38+00:00",
+      "last_seen": "2026-12-18T11:41:45+00:00",
       "focus": "planning"
     },
     {
@@ -351,7 +414,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-11-26T02:08:38+00:00",
+      "last_seen": "2026-12-18T11:41:45+00:00",
       "focus": "adjacent"
     },
     {
@@ -379,7 +442,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-11-26T02:08:38+00:00",
+      "last_seen": "2026-12-18T11:41:45+00:00",
       "focus": "efb"
     },
     {
@@ -407,7 +470,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-11-26T02:08:38+00:00",
+      "last_seen": "2026-12-18T11:41:45+00:00",
       "focus": "efb"
     },
     {
@@ -434,7 +497,34 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-11-26T02:08:38+00:00",
+      "last_seen": "2026-12-18T11:41:45+00:00",
+      "focus": "planning"
+    },
+    {
+      "id": "rfp-ted-3b7fcd9bf0ab",
+      "source": "ted",
+      "source_label": "TED · EU",
+      "native_id": "d5cf6dd8-c8c8-4bdf-8b58-24b8364f81a8",
+      "title": "Poland – Aviation ground support software package – Zakup licencji i aktualizacji dokumentacji nawigacyjnej niezbędnej do wykonywania operacji lotniczych przez Lotnicze Pogotowie Ratunkowe w podziale na zadania",
+      "summary": "1) dostawa licencji oraz aktualizacji EFB (Electronic Flight Bag) dla samolotów, w zakresie oprogramowania do planowania lotów z funkcją DISPATCH + ANALIZA PASA + Active NavLog + Tracking dla 2 samolotów LJ75 oraz jednego samolotu P180. Bazy danych kart podejść obejmujące swoim zakresem: • Worldwide (WW IFR + VFR EUROPE) wraz z aktualizacjami dla 8 jednoczesnych użytkowników ( LJ75 szt. 2 – Garmin) . • EUR, EEU, MES, MIL(EUROPE) (IFR) wraz z aktualizacjami dla 4 jednoczesnych użytkowników ( P180 szt. 1 – Proline 21 ). 2) dostawa licencji oraz aktualizacji EFB (Electronic Flight Bag) dla śmigłowców, w zakresie oprogramowania do planowania lotów z funkcją DISPATCH dla 27 śmigłowców EC135. Bazy danych kart podejść obejmujące swoim zakresem: • EAS+GER (IFR) + CENTRAL EUR (VFR) oraz wraz z aktualizacjami dla 80 jednoczesnych użytkowników. 3) dostawa licencji oraz aktualizacji programu do planowania lotów VFR do użycia jako pomoc w planowaniu i nawigowaniu w lotach VFR. 1) dostawa Bazy NavData oraz mapy IFIS dla samolotu P180 Piaggio Avanti II (Rockwell Collins) wraz z aktualizacją deklinacji magnetycznej. 2) dostawa Systemu EGPWS oraz deklinacji magnetycznej dla samolotu P180 Piaggio Av",
+      "url": "https://ted.europa.eu/en/notice/-/detail/816835-2026",
+      "buyer": "Lotnicze Pogotowie Ratunkowe",
+      "country": "POL",
+      "region": "Europe",
+      "published": "2026-11-24",
+      "deadline": "2026-12-14",
+      "status": "closed",
+      "notice_type": "cn-standard",
+      "value": null,
+      "matched_terms": [
+        "Flight planning",
+        "EFB",
+        "Aeronautical charts"
+      ],
+      "competitors": [],
+      "supplier": "",
+      "first_seen": "2026-11-25T09:43:07+00:00",
+      "last_seen": "2026-12-18T11:41:45+00:00",
       "focus": "planning"
     },
     {
@@ -463,7 +553,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-11-26T02:08:38+00:00",
+      "last_seen": "2026-12-18T11:41:45+00:00",
       "focus": "adjacent"
     },
     {
@@ -493,33 +583,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-26T02:08:38+00:00",
-      "last_seen": "2026-11-26T02:08:38+00:00",
-      "focus": "adjacent"
-    },
-    {
-      "id": "rfp-ted-9f00c526bd0d",
-      "source": "ted",
-      "source_label": "TED · EU",
-      "native_id": "a5081d2e-de92-48ff-b88b-8346fdf2fcac",
-      "title": "Poland – Systems support services – Usługa dostarczenia licencji oraz wsparcia technicznego na produkty nawigacyjne JMCS oraz Fore Flight Military Flight Bag One",
-      "summary": "1. Przedmiotem zamówienia jest usługa dostarczenia licencji oraz wsparcia technicznego na produkty nawigacyjne JMCS (The Jeppesen Military Chart Service) (lub równoważne) oraz Fore Flight Military Flight Bag One (lub równoważne). 2. Szczegółowy opis przedmiotu zamówienia zostanie udostępniony Wykonawcom zaproszonym do złożenia oferty na drugim etapie postępowania. 3. Szczegółowe warunki realizacji zamówienia zawarte zostaną w projektowanych postanowieniach umowy, które zostaną udostępnione na drugim etapie postępowania Wykonawcom zaproszonym do złożenia oferty.",
-      "url": "https://ted.europa.eu/en/notice/-/detail/579359-2026",
-      "buyer": "3 Regionalna Baza Logistyczna",
-      "country": "POL",
-      "region": "Europe",
-      "published": "2026-08-21",
-      "deadline": null,
-      "status": "closed",
-      "notice_type": "cn-standard",
-      "value": null,
-      "matched_terms": [],
-      "competitors": [
-        "Jeppesen",
-        "ForeFlight"
-      ],
-      "supplier": "",
-      "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-11-26T02:08:38+00:00",
+      "last_seen": "2026-12-18T11:41:45+00:00",
       "focus": "adjacent"
     },
     {
@@ -549,7 +613,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-26T02:08:38+00:00",
-      "last_seen": "2026-11-26T02:08:38+00:00",
+      "last_seen": "2026-12-18T11:41:45+00:00",
       "focus": "adjacent"
     },
     {
@@ -578,7 +642,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-26T02:08:38+00:00",
-      "last_seen": "2026-11-26T02:08:38+00:00",
+      "last_seen": "2026-12-18T11:41:45+00:00",
       "focus": "planning"
     },
     {
@@ -606,7 +670,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-26T02:08:38+00:00",
-      "last_seen": "2026-11-26T02:08:38+00:00",
+      "last_seen": "2026-12-18T11:41:45+00:00",
       "focus": "efb"
     }
   ]

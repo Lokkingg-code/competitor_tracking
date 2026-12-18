@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:02:20Z",
+  "generated_at": "2026-12-18T11:49:29Z",
   "lookback_days": 365,
   "source_mode": "seed_plus_capture",
   "competitors": [
@@ -12,6 +12,124 @@
     "Others"
   ],
   "signals": [
+    {
+      "id": "browser-214040b8db60",
+      "competitor": "Navblue",
+      "date": "2026-12-17",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "low",
+      "severity": 2,
+      "confidence": 0.65,
+      "headline": "What a year for Skywise!",
+      "summary": "✨ As we wrap up the year, we’re looking back at the milestones that defined a bold new chapter, from officially launching as an Airbus digital services company to growing our global team. None of this happens without the airlines, MROs, and operators around the world who trust us every day to power a more integrated future for aviation.",
+      "source_channel": "linkedin",
+      "source_origin": "linkedin",
+      "product_focus": "adjacent",
+      "product": null,
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Bright Data collector",
+          "url": "https://www.linkedin.com/posts/airbus-skywise_skywise-wrapped-2026-activity-7539353376187269120-j3yI"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "brightdata_linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-18T11:50:21+00:00",
+        "source_sha256": "94e45a8e7a58c548ac476ee40cf4d0b454809eefd2c9b6978c9403bbb7d81a01",
+        "evidence_scope": "captured_preview_only",
+        "title": "Navblue summarizes year-end milestones including its launch as an Airbus digital services company.",
+        "summary": "Navblue shares a year-end retrospective highlighting its transition to an Airbus digital services company and team growth. The post contains promotional messaging and establishes no new product releases or customer agreements."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-18T11:51:31+00:00",
+        "source_sha256": "94e45a8e7a58c548ac476ee40cf4d0b454809eefd2c9b6978c9403bbb7d81a01",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "adjacent",
+        "focus_confidence": 0.8,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "partnership",
+        "type_auto_applied": true,
+        "original_product_focus": "other",
+        "focus_auto_applied": true
+      }
+    },
+    {
+      "id": "browser-f421d84adace",
+      "competitor": "Bytron Skybook",
+      "date": "2026-12-17",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "Give your flight operations the gift of skybook 🎁",
+      "summary": "Give your flight operations the gift of skybook 🎁 Reposted content: 🎅 Even Santa takes load planning seriously... This Christmas, Santa is comparing his loadsheets side by side in the skybook EFB application to make sure every present is accounted for, the payload is balanced, and his aircraft sledge is ready for optimal performance.",
+      "source_channel": "linkedin",
+      "source_origin": "linkedin",
+      "product_focus": "eff",
+      "product": "Bytron Skybook",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Bright Data collector",
+          "url": "https://www.linkedin.com/posts/bytron_give-your-flight-operations-the-gift-of-skybook-activity-7539287309498601472-zXiY"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "brightdata_linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief_status": "pending",
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-18T11:52:02+00:00",
+        "source_sha256": "f1aa9bca65ece51b267a58a828b278fe94f4710cde1ae70e101e387842d2510f",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
     {
       "id": "cap-dc9f6a969e08",
       "competitor": "Jeppesen",
@@ -4561,6 +4679,60 @@
         "is_ai_related": true,
         "ai_confidence": 1.0,
         "ai_evidence": "AI Transcription of ATC Radio Calls",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "cap-b6dfb25b3e6f",
+      "competitor": "Navblue",
+      "date": "2026-11-17",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "low",
+      "severity": 2,
+      "confidence": 0.65,
+      "headline": "Landed safely in Dallas , the Skywise team is ready for another EFB User forum edition if you happen to attend as well please do reach out !",
+      "summary": "Navblue reported a messaging shift update: Landed safely in Dallas , the Skywise team is ready for another EFB User forum edition if you happen to attend as well please do reach out !. Open the linked source to verify details and assess impact for Cathay Technologies.",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "efb",
+      "product": null,
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZTZOZHpNRy00QUpucl9NQk5aM1gzcUtKSE05YjFGdkFkWUVfRzJZNWIxVXBBckh5YVNkZUtXZFJ0eFk4Q0E0VW80RlA3SnFzMS1iXzBBWmhRQlN5SmRtMWFMQk9PN3FqUHI5dUNfNjNuN2hqSXcycDMtN3lYMkJHOUdEY21kZllKRnNPcUVmTGFOekpRSTJoSFVqU0hUUmVrYUotUm9hMkNQT3Z3REJWdHFVVUFqd2hCWm9LWDdlS2ZEdlJ4cUtZ?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief_status": "pending",
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-18T11:53:13+00:00",
+        "source_sha256": "35d3e926a2923e97045534ea73d04fc8a836557190aaccf515126ae15a3b7552",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "efb",
+        "focus_confidence": 0.9,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
         "type_auto_applied": false,
         "focus_auto_applied": false
       }
@@ -20187,7 +20359,7 @@
       "competitor": "Navblue",
       "date": "2026-04-21",
       "date_is_estimated": false,
-      "type": "product_launch",
+      "type": "customer_win",
       "priority": "low",
       "severity": 2,
       "confidence": 0.65,
@@ -20218,7 +20390,6 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_classification_status": "pending",
       "ai_brief": {
         "model": "gemma-4-26b-a4b-it",
         "brief_version": 1,
@@ -20227,6 +20398,23 @@
         "evidence_scope": "captured_preview_only",
         "title": "Navblue provides Skywise Fleet Performance+ support for JetBlue’s A320 and A220 fleets.",
         "summary": "Navblue will support JetBlue’s A320 and A220 fleets using Skywise Fleet Performance+. This is described as one of the company's first major customer agreements following its launch as a digital services company."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-18T11:53:46+00:00",
+        "source_sha256": "47685891764ba95aeaf1767b564430d7462d1f4aa04094a7627246b0fd1e59e5",
+        "suggested_type": "customer_win",
+        "type_confidence": 0.95,
+        "suggested_product_focus": "adjacent",
+        "focus_confidence": 0.9,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "product_launch",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
       }
     },
     {
@@ -20234,7 +20422,7 @@
       "competitor": "Lufthansa Systems",
       "date": "2026-04-14",
       "date_is_estimated": false,
-      "type": "partnership",
+      "type": "messaging_shift",
       "priority": "low",
       "severity": 2,
       "confidence": 0.65,
@@ -20242,7 +20430,7 @@
       "summary": "Day 2 of Routes Asia in Xi’an for Lufthansa Systems. My colleagues Adrian de Canha and William Hu as well as our partner Marc Mapleston from LIFT - Airline Planning Solutions l",
       "source_channel": "linkedin",
       "source_origin": "google_news",
-      "product_focus": "other",
+      "product_focus": "adjacent",
       "product": null,
       "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
       "segment": "Unknown",
@@ -20274,7 +20462,24 @@
         "title": "Lufthansa Systems promotes presence at Routes Asia in Xi’an with partner LIFT.",
         "summary": "Lufthansa Systems highlights its participation in the Routes Asia event in Xi’an alongside partner LIFT - Airline Planning Solutions. No concrete product updates or customer contract announcements are established."
       },
-      "ai_classification_status": "pending"
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-18T11:54:18+00:00",
+        "source_sha256": "aae79bdb68267cba10199d294467c15ee5bc6674fe7a258f2a8c2e22c9259db7",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "adjacent",
+        "focus_confidence": 0.8,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "partnership",
+        "type_auto_applied": true,
+        "original_product_focus": "other",
+        "focus_auto_applied": true
+      }
     },
     {
       "id": "cap-962aefa20973",
