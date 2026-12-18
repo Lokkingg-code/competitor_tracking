@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "Airtable Airline Customer Pipeline shared view",
-  "generated_at": "2026-12-02T00:33:15+00:00",
+  "generated_at": "2026-12-17T11:59:30+00:00",
   "source_record_count": 522,
   "unique_airline_count": 518,
   "entity_exclusion_version": 1,
@@ -46,14 +46,14 @@
     "fleet_known": 512,
     "fleet_size_outliers": 1,
     "airline_type_known": 517,
-    "eff_status_known": 165,
-    "flight_planning_known": 71,
+    "eff_status_known": 166,
+    "flight_planning_known": 72,
     "conferences_recorded": 10,
-    "upcoming_conferences_recorded": 1,
+    "upcoming_conferences_recorded": 0,
     "unmapped_event_regions": 2,
     "quality_flags": {
-      "missing_eff_status": 353,
-      "missing_flight_planning": 447,
+      "missing_eff_status": 352,
+      "missing_flight_planning": 446,
       "hq_not_mapped": 28,
       "missing_hq": 12,
       "hq_region_unassigned": 12,
@@ -67,20 +67,20 @@
     "airlines": 518,
     "fleet_known": 512,
     "fleet_outliers": 1,
-    "eff_known": 165,
-    "eff_no_vendor": 36,
+    "eff_known": 166,
+    "eff_no_vendor": 38,
     "eff_systems": [
       {
         "name": "NavChina",
         "count": 38
       },
       {
-        "name": "AvioBook",
-        "count": 21
+        "name": "In-house built",
+        "count": 23
       },
       {
-        "name": "In-house built",
-        "count": 21
+        "name": "AvioBook",
+        "count": 22
       },
       {
         "name": "Navblue Mission+",
@@ -104,7 +104,7 @@
       },
       {
         "name": "Flightman",
-        "count": 6
+        "count": 5
       },
       {
         "name": "Lido mBriefing",
@@ -141,25 +141,21 @@
       {
         "name": "S4A Smart Brief",
         "count": 1
-      },
-      {
-        "name": "TopWing",
-        "count": 1
       }
     ],
-    "planning_known": 71,
+    "planning_known": 72,
     "planning_systems": [
       {
         "name": "Lido",
         "count": 24
       },
       {
-        "name": "NavBlue",
+        "name": "FlightKeys",
         "count": 16
       },
       {
-        "name": "FlightKeys",
-        "count": 15
+        "name": "NavBlue",
+        "count": 16
       },
       {
         "name": "CAE",
@@ -519,27 +515,23 @@
       "fleet_known": 58,
       "fleet_outliers": 0,
       "eff_known": 16,
-      "eff_no_vendor": 4,
+      "eff_no_vendor": 5,
       "eff_systems": [
         {
           "name": "AvioBook",
           "count": 5
         },
         {
+          "name": "In-house built",
+          "count": 3
+        },
+        {
           "name": "Navblue Mission+",
           "count": 3
         },
         {
-          "name": "In-house built",
-          "count": 2
-        },
-        {
           "name": "Paper",
           "count": 2
-        },
-        {
-          "name": "Flightman",
-          "count": 1
         },
         {
           "name": "Flightview",
@@ -742,7 +734,7 @@
       "airlines": 52,
       "fleet_known": 52,
       "fleet_outliers": 0,
-      "eff_known": 15,
+      "eff_known": 16,
       "eff_no_vendor": 3,
       "eff_systems": [
         {
@@ -758,12 +750,12 @@
           "count": 3
         },
         {
-          "name": "Navblue Mission+",
+          "name": "AvioBook",
           "count": 2
         },
         {
-          "name": "AvioBook",
-          "count": 1
+          "name": "Navblue Mission+",
+          "count": 2
         },
         {
           "name": "CAE eFlightManager",
@@ -778,7 +770,7 @@
           "count": 1
         }
       ],
-      "planning_known": 10,
+      "planning_known": 11,
       "planning_systems": [
         {
           "name": "Lido",
@@ -789,11 +781,11 @@
           "count": 3
         },
         {
-          "name": "CAE",
-          "count": 1
+          "name": "FlightKeys",
+          "count": 2
         },
         {
-          "name": "FlightKeys",
+          "name": "CAE",
           "count": 1
         },
         {
@@ -861,7 +853,7 @@
       "fleet_known": 47,
       "fleet_outliers": 0,
       "eff_known": 8,
-      "eff_no_vendor": 0,
+      "eff_no_vendor": 1,
       "eff_systems": [
         {
           "name": "IFS EFBOne",
@@ -876,6 +868,10 @@
           "count": 1
         },
         {
+          "name": "In-house built",
+          "count": 1
+        },
+        {
           "name": "Jeppesen Aviator",
           "count": 1
         },
@@ -885,10 +881,6 @@
         },
         {
           "name": "SITA Flight Folder",
-          "count": 1
-        },
-        {
-          "name": "TopWing",
           "count": 1
         }
       ],
@@ -1250,7 +1242,7 @@
       "fleet_sum": 697,
       "fleet_outliers": 0,
       "eff_known": 5,
-      "eff_no_vendor": 0,
+      "eff_no_vendor": 1,
       "eff_systems": [
         {
           "name": "Navblue Mission+",
@@ -1261,7 +1253,7 @@
           "count": 1
         },
         {
-          "name": "Flightman",
+          "name": "In-house built",
           "count": 1
         },
         {
@@ -1287,18 +1279,18 @@
       "fleet_sum": 322,
       "fleet_outliers": 0,
       "eff_known": 3,
-      "eff_no_vendor": 0,
+      "eff_no_vendor": 1,
       "eff_systems": [
         {
           "name": "Bytron Skybook",
           "count": 1
         },
         {
-          "name": "Navblue Mission+",
+          "name": "In-house built",
           "count": 1
         },
         {
-          "name": "TopWing",
+          "name": "Navblue Mission+",
           "count": 1
         }
       ],
@@ -1472,12 +1464,16 @@
       "fleet_known": 9,
       "fleet_sum": 555,
       "fleet_outliers": 0,
-      "eff_known": 4,
+      "eff_known": 5,
       "eff_no_vendor": 1,
       "eff_systems": [
         {
           "name": "Bytron Skybook",
           "count": 2
+        },
+        {
+          "name": "AvioBook",
+          "count": 1
         },
         {
           "name": "Lido mBriefing",
@@ -1488,14 +1484,14 @@
           "count": 1
         }
       ],
-      "planning_known": 3,
+      "planning_known": 4,
       "planning_systems": [
         {
-          "name": "CAE",
-          "count": 1
+          "name": "FlightKeys",
+          "count": 2
         },
         {
-          "name": "FlightKeys",
+          "name": "CAE",
           "count": 1
         },
         {
@@ -6077,18 +6073,26 @@
       "airlines": 3,
       "fleet_known": 3,
       "fleet_outliers": 0,
-      "eff_known": 1,
+      "eff_known": 2,
       "eff_no_vendor": 0,
       "eff_systems": [
+        {
+          "name": "AvioBook",
+          "count": 1
+        },
         {
           "name": "Bytron Skybook",
           "count": 1
         }
       ],
-      "planning_known": 1,
+      "planning_known": 2,
       "planning_systems": [
         {
           "name": "CAE",
+          "count": 1
+        },
+        {
+          "name": "FlightKeys",
           "count": 1
         }
       ],
@@ -6236,10 +6240,10 @@
       "fleet_known": 5,
       "fleet_outliers": 0,
       "eff_known": 1,
-      "eff_no_vendor": 0,
+      "eff_no_vendor": 1,
       "eff_systems": [
         {
-          "name": "Flightman",
+          "name": "In-house built",
           "count": 1
         }
       ],
@@ -7055,10 +7059,10 @@
       "fleet_known": 1,
       "fleet_outliers": 0,
       "eff_known": 1,
-      "eff_no_vendor": 0,
+      "eff_no_vendor": 1,
       "eff_systems": [
         {
-          "name": "TopWing",
+          "name": "In-house built",
           "count": 1
         }
       ],
@@ -8111,10 +8115,10 @@
       "fleet_sum": 200,
       "fleet_outliers": 0,
       "eff_known": 1,
-      "eff_no_vendor": 0,
+      "eff_no_vendor": 1,
       "eff_systems": [
         {
-          "name": "Flightman",
+          "name": "In-house built",
           "count": 1
         }
       ],
@@ -9094,10 +9098,10 @@
       "fleet_sum": 222,
       "fleet_outliers": 0,
       "eff_known": 1,
-      "eff_no_vendor": 0,
+      "eff_no_vendor": 1,
       "eff_systems": [
         {
-          "name": "TopWing",
+          "name": "In-house built",
           "count": 1
         }
       ],
@@ -13381,18 +13385,26 @@
       "fleet_known": 2,
       "fleet_sum": 152,
       "fleet_outliers": 0,
-      "eff_known": 1,
+      "eff_known": 2,
       "eff_no_vendor": 0,
       "eff_systems": [
+        {
+          "name": "AvioBook",
+          "count": 1
+        },
         {
           "name": "Bytron Skybook",
           "count": 1
         }
       ],
-      "planning_known": 1,
+      "planning_known": 2,
       "planning_systems": [
         {
           "name": "CAE",
+          "count": 1
+        },
+        {
+          "name": "FlightKeys",
           "count": 1
         }
       ]
@@ -14488,8 +14500,12 @@
       "airline_type": "LCC",
       "fleet_size": 52,
       "fleet_band": "Medium · 51–150",
-      "eff_systems": [],
-      "planning_systems": []
+      "eff_systems": [
+        "AvioBook"
+      ],
+      "planning_systems": [
+        "FlightKeys"
+      ]
     },
     {
       "airline": "Air Astana",
@@ -14725,7 +14741,7 @@
       "fleet_size": 222,
       "fleet_band": "Large · 151+",
       "eff_systems": [
-        "TopWing"
+        "In-house built"
       ],
       "planning_systems": []
     },
@@ -19800,7 +19816,7 @@
       "fleet_size": 125,
       "fleet_band": "Medium · 51–150",
       "eff_systems": [
-        "Flightman"
+        "In-house built"
       ],
       "planning_systems": []
     },
