@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:49:29Z",
+  "generated_at": "2026-12-22T13:11:06Z",
   "lookback_days": 365,
   "source_mode": "seed_plus_capture",
   "competitors": [
@@ -12,6 +12,61 @@
     "Others"
   ],
   "signals": [
+    {
+      "id": "cap-f90faa02013d",
+      "competitor": "Jeppesen",
+      "date": "2026-12-18",
+      "date_is_estimated": false,
+      "type": "product_launch",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "Jeppesen ForeFlight has launched its Jeppesen Crew Tracking Optimizer, a software add-on designed to…",
+      "summary": "Jeppesen ForeFlight has launched its Jeppesen Crew Tracking Optimizer, a software add-on designed to help airline operations control centers recover more efficiently from crew scheduling disruptions. Developed and v",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "ForeFlight",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQzd3Y2tGaHFWWWxQa0NzNkZDZ3NyTVZrcE9BWnN0Y0ZWeHJENGJId2JwX053YUpkQ0hNNFNNSWlDRFpQSWxBM0tpeFBwSTIzR3BKbFVWQ1pXOUpTaDh0RXl4alFHMHV4YVlnV0xoSW1KS3ZwV1RFV2Y0ZG90UnhPa25EWkp6aTM3c3E3QWNJYkhQS0FhVkdkYXRIYWNsRGZXd0NOdzVYMjcybzlwNVNQMjc1OWRIUHYtR2JsMEpuakJ6aUVpTEl6QTdUQ1ZXbkNieE1fQS11MVpwcE9LM3J4eHhTVFFrNWpr?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief_status": "pending",
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-22T13:13:22+00:00",
+        "source_sha256": "58c3e101a2f215846f9e52af41a7f519ce63eac3d7e6d9e6db03c14ed86d74a8",
+        "suggested_type": "product_launch",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "partnership",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
+    },
     {
       "id": "browser-214040b8db60",
       "competitor": "Navblue",
@@ -112,12 +167,74 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
       "ai_classification": {
         "classification_version": 1,
         "model": "gemma-4-26b-a4b-it",
         "enriched_at": "2026-12-18T11:52:02+00:00",
         "source_sha256": "f1aa9bca65ece51b267a58a828b278fe94f4710cde1ae70e101e387842d2510f",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      },
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-22T13:11:50+00:00",
+        "source_sha256": "f1aa9bca65ece51b267a58a828b278fe94f4710cde1ae70e101e387842d2510f",
+        "evidence_scope": "captured_preview_only",
+        "title": "Bytron Skybook promotes Skybook EFB load planning and loadsheet comparison features.",
+        "summary": "Bytron Skybook uses holiday-themed marketing to highlight load planning and side-by-side loadsheet comparison within its Skybook EFB application. No concrete product updates or new developments are established."
+      }
+    },
+    {
+      "id": "cap-2081a00191a7",
+      "competitor": "Bytron Skybook",
+      "date": "2026-12-17",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "🎅 Even Santa takes load planning seriously... This Christmas, Santa is comparing his loadsheets…",
+      "summary": "🎅 Even Santa takes load planning seriously... This Christmas, Santa is comparing his loadsheets side by side in the skybook EFB application to make sure every present is accounted for, the payload is balanced, and his aircraft sledge is ready for optimal perfo <font color=\"#6",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "Bytron Skybook",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOazQwNDJuNktWV1JXLUlDUjA1dEdqNF92cU9QTTA3RmxYZlNxY3E4TmFfQ3JVUTE1WEp5T1gxRWg2b3FNam4tY1o3OEhkTWJwRF9vakl5VnR3M3hxdjhsTGx1M3hCTFI2QThpQlZNZ3Y2Y1NnamxickNhcGdUV3pEYVZjbU56MXNzcGFFOHNtOW0xREVYeHlWNTlSYkQyenJ5SXZFMGNyZm5LaTAtci1Z?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief_status": "pending",
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-22T13:13:45+00:00",
+        "source_sha256": "04724cd1ca58a22181e2f3bf74ae29bac108c4cbb827b986b12a871eb42decb0",
         "suggested_type": "messaging_shift",
         "type_confidence": 0.9,
         "suggested_product_focus": "eff",
@@ -246,6 +363,68 @@
         "type_confidence": 0.9,
         "suggested_product_focus": "efb",
         "focus_confidence": 0.8,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "cap-e750c4216d69",
+      "competitor": "Lufthansa Systems",
+      "date": "2026-12-16",
+      "date_is_estimated": false,
+      "type": "customer_win",
+      "priority": "high",
+      "severity": 4,
+      "confidence": 0.65,
+      "headline": "✈️ Continuing our long-standing partnership with Qatar Airways ! Qatar Airways ! Building on…",
+      "summary": "✈️ Continuing our long-standing partnership with Qatar Airways ! Building on more than two decades of cooperation, Qatar Airways has renewed its contract for our LIDO Flight 4D and Lido Airport Obstacle Data Service for another five yea",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "adjacent",
+      "product": null,
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTWRkVTJQOVItNnEyUm9SQm1YMlM3Q0VEaXByRGdpMldWYWlXYTBvQ1F5ZV9iTHF6OXJydlNuWnhBcVQzc2Q1cmRpTGNYZmktb1JEWVdJUHVZa0JScEVPaWJ1Z1Q1ZVdlTmxlaXo2cFYxTXJLWHltRWJlZGdReDRaUzRucjliTUhYRTRIUG1KQ1FhM0dvb3lybjgzdXlZMTBhdG9yejNiQXhOWmh1VW5mdHlOc1U3T0RIRlJSWGFaOXRYcmQ2bnZadGl1X04?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-22T13:12:25+00:00",
+        "source_sha256": "8ba710c7751873bd6bdef306c54d19ec3f736f67b35a8036b01c509a7ae6f478",
+        "evidence_scope": "captured_preview_only",
+        "title": "Lufthansa Systems secures five-year contract renewal with Qatar Airways for LIDO Flight 4D and Lido Airport Obstacle Data Service.",
+        "summary": "Qatar Airways has renewed its contract with Lufthansa Systems for LIDO Flight 4D and Lido Airport Obstacle Data Service. The agreement extends the existing partnership for an additional five years."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-22T13:14:03+00:00",
+        "source_sha256": "8ba710c7751873bd6bdef306c54d19ec3f736f67b35a8036b01c509a7ae6f478",
+        "suggested_type": "customer_win",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "adjacent",
+        "focus_confidence": 1.0,
         "focus_rule_override": null,
         "is_ai_related": false,
         "ai_confidence": 1.0,
@@ -4977,6 +5156,60 @@
         "suggested_type": "feature_change",
         "type_confidence": 0.7,
         "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "cap-f84f0f64a466",
+      "competitor": "Lufthansa Systems",
+      "date": "2026-11-13",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "low",
+      "severity": 2,
+      "confidence": 0.65,
+      "headline": "Total outage of o365 Microsoft emails reported today Luckily NetLine Slot is already Future…",
+      "summary": "Total outage of o365 Microsoft emails reported today Luckily NetLine Slot is already Future proof and can connect also in realtime to your airport coordinators via web services in realtime. #NetLineSlot #LufthansaSystems #o365 Linke",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "adjacent",
+      "product": null,
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcUpaa3RKeDhXTmltbGdRb2dEeURDS0IwRnRRV2FYeDNPcjJ6SXJzWFBldkNiVXg5YlE1UHpYWkhuZXZnMDRBclFyb2tZb1lqc1NXMzY2VGhqOHdKMUZUSnotenpKdW0zMjN0TUZkUWtSUUtyWU1wNlE0S2dKeVBKZDN6QUlJNHZTZjBUc1hIY2oxUTd5OVIxa0V0UmdCT3AyRUxKTTQzMTVTYy1ZVll6QVdYb3hLQWh2SGJuWjlHRQ?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief_status": "pending",
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-22T13:14:28+00:00",
+        "source_sha256": "5f55f0355f9f40ab01f28c0bbedc0474c6953cbd475ca055b2ba47c99056c3e4",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "adjacent",
         "focus_confidence": 1.0,
         "focus_rule_override": null,
         "is_ai_related": false,
@@ -15600,6 +15833,60 @@
       }
     },
     {
+      "id": "cap-7f7258c09d8e",
+      "competitor": "Jeppesen",
+      "date": "2026-08-10",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "Aviation contacts, has anyone been using ForeFlight’s new SMS and FRAT product?",
+      "summary": "Aviation contacts, has anyone been using ForeFlight’s new SMS and FRAT product? We are looking to enhance our safety products and already use ForeFlight for our flight planning and flight tracking and would like to have everything in one program in orde",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "ForeFlight",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNEZyOEVzRlhoUHhiNVpzTXRGYVJwSUlNOXFNamxKazZzeV82dHU0bl9PYmZBazZnVFBidXdmV2hpWlVoU21USk9RXzlrcDJBa1dQUVRUQkJwQ2dGa25vbFhoU3lnc0lkMEhGV0xtdU9sN2N0X052ZHY1enpCVEFrSDlsNGZPdnNnVTlYZDZxUm1nMHMtQ0N2Qk5FdUZEOVlHYTdZWkZzcFZlWWd4SlpMS01Dc0g4Y3RiMjFKb2o2SkdZTjNwR1pNMVJTSQ?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief_status": "pending",
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-22T13:14:58+00:00",
+        "source_sha256": "c372505a1f9d35a64a6256654c662194cc7be8a5f737cf85467f5046a0aca45a",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.7,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
       "id": "avio-2026-08-06-connect-3",
       "competitor": "Aviobook",
       "date": "2026-08-06",
@@ -15854,6 +16141,45 @@
         "original_product_focus": "efb",
         "focus_auto_applied": true
       }
+    },
+    {
+      "id": "cap-d9db0f8566d3",
+      "competitor": "Aviobook",
+      "date": "2026-08-06",
+      "date_is_estimated": false,
+      "type": "product_launch",
+      "priority": "low",
+      "severity": 2,
+      "confidence": 0.65,
+      "headline": "Something big is landing in AvioBook Connect 👀 On September 17, we're giving you…",
+      "summary": "Something big is landing in AvioBook Connect 👀 On September 17, we're giving you the first look at the next release of AvioBook Connect, the app that gets every flight ops role working off the same information in real time. No more piecing things together thro <font color=\"#6f6f6f\"",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "adjacent",
+      "product": "AvioBook Connect",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaUpVZkRmN2U3bWNNaHF3MENJNDQwdXIwVlRNT3E2QXVjSnd5Qjd0YzEyVHRkRk9CQ0lwOXh3cm43a0F1MWh0SWI5Sl91SnR1WnBlbXRqaUY0bHRVTEVMNkdqWm1OUUFRdFg0S2xqRDlHQjFCcE56cGREYlNOM3ZZVHF2MXZrU2x5LV9wZnF1R0FpSzJ1Q1BlbEFWWkNtN2haNzM4OUN1SWc5UQ?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief_status": "pending",
+      "ai_classification_status": "pending"
     },
     {
       "id": "cap-34f7cb947b3c",
@@ -21780,6 +22106,45 @@
         "title": "uAvionix releases AV-30-C software version 3.2.1 with ForeFlight integration and autopilot coupling.",
         "summary": "uAvionix has released AV-30-C software version 3.2.1, which provides ForeFlight integration and advanced autopilot coupling for certified aircraft."
       }
+    },
+    {
+      "id": "cap-59bc8a80e717",
+      "competitor": "Aviobook",
+      "date": "2026-02-18",
+      "date_is_estimated": false,
+      "type": "product_launch",
+      "priority": "high",
+      "severity": 4,
+      "confidence": 0.65,
+      "headline": "🚀 Exciting Project Launch Announcement!",
+      "summary": "🚀 Exciting Project Launch Announcement! 🚀 End of last year, we proudly celebrated the successful go-live of the new #CRM and #ERP solution at #AvioBook, which is a significant milestone in their digital transformation journey.",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "AvioBook",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZnN6QVlfcFVfM1EwdFZrSlAtS3hJYTc4VHhUVEtDYnVCbjhILVd3ZHRzanJ3MC1QS2hnVkpwdS1tN3E1eEhhbjFpcDV6MW5zTDFZaVJuRVZFWUZ3TWJGLWlwcEpRS2QyWnlQbW1wUnNZaHJ1UnBrUmxLWF9zeXNQOXFsa2tXZTFLaGFTMDFxOTJ3cVN2YUVObVIwYThRMnZGNGFJc0xCMzNDNkdD?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief_status": "pending",
+      "ai_classification_status": "pending"
     },
     {
       "id": "cap-59601212c095",

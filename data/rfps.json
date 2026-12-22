@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:41:45+00:00",
+  "generated_at": "2026-12-22T13:02:53+00:00",
   "lookback_days": 730,
   "sources": [
     {
@@ -34,7 +34,7 @@
       "source": "pncp",
       "label": "PNCP · Brazil",
       "status": "ok",
-      "count": 0,
+      "count": 2,
       "message": null
     },
     {
@@ -49,12 +49,12 @@
       "label": "Airline portals · Airtable",
       "status": "ok",
       "count": 0,
-      "message": "30 of 38 portals readable; 5 need login or block bots",
+      "message": "30 of 38 portals readable; 6 need login or block bots",
       "portals": {
         "portals": 38,
         "ok": 30,
-        "unreachable": 3,
-        "blocked": 5
+        "unreachable": 2,
+        "blocked": 6
       }
     },
     {
@@ -74,12 +74,12 @@
   ],
   "cursors": {
     "find_tender": {
-      "scanned_to": "2026-11-23T11:41:45+00:00",
+      "scanned_to": "2026-11-25T11:31:45+00:00",
       "complete": false,
       "pages": 15
     }
   },
-  "count": 21,
+  "count": 22,
   "items": [
     {
       "id": "rfp-secop-793d06f6d5eb",
@@ -107,7 +107,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-12-18T11:41:45+00:00",
-      "last_seen": "2026-12-18T11:41:45+00:00",
+      "last_seen": "2026-12-22T13:02:53+00:00",
       "focus": "adjacent"
     },
     {
@@ -136,7 +136,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-12-18T11:41:45+00:00",
-      "last_seen": "2026-12-18T11:41:45+00:00",
+      "last_seen": "2026-12-22T13:02:53+00:00",
       "focus": "planning"
     },
     {
@@ -146,14 +146,14 @@
       "native_id": "37e1a9ac-f17e-40ae-8d1a-bdeb4ed01bc4",
       "title": "Poland – Database and operating software package – Dostawa produktów nawigacyjnych",
       "summary": "1. Przedmiotem zamówienia jest dostawa produktów nawigacyjnych. 2. W ramach niniejszego zamówienia, Zamawiający przewiduje zamówienie podstawowe oraz - zgodnie z art. 441 ust. 1 Ustawy - zamówienie w ramach opcji. 3. Zamówienie podstawowe obejmuje: 1) Dostęp do bazy danych nawigacyjnych Jeppesen do FMS Navigation Database ARINC 424 lub równoważne – licencja dla 16 samolotów C-295M; 2) Subskrypcja rocznej aktualizacji Navdata region: Central Europe i Europa Wschodnia (International) urządzenia GPS 155XL lub równoważne, zabudowanych na wojskowych statkach powietrznych: dla śmigłowców stacjonujących w 3. GPR: 1 śmigłowiec Mi-8; 3) Subskrypcja rocznej aktualizacji Navdata region: Central Europe i Europa Wschodnia NAVIGATION DATE - (International) wraz z OBSTACLE - Worldwide, SafeTaxi, Basemap, Terrain (Atlantic North), FliteCharts dla urządzenia GPS GTN 625Xi lub równoważne, zabudowanych na wojskowych statkach powietrznych: dla wszystkich śmigłowców stacjonujących w 3. GPR: 3 śmigłowce Mi-8. 4. Zamówienie w ramach opcji obejmuje: 1) Dostawę Fore Flight Dispatch lub równoważne – licencja dla wszystkich samolotów stacjonujących w 8.BLTr. – 24 samoloty.",
-      "url": "https://ted.europa.eu/en/notice/-/detail/778152-2026",
+      "url": "https://ted.europa.eu/en/notice/-/detail/892862-2026",
       "buyer": "8. Baza Lotnictwa Transportowego w Krakowie - Balicach",
       "country": "POL",
       "region": "Europe",
-      "published": "2026-11-09",
+      "published": "2026-12-22",
       "deadline": null,
-      "status": "open",
-      "notice_type": "cn-standard",
+      "status": "awarded",
+      "notice_type": "can-standard",
       "value": null,
       "matched_terms": [
         "Flight dispatch",
@@ -165,7 +165,34 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-18T11:41:45+00:00",
+      "last_seen": "2026-12-22T13:02:53+00:00",
+      "focus": "planning"
+    },
+    {
+      "id": "rfp-ted-3b7fcd9bf0ab",
+      "source": "ted",
+      "source_label": "TED · EU",
+      "native_id": "d5cf6dd8-c8c8-4bdf-8b58-24b8364f81a8",
+      "title": "Poland – Aviation ground support software package – Zakup licencji i aktualizacji dokumentacji nawigacyjnej niezbędnej do wykonywania operacji lotniczych przez Lotnicze Pogotowie Ratunkowe w podziale na zadania",
+      "summary": "1) dostawa licencji oraz aktualizacji EFB (Electronic Flight Bag) dla samolotów, w zakresie oprogramowania do planowania lotów z funkcją DISPATCH + ANALIZA PASA + Active NavLog + Tracking dla 2 samolotów LJ75 oraz jednego samolotu P180. Bazy danych kart podejść obejmujące swoim zakresem: • Worldwide (WW IFR + VFR EUROPE) wraz z aktualizacjami dla 8 jednoczesnych użytkowników ( LJ75 szt. 2 – Garmin) . • EUR, EEU, MES, MIL(EUROPE) (IFR) wraz z aktualizacjami dla 4 jednoczesnych użytkowników ( P180 szt. 1 – Proline 21 ). 2) dostawa licencji oraz aktualizacji EFB (Electronic Flight Bag) dla śmigłowców, w zakresie oprogramowania do planowania lotów z funkcją DISPATCH dla 27 śmigłowców EC135. Bazy danych kart podejść obejmujące swoim zakresem: • EAS+GER (IFR) + CENTRAL EUR (VFR) oraz wraz z aktualizacjami dla 80 jednoczesnych użytkowników. 3) dostawa licencji oraz aktualizacji programu do planowania lotów VFR do użycia jako pomoc w planowaniu i nawigowaniu w lotach VFR. 1) dostawa Bazy NavData oraz mapy IFIS dla samolotu P180 Piaggio Avanti II (Rockwell Collins) wraz z aktualizacją deklinacji magnetycznej. 2) dostawa Systemu EGPWS oraz deklinacji magnetycznej dla samolotu P180 Piaggio Av",
+      "url": "https://ted.europa.eu/en/notice/-/detail/890768-2026",
+      "buyer": "Lotnicze Pogotowie Ratunkowe",
+      "country": "POL",
+      "region": "Europe",
+      "published": "2026-12-22",
+      "deadline": null,
+      "status": "awarded",
+      "notice_type": "can-standard",
+      "value": null,
+      "matched_terms": [
+        "Flight planning",
+        "EFB",
+        "Aeronautical charts"
+      ],
+      "competitors": [],
+      "supplier": "",
+      "first_seen": "2026-11-25T09:43:07+00:00",
+      "last_seen": "2026-12-22T13:02:53+00:00",
       "focus": "planning"
     },
     {
@@ -190,7 +217,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-18T11:41:45+00:00",
+      "last_seen": "2026-12-22T13:02:53+00:00",
       "focus": "adjacent"
     },
     {
@@ -216,7 +243,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-18T11:41:45+00:00",
+      "last_seen": "2026-12-22T13:02:53+00:00",
       "focus": "adjacent"
     },
     {
@@ -247,7 +274,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-18T11:41:45+00:00",
+      "last_seen": "2026-12-22T13:02:53+00:00",
       "focus": "adjacent"
     },
     {
@@ -275,7 +302,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-18T11:41:45+00:00",
+      "last_seen": "2026-12-22T13:02:53+00:00",
       "focus": "planning"
     },
     {
@@ -304,7 +331,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-18T11:41:45+00:00",
+      "last_seen": "2026-12-22T13:02:53+00:00",
       "focus": "planning"
     },
     {
@@ -331,7 +358,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-18T11:41:45+00:00",
+      "last_seen": "2026-12-22T13:02:53+00:00",
       "focus": "adjacent"
     },
     {
@@ -358,7 +385,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-18T11:41:45+00:00",
+      "last_seen": "2026-12-22T13:02:53+00:00",
       "focus": "planning"
     },
     {
@@ -389,7 +416,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-26T02:08:38+00:00",
-      "last_seen": "2026-11-26T02:08:38+00:00",
+      "last_seen": "2026-12-22T13:02:53+00:00",
       "focus": "efb"
     },
     {
@@ -414,7 +441,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-18T11:41:45+00:00",
+      "last_seen": "2026-12-22T13:02:53+00:00",
       "focus": "adjacent"
     },
     {
@@ -442,7 +469,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-18T11:41:45+00:00",
+      "last_seen": "2026-12-22T13:02:53+00:00",
       "focus": "efb"
     },
     {
@@ -470,7 +497,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-18T11:41:45+00:00",
+      "last_seen": "2026-12-22T13:02:53+00:00",
       "focus": "efb"
     },
     {
@@ -497,34 +524,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-18T11:41:45+00:00",
-      "focus": "planning"
-    },
-    {
-      "id": "rfp-ted-3b7fcd9bf0ab",
-      "source": "ted",
-      "source_label": "TED · EU",
-      "native_id": "d5cf6dd8-c8c8-4bdf-8b58-24b8364f81a8",
-      "title": "Poland – Aviation ground support software package – Zakup licencji i aktualizacji dokumentacji nawigacyjnej niezbędnej do wykonywania operacji lotniczych przez Lotnicze Pogotowie Ratunkowe w podziale na zadania",
-      "summary": "1) dostawa licencji oraz aktualizacji EFB (Electronic Flight Bag) dla samolotów, w zakresie oprogramowania do planowania lotów z funkcją DISPATCH + ANALIZA PASA + Active NavLog + Tracking dla 2 samolotów LJ75 oraz jednego samolotu P180. Bazy danych kart podejść obejmujące swoim zakresem: • Worldwide (WW IFR + VFR EUROPE) wraz z aktualizacjami dla 8 jednoczesnych użytkowników ( LJ75 szt. 2 – Garmin) . • EUR, EEU, MES, MIL(EUROPE) (IFR) wraz z aktualizacjami dla 4 jednoczesnych użytkowników ( P180 szt. 1 – Proline 21 ). 2) dostawa licencji oraz aktualizacji EFB (Electronic Flight Bag) dla śmigłowców, w zakresie oprogramowania do planowania lotów z funkcją DISPATCH dla 27 śmigłowców EC135. Bazy danych kart podejść obejmujące swoim zakresem: • EAS+GER (IFR) + CENTRAL EUR (VFR) oraz wraz z aktualizacjami dla 80 jednoczesnych użytkowników. 3) dostawa licencji oraz aktualizacji programu do planowania lotów VFR do użycia jako pomoc w planowaniu i nawigowaniu w lotach VFR. 1) dostawa Bazy NavData oraz mapy IFIS dla samolotu P180 Piaggio Avanti II (Rockwell Collins) wraz z aktualizacją deklinacji magnetycznej. 2) dostawa Systemu EGPWS oraz deklinacji magnetycznej dla samolotu P180 Piaggio Av",
-      "url": "https://ted.europa.eu/en/notice/-/detail/816835-2026",
-      "buyer": "Lotnicze Pogotowie Ratunkowe",
-      "country": "POL",
-      "region": "Europe",
-      "published": "2026-11-24",
-      "deadline": "2026-12-14",
-      "status": "closed",
-      "notice_type": "cn-standard",
-      "value": null,
-      "matched_terms": [
-        "Flight planning",
-        "EFB",
-        "Aeronautical charts"
-      ],
-      "competitors": [],
-      "supplier": "",
-      "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-18T11:41:45+00:00",
+      "last_seen": "2026-12-22T13:02:53+00:00",
       "focus": "planning"
     },
     {
@@ -553,7 +553,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-18T11:41:45+00:00",
+      "last_seen": "2026-12-22T13:02:53+00:00",
       "focus": "adjacent"
     },
     {
@@ -583,8 +583,39 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-26T02:08:38+00:00",
-      "last_seen": "2026-12-18T11:41:45+00:00",
+      "last_seen": "2026-12-22T13:02:53+00:00",
       "focus": "adjacent"
+    },
+    {
+      "id": "rfp-pncp-ff9e98bfabd1",
+      "source": "pncp",
+      "source_label": "PNCP · Brazil",
+      "native_id": "00394494000136-2-002198/2025",
+      "title": "O OBJETO DO PRESENTE INSTRUMENTO É A CONTRATAÇÃO DE SERVIÇO PARA ACESSO A CÓDIGO DE USO, POR MEIO DE ASSINATURA ANUAL, PARA O APLICATIVO FOREFLIGHT MOBILE EFB, PACOTE BUSINESSS PERFORMANCE, COM ADICIONAL DE ACESSO AOS DOCUMENTOS/CARTAS DE P",
+      "summary": "O OBJETO DO PRESENTE INSTRUMENTO É A CONTRATAÇÃO DE SERVIÇO PARA ACESSO A CÓDIGO DE USO, POR MEIO DE ASSINATURA ANUAL, PARA O APLICATIVO FOREFLIGHT MOBILE EFB, PACOTE BUSINESSS PERFORMANCE, COM ADICIONAL DE ACESSO AOS DOCUMENTOS/CARTAS DE PROCEDIMENTOS IFR COM COBERTURA PARA A AMÉRICA DO SUL CONFORME REFERÊNCIA JEPPESEN “SOUTH AMERICA ELETRONIC CHARTS, TODOS EM FORMATO ELETRÔNICO, COM ATUALIZAÇÃO PERIÓDICA, COM ACESSO AO RUNWAY ANALYSIS PARA AERONAVE BEECHCRAFT KING AIR 300/350/350I, NOS TERMOS DA TABELA ABAIXO, CONFORME CONDIÇÕES E EXIGÊNCIAS ESTABELECIDAS NO TERMO DE REFERÊNCIA.SENDO OS ITENS 1 E 2 DO PREGÃO ELETRONICO 90011/2025",
+      "url": "https://pncp.gov.br/app/editais",
+      "buyer": "MINISTERIO DA JUSTICA E SEGURANCA PUBLICA",
+      "country": "BRA",
+      "region": "Latin America",
+      "published": "2025-11-26",
+      "deadline": null,
+      "status": "closed",
+      "notice_type": "Pregão - Eletrônico",
+      "value": {
+        "amount": 1625000.0,
+        "currency": "BRL"
+      },
+      "matched_terms": [
+        "EFB"
+      ],
+      "competitors": [
+        "Jeppesen",
+        "ForeFlight"
+      ],
+      "supplier": "CYBER WAN TECNOLOGIA LTDA",
+      "first_seen": "2026-12-22T13:02:53+00:00",
+      "last_seen": "2026-12-22T13:02:53+00:00",
+      "focus": "efb"
     },
     {
       "id": "rfp-secop-13885572ad81",
@@ -613,7 +644,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-26T02:08:38+00:00",
-      "last_seen": "2026-12-18T11:41:45+00:00",
+      "last_seen": "2026-12-22T13:02:53+00:00",
       "focus": "adjacent"
     },
     {
@@ -642,7 +673,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-26T02:08:38+00:00",
-      "last_seen": "2026-12-18T11:41:45+00:00",
+      "last_seen": "2026-12-22T13:02:53+00:00",
       "focus": "planning"
     },
     {
@@ -670,7 +701,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-26T02:08:38+00:00",
-      "last_seen": "2026-12-18T11:41:45+00:00",
+      "last_seen": "2026-12-22T13:02:53+00:00",
       "focus": "efb"
     }
   ]
