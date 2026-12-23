@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:02:53+00:00",
+  "generated_at": "2026-12-23T12:47:07+00:00",
   "lookback_days": 730,
   "sources": [
     {
@@ -34,27 +34,27 @@
       "source": "pncp",
       "label": "PNCP · Brazil",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "message": null
     },
     {
       "source": "world_bank",
       "label": "World Bank",
-      "status": "ok",
+      "status": "error",
       "count": 0,
-      "message": null
+      "message": "HTTP 503 from search.worldbank.org"
     },
     {
       "source": "airline_portal",
       "label": "Airline portals · Airtable",
       "status": "ok",
       "count": 0,
-      "message": "30 of 38 portals readable; 6 need login or block bots",
+      "message": "30 of 38 portals readable; 5 need login or block bots",
       "portals": {
         "portals": 38,
         "ok": 30,
-        "unreachable": 2,
-        "blocked": 6
+        "unreachable": 3,
+        "blocked": 5
       }
     },
     {
@@ -74,7 +74,7 @@
   ],
   "cursors": {
     "find_tender": {
-      "scanned_to": "2026-11-25T11:31:45+00:00",
+      "scanned_to": "2026-11-28T11:21:45+00:00",
       "complete": false,
       "pages": 15
     }
@@ -107,7 +107,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-12-18T11:41:45+00:00",
-      "last_seen": "2026-12-22T13:02:53+00:00",
+      "last_seen": "2026-12-23T12:47:07+00:00",
       "focus": "adjacent"
     },
     {
@@ -136,7 +136,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-12-18T11:41:45+00:00",
-      "last_seen": "2026-12-22T13:02:53+00:00",
+      "last_seen": "2026-12-23T12:47:07+00:00",
       "focus": "planning"
     },
     {
@@ -165,7 +165,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-22T13:02:53+00:00",
+      "last_seen": "2026-12-23T12:47:07+00:00",
       "focus": "planning"
     },
     {
@@ -192,7 +192,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-22T13:02:53+00:00",
+      "last_seen": "2026-12-23T12:47:07+00:00",
       "focus": "planning"
     },
     {
@@ -217,7 +217,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-22T13:02:53+00:00",
+      "last_seen": "2026-12-23T12:47:07+00:00",
       "focus": "adjacent"
     },
     {
@@ -243,7 +243,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-22T13:02:53+00:00",
+      "last_seen": "2026-12-23T12:47:07+00:00",
       "focus": "adjacent"
     },
     {
@@ -274,7 +274,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-22T13:02:53+00:00",
+      "last_seen": "2026-12-23T12:47:07+00:00",
       "focus": "adjacent"
     },
     {
@@ -302,7 +302,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-22T13:02:53+00:00",
+      "last_seen": "2026-12-23T12:47:07+00:00",
       "focus": "planning"
     },
     {
@@ -331,7 +331,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-22T13:02:53+00:00",
+      "last_seen": "2026-12-23T12:47:07+00:00",
       "focus": "planning"
     },
     {
@@ -358,7 +358,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-22T13:02:53+00:00",
+      "last_seen": "2026-12-23T12:47:07+00:00",
       "focus": "adjacent"
     },
     {
@@ -385,7 +385,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-22T13:02:53+00:00",
+      "last_seen": "2026-12-23T12:47:07+00:00",
       "focus": "planning"
     },
     {
@@ -441,7 +441,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-22T13:02:53+00:00",
+      "last_seen": "2026-12-23T12:47:07+00:00",
       "focus": "adjacent"
     },
     {
@@ -469,7 +469,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-22T13:02:53+00:00",
+      "last_seen": "2026-12-23T12:47:07+00:00",
       "focus": "efb"
     },
     {
@@ -497,7 +497,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-22T13:02:53+00:00",
+      "last_seen": "2026-12-23T12:47:07+00:00",
       "focus": "efb"
     },
     {
@@ -524,7 +524,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-22T13:02:53+00:00",
+      "last_seen": "2026-12-23T12:47:07+00:00",
       "focus": "planning"
     },
     {
@@ -553,7 +553,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-22T13:02:53+00:00",
+      "last_seen": "2026-12-23T12:47:07+00:00",
       "focus": "adjacent"
     },
     {
@@ -583,7 +583,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-26T02:08:38+00:00",
-      "last_seen": "2026-12-22T13:02:53+00:00",
+      "last_seen": "2026-12-23T12:47:07+00:00",
       "focus": "adjacent"
     },
     {
@@ -614,7 +614,7 @@
       ],
       "supplier": "CYBER WAN TECNOLOGIA LTDA",
       "first_seen": "2026-12-22T13:02:53+00:00",
-      "last_seen": "2026-12-22T13:02:53+00:00",
+      "last_seen": "2026-12-23T12:47:07+00:00",
       "focus": "efb"
     },
     {
@@ -644,7 +644,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-26T02:08:38+00:00",
-      "last_seen": "2026-12-22T13:02:53+00:00",
+      "last_seen": "2026-12-23T12:47:07+00:00",
       "focus": "adjacent"
     },
     {
@@ -673,7 +673,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-26T02:08:38+00:00",
-      "last_seen": "2026-12-22T13:02:53+00:00",
+      "last_seen": "2026-12-23T12:47:07+00:00",
       "focus": "planning"
     },
     {
@@ -701,7 +701,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-26T02:08:38+00:00",
-      "last_seen": "2026-12-22T13:02:53+00:00",
+      "last_seen": "2026-12-23T12:47:07+00:00",
       "focus": "efb"
     }
   ]

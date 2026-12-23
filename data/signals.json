@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:11:06Z",
+  "generated_at": "2026-12-23T12:54:32Z",
   "lookback_days": 365,
   "source_mode": "seed_plus_capture",
   "competitors": [
@@ -13,13 +13,60 @@
   ],
   "signals": [
     {
+      "id": "browser-29cd8e92b09f",
+      "competitor": "Lufthansa Systems",
+      "date": "2026-12-22",
+      "date_is_estimated": false,
+      "type": "partnership",
+      "priority": "low",
+      "severity": 2,
+      "confidence": 0.65,
+      "headline": "The pocket timetable is history.",
+      "summary": "What does this mean for airline partnerships, codeshare operations and the future of schedule distribution? 👉 Discover Michael's Blog Post: https://lnkd.in/edDkGiXw #LufthansaSystems #AviationTechnology #AirlineIndustry #DataExchange",
+      "source_channel": "linkedin",
+      "source_origin": "linkedin",
+      "product_focus": "other",
+      "product": null,
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Bright Data collector",
+          "url": "https://www.linkedin.com/posts/lufthansa-systems_lufthansasystems-aviationtechnology-airlineindustry-activity-7541083621282209793--7w2"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "brightdata_linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-23T12:55:07+00:00",
+        "source_sha256": "a79b0ef6ce76a7881423af049e50714c47dadeb8be756023402cfe14e5596681",
+        "evidence_scope": "captured_preview_only",
+        "title": "Lufthansa Systems promotes blog content regarding the obsolescence of pocket timetables and schedule distribution.",
+        "summary": "Lufthansa Systems discusses the evolution of schedule distribution and its impact on airline partnerships and codeshare operations via a blog post. No concrete product release or customer contract is established."
+      },
+      "ai_classification_status": "pending"
+    },
+    {
       "id": "cap-f90faa02013d",
       "competitor": "Jeppesen",
       "date": "2026-12-18",
       "date_is_estimated": false,
       "type": "product_launch",
-      "priority": "medium",
-      "severity": 3,
+      "priority": "high",
+      "severity": 4,
       "confidence": 0.65,
       "headline": "Jeppesen ForeFlight has launched its Jeppesen Crew Tracking Optimizer, a software add-on designed to…",
       "summary": "Jeppesen ForeFlight has launched its Jeppesen Crew Tracking Optimizer, a software add-on designed to help airline operations control centers recover more efficiently from crew scheduling disruptions. Developed and v",
@@ -229,7 +276,6 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
       "ai_classification": {
         "classification_version": 1,
         "model": "gemma-4-26b-a4b-it",
@@ -245,6 +291,15 @@
         "ai_evidence": "",
         "type_auto_applied": false,
         "focus_auto_applied": false
+      },
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-23T12:55:58+00:00",
+        "source_sha256": "04724cd1ca58a22181e2f3bf74ae29bac108c4cbb827b986b12a871eb42decb0",
+        "evidence_scope": "captured_preview_only",
+        "title": "Bytron Skybook promotes loadsheet comparison functionality within its Skybook EFB application.",
+        "summary": "Bytron Skybook uses festive messaging to highlight the side-by-side loadsheet comparison feature in its Skybook EFB application. No new product developments or customer agreements are established."
       }
     },
     {
@@ -5201,7 +5256,6 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
       "ai_classification": {
         "classification_version": 1,
         "model": "gemma-4-26b-a4b-it",
@@ -5217,6 +5271,15 @@
         "ai_evidence": "",
         "type_auto_applied": false,
         "focus_auto_applied": false
+      },
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-23T12:57:02+00:00",
+        "source_sha256": "5f55f0355f9f40ab01f28c0bbedc0474c6953cbd475ca055b2ba47c99056c3e4",
+        "evidence_scope": "captured_preview_only",
+        "title": "Lufthansa Systems promotes NetLine Slot real-time web service connectivity.",
+        "summary": "Lufthansa Systems uses a reported Microsoft O365 outage to promote the real-time web service connectivity of NetLine Slot. No concrete product development or new deployment is established."
       }
     },
     {
@@ -11405,6 +11468,60 @@
         "is_ai_related": true,
         "ai_confidence": 1.0,
         "ai_evidence": "unveiled the first agents built on Jeppesen ForeFlight Airflow™",
+        "type_auto_applied": false,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "cap-ab91f766776e",
+      "competitor": "Jeppesen",
+      "date": "2026-10-07",
+      "date_is_estimated": false,
+      "type": "product_launch",
+      "priority": "high",
+      "severity": 4,
+      "confidence": 0.65,
+      "headline": "Jeppesen ForeFlight launched Airflow™, our aviation operating intelligence platform.",
+      "summary": "Ordered 2 x Pain au chocolat on the way in (1 is never enough) 50+ Airlines, 300+ aviation experts joined our Connect user conference. Jeppesen ForeFlight launched Airflow™, our aviation operating intelligence platform.",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "eff",
+      "product": "ForeFlight",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU0taMHZpNk52NUhodVU2bkszRkxLdTJ0Nk43R19VMW1ReWMxalpqdGxMaDh5VUdybkZJZFhlUjl1d0xIaFRuRXUwZlZHUWpSSk5BOTZLZEotVzJQTmdqOXR0QmlxaFZJNWJJODhRMk4xbHhzMV9BZ2NRZFBRTFZHSFk5dEh6M0NSSkpObllPeWI0amFhZkVCcHJSVUtqUjlZbWRHNWpkNWRvWnFkNVN0NnNCLWVuakhGNzVURU5CS1NXUQ?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief_status": "pending",
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-23T12:57:52+00:00",
+        "source_sha256": "5954b7751768d2fa48495c4b248355e7ebe3f6bd658069d24240d2da3a2c0c84",
+        "suggested_type": "product_launch",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
         "type_auto_applied": false,
         "focus_auto_applied": false
       }
@@ -20812,7 +20929,7 @@
       "competitor": "Jeppesen",
       "date": "2026-04-14",
       "date_is_estimated": false,
-      "type": "product_launch",
+      "type": "feature_change",
       "priority": "high",
       "severity": 4,
       "confidence": 0.65,
@@ -20843,7 +20960,6 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_classification_status": "pending",
       "ai_brief": {
         "model": "gemma-4-26b-a4b-it",
         "brief_version": 1,
@@ -20852,6 +20968,23 @@
         "evidence_scope": "captured_preview_only",
         "title": "Jeppesen announces ForeFlight FliteDeck Pro 5.2 release.",
         "summary": "Jeppesen announces the public release of ForeFlight FliteDeck Pro 5.2, noting the increasing prevalence of GNSS jamming and spoofing. The provided text does not specify the new features or functional changes included in this release."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-23T12:58:28+00:00",
+        "source_sha256": "0cae09fe16fbb2926a145bd628f9feaef3729aa675d5a5273363202a9f26cb85",
+        "suggested_type": "feature_change",
+        "type_confidence": 0.95,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "product_launch",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
       }
     },
     {
