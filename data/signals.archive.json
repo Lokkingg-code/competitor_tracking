@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:54:32Z",
+  "generated_at": "2026-12-24T13:00:36Z",
   "lookback_days": 365,
   "source_mode": "seed_plus_capture",
   "competitors": [
@@ -13,11 +13,137 @@
   ],
   "signals": [
     {
+      "id": "browser-8dfb8d51770d",
+      "competitor": "Navblue",
+      "date": "2026-12-23",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "low",
+      "severity": 2,
+      "confidence": 0.65,
+      "headline": "A new chapter deserves a moment of gratitude.",
+      "summary": "To our customers, partners and teams, thank you for being part of this journey. Wishing the entire Skywise community a restful, joyful and peaceful season!✨ 💗",
+      "source_channel": "linkedin",
+      "source_origin": "linkedin",
+      "product_focus": "other",
+      "product": null,
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Bright Data collector",
+          "url": "https://www.linkedin.com/posts/airbus-skywise_a-new-chapter-deserves-a-moment-of-gratitude-activity-7541442599832772608-QRaO"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "brightdata_linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-24T13:01:07+00:00",
+        "source_sha256": "c9fc4a0caf16a6a4d9559a0cd20275213577fefa894b5cdc611286b01fae9068",
+        "evidence_scope": "captured_preview_only",
+        "title": "Navblue promotes seasonal holiday greetings to the Skywise community.",
+        "summary": "Navblue shares a holiday message expressing gratitude to its customers, partners, and the Skywise community. No concrete product developments or operational changes are established."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-24T13:03:11+00:00",
+        "source_sha256": "c9fc4a0caf16a6a4d9559a0cd20275213577fefa894b5cdc611286b01fae9068",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "other",
+        "focus_confidence": 0.9,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "partnership",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
+    },
+    {
+      "id": "browser-cec7b555005e",
+      "competitor": "Lufthansa Systems",
+      "date": "2026-12-23",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "low",
+      "severity": 2,
+      "confidence": 0.65,
+      "headline": "Season’s Greetings from all of us at Lufthansa Systems!",
+      "summary": "Season’s Greetings from all of us at Lufthansa Systems! ✨ As the year draws to a close, we would like to thank our colleagues, customers and partners around the world for a year of collaboration, trust and shared success.",
+      "source_channel": "linkedin",
+      "source_origin": "linkedin",
+      "product_focus": "other",
+      "product": null,
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Bright Data collector",
+          "url": "https://www.linkedin.com/posts/lufthansa-systems_lufthansasystems-seasonsgreetings-happyholidays-activity-7541441341621211136-dOPI"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "brightdata_linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-24T13:01:21+00:00",
+        "source_sha256": "ab7a5b512901364a750b405801ad9477abbc1b9922a6578d6534ac359d21b5e7",
+        "evidence_scope": "captured_preview_only",
+        "title": "Lufthansa Systems shares seasonal greetings.",
+        "summary": "Lufthansa Systems shared a seasonal message thanking customers and partners for their collaboration throughout the year. No concrete product developments or contract changes are established."
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-24T13:03:43+00:00",
+        "source_sha256": "ab7a5b512901364a750b405801ad9477abbc1b9922a6578d6534ac359d21b5e7",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "other",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "partnership",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
+    },
+    {
       "id": "browser-29cd8e92b09f",
       "competitor": "Lufthansa Systems",
       "date": "2026-12-22",
       "date_is_estimated": false,
-      "type": "partnership",
+      "type": "messaging_shift",
       "priority": "low",
       "severity": 2,
       "confidence": 0.65,
@@ -57,7 +183,23 @@
         "title": "Lufthansa Systems promotes blog content regarding the obsolescence of pocket timetables and schedule distribution.",
         "summary": "Lufthansa Systems discusses the evolution of schedule distribution and its impact on airline partnerships and codeshare operations via a blog post. No concrete product release or customer contract is established."
       },
-      "ai_classification_status": "pending"
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-24T13:04:22+00:00",
+        "source_sha256": "a79b0ef6ce76a7881423af049e50714c47dadeb8be756023402cfe14e5596681",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "adjacent",
+        "focus_confidence": 0.6,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "partnership",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
     },
     {
       "id": "cap-f90faa02013d",
@@ -95,7 +237,6 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
       "ai_classification": {
         "classification_version": 1,
         "model": "gemma-4-26b-a4b-it",
@@ -112,6 +253,15 @@
         "original_type": "partnership",
         "type_auto_applied": true,
         "focus_auto_applied": false
+      },
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-24T13:01:48+00:00",
+        "source_sha256": "99d3fff12f1cde8ef24014b1dc2f818932efcfabf3b77f7799196ce3268c03de",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen launches Jeppesen Crew Tracking Optimizer software add-on for ForeFlight.",
+        "summary": "Jeppesen has released the Jeppesen Crew Tracking Optimizer, a software add-on for ForeFlight. The tool is designed to help airline operations control centers recover more efficiently from crew scheduling disruptions."
       }
     },
     {
@@ -4953,7 +5103,6 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
       "ai_classification": {
         "classification_version": 1,
         "model": "gemma-4-26b-a4b-it",
@@ -4969,6 +5118,15 @@
         "ai_evidence": "",
         "type_auto_applied": false,
         "focus_auto_applied": false
+      },
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-24T13:02:09+00:00",
+        "source_sha256": "35d3e926a2923e97045534ea73d04fc8a836557190aaccf515126ae15a3b7552",
+        "evidence_scope": "captured_preview_only",
+        "title": "Navblue promotes participation in an EFB User forum in Dallas.",
+        "summary": "Navblue is promoting its presence at an EFB User forum in Dallas to engage with attendees. No new product developments, deployments, or customer agreements are established."
       }
     },
     {
@@ -16264,7 +16422,7 @@
       "competitor": "Aviobook",
       "date": "2026-08-06",
       "date_is_estimated": false,
-      "type": "product_launch",
+      "type": "messaging_shift",
       "priority": "low",
       "severity": 2,
       "confidence": 0.65,
@@ -16296,7 +16454,23 @@
       ],
       "ai_enrichment_status": "pending",
       "ai_brief_status": "pending",
-      "ai_classification_status": "pending"
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-24T13:04:56+00:00",
+        "source_sha256": "ca88ae710334489f22f911c5a3a5fbcd27ed5d66537fe431c5a51fa7d8a5f0ae",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.9,
+        "suggested_product_focus": "adjacent",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "product_launch",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
     },
     {
       "id": "cap-34f7cb947b3c",
@@ -20992,7 +21166,7 @@
       "competitor": "Jeppesen",
       "date": "2026-04-13",
       "date_is_estimated": false,
-      "type": "product_launch",
+      "type": "feature_change",
       "priority": "high",
       "severity": 4,
       "confidence": 0.6000000000000001,
@@ -21032,13 +21206,29 @@
         "title": "Jeppesen releases Graphical Notams in ForeFlight FliteDeck Pro.",
         "summary": "Jeppesen has released Graphical Notams as a new feature within its ForeFlight FliteDeck Pro product."
       },
-      "ai_classification_status": "pending",
       "analyst_product_focus_review": {
         "from": "efb",
         "to": "eff",
         "rule": "eff_competitor_watchlist",
         "reason": "User-defined EFF competitor/product watchlist; explicit Connect, unrelated ForeFlight, hiring, and adjacent-system exceptions are preserved.",
         "reviewed_at": "2026-10-16T03:19:34+00:00"
+      },
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-24T13:05:24+00:00",
+        "source_sha256": "b3a731e0daadf4044141462d172c5a890796cb7eaca9827d063f1083d38cc50c",
+        "suggested_type": "feature_change",
+        "type_confidence": 1.0,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "product_launch",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
       }
     },
     {

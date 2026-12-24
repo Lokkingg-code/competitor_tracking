@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T12:54:32Z",
-  "raw_capture_at": "2026-12-23T12:46:59.559881+00:00",
+  "generated_at": "2026-12-24T13:00:36Z",
+  "raw_capture_at": "2026-12-24T12:53:00.483768+00:00",
   "status": "healthy",
   "required_public_sources": [
     {
@@ -33,7 +33,7 @@
   ],
   "manual_linkedin": {
     "mode": "brightdata_api",
-    "captured_at": "2026-12-23T12:51:01.043484Z",
+    "captured_at": "2026-12-24T12:57:11.668828Z",
     "captured_items": 2,
     "status": "available"
   },

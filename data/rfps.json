@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T12:47:07+00:00",
+  "generated_at": "2026-12-24T12:53:08+00:00",
   "lookback_days": 730,
   "sources": [
     {
       "source": "ted",
       "label": "TED · EU",
       "status": "ok",
-      "count": 15,
+      "count": 14,
       "message": null
     },
     {
@@ -34,15 +34,15 @@
       "source": "pncp",
       "label": "PNCP · Brazil",
       "status": "ok",
-      "count": 1,
+      "count": 5,
       "message": null
     },
     {
       "source": "world_bank",
       "label": "World Bank",
-      "status": "error",
+      "status": "ok",
       "count": 0,
-      "message": "HTTP 503 from search.worldbank.org"
+      "message": null
     },
     {
       "source": "airline_portal",
@@ -74,12 +74,12 @@
   ],
   "cursors": {
     "find_tender": {
-      "scanned_to": "2026-11-28T11:21:45+00:00",
+      "scanned_to": "2026-12-02T11:11:45+00:00",
       "complete": false,
       "pages": 15
     }
   },
-  "count": 22,
+  "count": 25,
   "items": [
     {
       "id": "rfp-secop-793d06f6d5eb",
@@ -107,7 +107,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-12-18T11:41:45+00:00",
-      "last_seen": "2026-12-23T12:47:07+00:00",
+      "last_seen": "2026-12-24T12:53:08+00:00",
       "focus": "adjacent"
     },
     {
@@ -136,7 +136,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-12-18T11:41:45+00:00",
-      "last_seen": "2026-12-23T12:47:07+00:00",
+      "last_seen": "2026-12-24T12:53:08+00:00",
       "focus": "planning"
     },
     {
@@ -165,7 +165,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-23T12:47:07+00:00",
+      "last_seen": "2026-12-24T12:53:08+00:00",
       "focus": "planning"
     },
     {
@@ -192,8 +192,36 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-23T12:47:07+00:00",
+      "last_seen": "2026-12-24T12:53:08+00:00",
       "focus": "planning"
+    },
+    {
+      "id": "rfp-pncp-7ed56a11504a",
+      "source": "pncp",
+      "source_label": "PNCP · Brazil",
+      "native_id": "00394502000144-1-000412/2027",
+      "title": "Acesso à atualização do banco de dados JEPPESEN para utilização do CMA9000, Sistema de Gerenciamento da Navegação, das aeronaves UH-15A/AH-15B, pertencentes ao EsqdHU-2.",
+      "summary": "Acesso à atualização do banco de dados JEPPESEN para utilização do CMA9000, Sistema de Gerenciamento da Navegação, das aeronaves UH-15A/AH-15B, pertencentes ao EsqdHU-2.",
+      "url": "https://pncp.gov.br/app/editais/00394502000144/2027/412",
+      "buyer": "COMANDO DA MARINHA",
+      "country": "BRA",
+      "region": "Latin America",
+      "published": "2026-12-16",
+      "deadline": null,
+      "status": "awarded",
+      "notice_type": "Inexigibilidade",
+      "value": {
+        "amount": 135645.12,
+        "currency": "BRL"
+      },
+      "matched_terms": [],
+      "competitors": [
+        "Jeppesen"
+      ],
+      "supplier": "",
+      "first_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-24T12:53:08+00:00",
+      "focus": "adjacent"
     },
     {
       "id": "rfp-ted-f072cf6a7d69",
@@ -217,7 +245,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-23T12:47:07+00:00",
+      "last_seen": "2026-12-24T12:53:08+00:00",
       "focus": "adjacent"
     },
     {
@@ -243,7 +271,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-23T12:47:07+00:00",
+      "last_seen": "2026-12-24T12:53:08+00:00",
       "focus": "adjacent"
     },
     {
@@ -274,7 +302,35 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-23T12:47:07+00:00",
+      "last_seen": "2026-12-24T12:53:08+00:00",
+      "focus": "adjacent"
+    },
+    {
+      "id": "rfp-pncp-8d0822b1ac30",
+      "source": "pncp",
+      "source_label": "PNCP · Brazil",
+      "native_id": "00394502000144-1-001304/2026",
+      "title": "O objeto consiste no acesso ao banco de dados JEPPESEN FMS800, relativos ao sistema de Gerenciamento de Navegação (FMS) da empresa Rockwell Collins, empregados pelas aeronaves “Sea Hawk” S70-B (SH-16), pertencentes ao Esquadrão HS-1 da Mari",
+      "summary": "O objeto consiste no acesso ao banco de dados JEPPESEN FMS800, relativos ao sistema de Gerenciamento de Navegação (FMS) da empresa Rockwell Collins, empregados pelas aeronaves “Sea Hawk” S70-B (SH-16), pertencentes ao Esquadrão HS-1 da Marinha do Brasil (MB).",
+      "url": "https://pncp.gov.br/app/editais/00394502000144/2026/1304",
+      "buyer": "COMANDO DA MARINHA",
+      "country": "BRA",
+      "region": "Latin America",
+      "published": "2026-03-10",
+      "deadline": null,
+      "status": "awarded",
+      "notice_type": "Inexigibilidade",
+      "value": {
+        "amount": 97065.56,
+        "currency": "BRL"
+      },
+      "matched_terms": [],
+      "competitors": [
+        "Jeppesen"
+      ],
+      "supplier": "",
+      "first_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-24T12:53:08+00:00",
       "focus": "adjacent"
     },
     {
@@ -302,7 +358,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-23T12:47:07+00:00",
+      "last_seen": "2026-12-24T12:53:08+00:00",
       "focus": "planning"
     },
     {
@@ -331,7 +387,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-23T12:47:07+00:00",
+      "last_seen": "2026-12-24T12:53:08+00:00",
       "focus": "planning"
     },
     {
@@ -358,7 +414,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-23T12:47:07+00:00",
+      "last_seen": "2026-12-24T12:53:08+00:00",
       "focus": "adjacent"
     },
     {
@@ -385,7 +441,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-23T12:47:07+00:00",
+      "last_seen": "2026-12-24T12:53:08+00:00",
       "focus": "planning"
     },
     {
@@ -416,7 +472,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-26T02:08:38+00:00",
-      "last_seen": "2026-12-22T13:02:53+00:00",
+      "last_seen": "2026-12-24T12:53:08+00:00",
       "focus": "efb"
     },
     {
@@ -441,7 +497,35 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-23T12:47:07+00:00",
+      "last_seen": "2026-12-24T12:53:08+00:00",
+      "focus": "adjacent"
+    },
+    {
+      "id": "rfp-pncp-2473fb0df679",
+      "source": "pncp",
+      "source_label": "PNCP · Brazil",
+      "native_id": "00394502000144-1-019584/2024",
+      "title": "Contratação de acesso aos dados de navegação Jeppesen FMS800 S-70B SEA HAWK formatados para uso no Sistemas de Gerenciamento de Navegação (FMS), por um período de 12 meses (SE-PV 43000-2024-00005).",
+      "summary": "Contratação de acesso aos dados de navegação Jeppesen FMS800 S-70B SEA HAWK formatados para uso no Sistemas de Gerenciamento de Navegação (FMS), por um período de 12 meses (SE-PV 43000-2024-00005).",
+      "url": "https://pncp.gov.br/app/editais/00394502000144/2024/19584",
+      "buyer": "COMANDO DA MARINHA",
+      "country": "BRA",
+      "region": "Latin America",
+      "published": "2025-02-20",
+      "deadline": null,
+      "status": "awarded",
+      "notice_type": "Inexigibilidade",
+      "value": {
+        "amount": 106087.88,
+        "currency": "BRL"
+      },
+      "matched_terms": [],
+      "competitors": [
+        "Jeppesen"
+      ],
+      "supplier": "",
+      "first_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-24T12:53:08+00:00",
       "focus": "adjacent"
     },
     {
@@ -469,8 +553,36 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-23T12:47:07+00:00",
+      "last_seen": "2026-12-24T12:53:08+00:00",
       "focus": "efb"
+    },
+    {
+      "id": "rfp-pncp-ee6d8fc98fe2",
+      "source": "pncp",
+      "source_label": "PNCP · Brazil",
+      "native_id": "00394502000144-1-019535/2024",
+      "title": "Acesso ao pacote de 13 ciclos de atualização para o ano de 2025 do banco de dados JEPPESEN (CMC Electronics) do Sistema de Gerenciamento de Navegação (FMS), sendo um ciclo a cada 28 dias, para as aeronaves UH-15A/AH-15B, do Esquadrão HU-2.",
+      "summary": "Acesso ao pacote de 13 ciclos de atualização para o ano de 2025 do banco de dados JEPPESEN (CMC Electronics) do Sistema de Gerenciamento de Navegação (FMS), sendo um ciclo a cada 28 dias, para as aeronaves UH-15A/AH-15B, do Esquadrão HU-2.",
+      "url": "https://pncp.gov.br/app/editais/00394502000144/2024/19535",
+      "buyer": "COMANDO DA MARINHA",
+      "country": "BRA",
+      "region": "Latin America",
+      "published": "2025-01-28",
+      "deadline": null,
+      "status": "awarded",
+      "notice_type": "Inexigibilidade",
+      "value": {
+        "amount": 124283.19,
+        "currency": "BRL"
+      },
+      "matched_terms": [],
+      "competitors": [
+        "Jeppesen"
+      ],
+      "supplier": "",
+      "first_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-24T12:53:08+00:00",
+      "focus": "adjacent"
     },
     {
       "id": "rfp-ted-79df7bbba75f",
@@ -497,35 +609,8 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-23T12:47:07+00:00",
+      "last_seen": "2026-12-24T12:53:08+00:00",
       "focus": "efb"
-    },
-    {
-      "id": "rfp-ted-23d592bd8b6e",
-      "source": "ted",
-      "source_label": "TED · EU",
-      "native_id": "27d69a8e-3709-4ac8-aa61-a35fa7f995aa",
-      "title": "Poland – Aviation ground support software package – Zakup licencji i aktualizacja dokumentacji nawigacyjnej niezbędnej do wykonywania operacji lotniczych przez Lotnicze Pogotowie Ratunkowe w podziale na zadania",
-      "summary": "1) Dostarczenie licencji oraz aktualizacji EFB (Electronic Flight Bag) dla samolotów, w zakresie oprogramowania do planowania lotów z funkcją DISPATCH + ANALIZA PASA + Active NavLog + Tracking dla 2 samolotów LJ75 oraz jednego samolotu P180. Bazy danych kart podejść obejmujące swoim zakresem: • Worldwide (WW IFR + VFR EUROPE) wraz z aktualizacjami dla 8 jednoczesnych użytkowników ( LJ75 szt. 2 – Garmin) . • EUR, EEU, MES, MIL(EUROPE) (IFR) wraz z aktualizacjami dla 4 jednoczesnych użytkowników ( P180 szt. 1 – Proline 21 ). 2) Dostarczenie licencji oraz aktualizacji EFB (Electronic Flight Bag) dla śmigłowców, w zakresie oprogramowania do planowania lotów z funkcją DISPATCH dla 27 śmigłowców EC135. Bazy danych kart podejść obejmujące swoim zakresem: • EAS+GER (IFR) + CENTRAL EUR (VFR) oraz wraz z aktualizacjami dla 76 jednoczesnych użytkowników. 3) Dostarczenie licencji oraz aktualizacji programu do planowania lotów VFR do użycia jako pomoc w planowaniu i nawigowaniu w lotach VFR. 1) Baza NavData oraz mapy IFIS dla samolotu P180 Piaggio Avanti II (Rockwell Collins) wraz z aktualizacją deklinacji magnetycznej. 2) System EGPWS oraz deklinacji magnetycznej dla samolotu P180 Piaggio Avan",
-      "url": "https://ted.europa.eu/en/notice/-/detail/790076-2024",
-      "buyer": "Lotnicze Pogotowie Ratunkowe",
-      "country": "POL",
-      "region": "Europe",
-      "published": "2024-12-23",
-      "deadline": null,
-      "status": "awarded",
-      "notice_type": "can-standard",
-      "value": null,
-      "matched_terms": [
-        "Flight planning",
-        "EFB",
-        "Aeronautical charts"
-      ],
-      "competitors": [],
-      "supplier": "",
-      "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-23T12:47:07+00:00",
-      "focus": "planning"
     },
     {
       "id": "rfp-ted-3a9d1221173a",
@@ -553,7 +638,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-23T12:47:07+00:00",
+      "last_seen": "2026-12-24T12:53:08+00:00",
       "focus": "adjacent"
     },
     {
@@ -583,7 +668,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-26T02:08:38+00:00",
-      "last_seen": "2026-12-23T12:47:07+00:00",
+      "last_seen": "2026-12-24T12:53:08+00:00",
       "focus": "adjacent"
     },
     {
@@ -644,7 +729,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-26T02:08:38+00:00",
-      "last_seen": "2026-12-23T12:47:07+00:00",
+      "last_seen": "2026-12-24T12:53:08+00:00",
       "focus": "adjacent"
     },
     {
@@ -673,7 +758,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-26T02:08:38+00:00",
-      "last_seen": "2026-12-23T12:47:07+00:00",
+      "last_seen": "2026-12-24T12:53:08+00:00",
       "focus": "planning"
     },
     {
@@ -701,7 +786,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-26T02:08:38+00:00",
-      "last_seen": "2026-12-23T12:47:07+00:00",
+      "last_seen": "2026-12-24T12:53:08+00:00",
       "focus": "efb"
     }
   ]
