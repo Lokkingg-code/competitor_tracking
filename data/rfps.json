@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:53:08+00:00",
+  "generated_at": "2026-12-25T12:44:25+00:00",
   "lookback_days": 730,
   "sources": [
     {
@@ -13,7 +13,7 @@
       "source": "find_tender",
       "label": "Find a Tender · UK",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "message": null
     },
     {
@@ -34,7 +34,7 @@
       "source": "pncp",
       "label": "PNCP · Brazil",
       "status": "ok",
-      "count": 5,
+      "count": 6,
       "message": null
     },
     {
@@ -74,12 +74,12 @@
   ],
   "cursors": {
     "find_tender": {
-      "scanned_to": "2026-12-02T11:11:45+00:00",
+      "scanned_to": "2026-12-04T11:01:45+00:00",
       "complete": false,
       "pages": 15
     }
   },
-  "count": 25,
+  "count": 26,
   "items": [
     {
       "id": "rfp-secop-793d06f6d5eb",
@@ -107,7 +107,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-12-18T11:41:45+00:00",
-      "last_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
       "focus": "adjacent"
     },
     {
@@ -136,7 +136,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-12-18T11:41:45+00:00",
-      "last_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
       "focus": "planning"
     },
     {
@@ -165,7 +165,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
       "focus": "planning"
     },
     {
@@ -192,7 +192,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
       "focus": "planning"
     },
     {
@@ -220,7 +220,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-12-24T12:53:08+00:00",
-      "last_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
       "focus": "adjacent"
     },
     {
@@ -245,7 +245,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
       "focus": "adjacent"
     },
     {
@@ -271,7 +271,32 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
+      "focus": "adjacent"
+    },
+    {
+      "id": "rfp-find_tender-06032d2bbb60",
+      "source": "find_tender",
+      "source_label": "Find a Tender · UK",
+      "native_id": "ocds-h6vhtk-0782e7",
+      "title": "Supply of Navigation Charts for Border Security Command Patrol Vessels",
+      "summary": "This is a contract for the supply of Paper and Digital Charts and Nautical Publications for Border Security Command Maritime's Patrol Vessels, from 1st November 2026 to 31st May 2027, with the option to extend for a further 3 months.",
+      "url": "https://www.find-tender.service.gov.uk/Notice/114571-2026",
+      "buyer": "Home Office",
+      "country": "GBR",
+      "region": "Europe",
+      "published": "2026-12-03",
+      "deadline": null,
+      "status": "awarded",
+      "notice_type": "award, contract",
+      "value": null,
+      "matched_terms": [
+        "Aeronautical charts"
+      ],
+      "competitors": [],
+      "supplier": "",
+      "first_seen": "2026-12-25T12:44:25+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
       "focus": "adjacent"
     },
     {
@@ -302,7 +327,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
       "focus": "adjacent"
     },
     {
@@ -330,7 +355,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-12-24T12:53:08+00:00",
-      "last_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
       "focus": "adjacent"
     },
     {
@@ -358,7 +383,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
       "focus": "planning"
     },
     {
@@ -387,7 +412,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
       "focus": "planning"
     },
     {
@@ -414,7 +439,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
       "focus": "adjacent"
     },
     {
@@ -441,7 +466,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
       "focus": "planning"
     },
     {
@@ -472,7 +497,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-26T02:08:38+00:00",
-      "last_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
       "focus": "efb"
     },
     {
@@ -497,7 +522,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
       "focus": "adjacent"
     },
     {
@@ -525,7 +550,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-12-24T12:53:08+00:00",
-      "last_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
       "focus": "adjacent"
     },
     {
@@ -553,7 +578,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
       "focus": "efb"
     },
     {
@@ -581,7 +606,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-12-24T12:53:08+00:00",
-      "last_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
       "focus": "adjacent"
     },
     {
@@ -609,7 +634,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
       "focus": "efb"
     },
     {
@@ -638,7 +663,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-25T09:43:07+00:00",
-      "last_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
       "focus": "adjacent"
     },
     {
@@ -668,7 +693,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-26T02:08:38+00:00",
-      "last_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
       "focus": "adjacent"
     },
     {
@@ -699,7 +724,7 @@
       ],
       "supplier": "CYBER WAN TECNOLOGIA LTDA",
       "first_seen": "2026-12-22T13:02:53+00:00",
-      "last_seen": "2026-12-23T12:47:07+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
       "focus": "efb"
     },
     {
@@ -729,7 +754,7 @@
       ],
       "supplier": "",
       "first_seen": "2026-11-26T02:08:38+00:00",
-      "last_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
       "focus": "adjacent"
     },
     {
@@ -758,7 +783,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-26T02:08:38+00:00",
-      "last_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
       "focus": "planning"
     },
     {
@@ -786,7 +811,7 @@
       "competitors": [],
       "supplier": "",
       "first_seen": "2026-11-26T02:08:38+00:00",
-      "last_seen": "2026-12-24T12:53:08+00:00",
+      "last_seen": "2026-12-25T12:44:25+00:00",
       "focus": "efb"
     }
   ]

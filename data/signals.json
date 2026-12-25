@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:00:36Z",
+  "generated_at": "2026-12-25T12:51:22Z",
   "lookback_days": 365,
   "source_mode": "seed_plus_capture",
   "competitors": [
@@ -12,6 +12,108 @@
     "Others"
   ],
   "signals": [
+    {
+      "id": "cap-3f500c871c11",
+      "competitor": "Lufthansa Systems",
+      "date": "2026-12-24",
+      "date_is_estimated": false,
+      "type": "partnership",
+      "priority": "low",
+      "severity": 2,
+      "confidence": 0.65,
+      "headline": "Reimagining aviation through AI, innovation, and partnership with Lufthansa Systems.",
+      "summary": "Reimagining aviation through AI, innovation, and partnership with Lufthansa Systems. It was a pleasure engaging in an insightful conversation with Stefanie Neumann, CEO, Lufthansa Systems, exchanging perspectives on the evolving aviation landscape, the &n",
+      "source_channel": "linkedin",
+      "source_origin": "google_news",
+      "product_focus": "other",
+      "product": null,
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "Google News · LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0RzU2ZlNWptMGRoSjRSMVlLaGNvaGVxTG1FWFdqZm4xZFJIWUstN3lhVVQ2dEljOFBic1pEZUp5YVFLTmFhN2RpTWZGRUlWMGt6dVJNOXBkTTE5TUMyM2p3Y0NzbWllazdwQ3V1bmk4c2pEcm5VV0kwaF9tbmZTc0o4WWFSUTQ3YnJZOFBHQmkzckVyR2RMYzBKN0tvYnBCejBYd1ZTTHZDckY0eC05MjRGUng0R0ZLaXQtcG4zQWV0aWM?oc=5"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-25T12:51:44+00:00",
+        "source_sha256": "8bd11b9c9886dda68527fb5f1bc6fd81f051bacfc37b90929660acbcd7524a17",
+        "evidence_scope": "captured_preview_only",
+        "title": "Lufthansa Systems promotes its focus on AI and innovation through partnership-oriented messaging.",
+        "summary": "The text highlights a conversation with CEO Stefanie Neumann regarding the evolving aviation landscape, AI, and innovation. No concrete product releases, contract terms, or new customer developments are established."
+      },
+      "ai_classification_status": "pending"
+    },
+    {
+      "id": "browser-953e114fa6ed",
+      "competitor": "Aviobook",
+      "date": "2026-12-24",
+      "date_is_estimated": false,
+      "type": "messaging_shift",
+      "priority": "medium",
+      "severity": 3,
+      "confidence": 0.65,
+      "headline": "You've got mail 💌",
+      "summary": "You've got mail 💌 Thank you to the airlines, crews and partners who asked the hard questions, shared the honest feedback and flew with us through every release this year. Warm wishes, the AvioBook team #HappyHolidays #SeasonsGreetings #Aviation #AirlineOperations #AviationTechnology #EFB #AvioBook",
+      "source_channel": "linkedin",
+      "source_origin": "linkedin",
+      "product_focus": "eff",
+      "product": "AvioBook",
+      "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
+      "segment": "Unknown",
+      "implications": [
+        "Needs analyst confirmation before executive distribution."
+      ],
+      "next_actions": [
+        "Open source link, validate claim, upgrade confidence.",
+        "If confirmed, add implications for Cathay Technologies."
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Bright Data collector",
+          "url": "https://www.linkedin.com/posts/aviovision-nv_merry-christmas-from-aviobook-activity-7541880412516646912-LzyB"
+        }
+      ],
+      "tags": [
+        "auto-capture",
+        "brightdata_linkedin",
+        "linkedin"
+      ],
+      "ai_enrichment_status": "pending",
+      "ai_brief_status": "pending",
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-25T12:53:54+00:00",
+        "source_sha256": "049ac8cc7b0ca72c701624113633ccd495ad72870ea0f113f002c77672efc915",
+        "suggested_type": "messaging_shift",
+        "type_confidence": 0.95,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 1.0,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "partnership",
+        "type_auto_applied": true,
+        "focus_auto_applied": false
+      }
+    },
     {
       "id": "browser-8dfb8d51770d",
       "competitor": "Navblue",
@@ -11666,7 +11768,6 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
       "ai_classification": {
         "classification_version": 1,
         "model": "gemma-4-26b-a4b-it",
@@ -11682,6 +11783,15 @@
         "ai_evidence": "",
         "type_auto_applied": false,
         "focus_auto_applied": false
+      },
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-25T12:52:18+00:00",
+        "source_sha256": "5954b7751768d2fa48495c4b248355e7ebe3f6bd658069d24240d2da3a2c0c84",
+        "evidence_scope": "captured_preview_only",
+        "title": "Jeppesen ForeFlight launches Airflow aviation operating intelligence platform.",
+        "summary": "Jeppesen ForeFlight has launched Airflow, an aviation operating intelligence platform. The company also hosted its Connect user conference, which included over 50 airlines and 300 aviation experts."
       }
     },
     {
@@ -16143,7 +16253,6 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
       "ai_classification": {
         "classification_version": 1,
         "model": "gemma-4-26b-a4b-it",
@@ -16159,6 +16268,15 @@
         "ai_evidence": "",
         "type_auto_applied": false,
         "focus_auto_applied": false
+      },
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-25T12:53:00+00:00",
+        "source_sha256": "c372505a1f9d35a64a6256654c662194cc7be8a5f737cf85467f5046a0aca45a",
+        "evidence_scope": "captured_preview_only",
+        "title": "Users inquire about Jeppesen's ForeFlight SMS and FRAT products.",
+        "summary": "A user is seeking feedback on ForeFlight's SMS and FRAT products for potential integration with existing flight planning and tracking workflows. No official announcement or concrete product release is established."
       }
     },
     {
@@ -16453,7 +16571,6 @@
         "linkedin"
       ],
       "ai_enrichment_status": "pending",
-      "ai_brief_status": "pending",
       "ai_classification": {
         "classification_version": 1,
         "model": "gemma-4-26b-a4b-it",
@@ -16470,6 +16587,15 @@
         "original_type": "product_launch",
         "type_auto_applied": true,
         "focus_auto_applied": false
+      },
+      "ai_brief": {
+        "model": "gemma-4-26b-a4b-it",
+        "brief_version": 1,
+        "enriched_at": "2026-12-25T12:53:18+00:00",
+        "source_sha256": "f8a821cc9b6df477deb23424e12e0a3d137c9eb73e69e901f9cdaad49a7a3bae",
+        "evidence_scope": "captured_preview_only",
+        "title": "Aviobook schedules a preview of the next AvioBook Connect release for September 17.",
+        "summary": "Aviobook is promoting an upcoming first look at the next release of AvioBook Connect on September 17. The text provides no specific details regarding new features or functional changes."
       }
     },
     {
@@ -21236,7 +21362,7 @@
       "competitor": "Navblue",
       "date": "2026-04-10",
       "date_is_estimated": false,
-      "type": "partnership",
+      "type": "ma_pe",
       "priority": "low",
       "severity": 2,
       "confidence": 0.65,
@@ -21244,7 +21370,7 @@
       "summary": "Airbus has launched a dedicated Skywise subsidiary, integrating its Skywise digital services and Navblue flight operations tools to help airlines streamline operations. Skywise CEO Marc Lemeilleur highlights the importance of integrated",
       "source_channel": "linkedin",
       "source_origin": "google_news",
-      "product_focus": "other",
+      "product_focus": "eff",
       "product": null,
       "why_it_matters": "LinkedIn company post — useful for product launches and customer stories; verify before executive distribution.",
       "segment": "Unknown",
@@ -21276,7 +21402,24 @@
         "title": "Navblue flight operations tools integrated into newly launched Airbus Skywise subsidiary.",
         "summary": "Airbus has launched a dedicated Skywise subsidiary that integrates Skywise digital services with Navblue flight operations tools. This move aims to help airlines streamline operations through integrated digital and flight operation services."
       },
-      "ai_classification_status": "pending"
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-25T12:54:22+00:00",
+        "source_sha256": "fba45ec1c14b826a8f5ed5f6c912ef5558cf608ba295e9b7bafb21e949e64b64",
+        "suggested_type": "ma_pe",
+        "type_confidence": 0.95,
+        "suggested_product_focus": "eff",
+        "focus_confidence": 0.9,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "original_type": "partnership",
+        "type_auto_applied": true,
+        "original_product_focus": "other",
+        "focus_auto_applied": true
+      }
     },
     {
       "id": "cap-dd22235f8f28",
@@ -21291,7 +21434,7 @@
       "summary": "Navblue reported a product launch update: Airbus launches new digital company Skywise. Open the linked source to verify details and assess impact for Cathay Technologies.",
       "source_channel": "rss",
       "source_origin": "google_news",
-      "product_focus": "other",
+      "product_focus": "adjacent",
       "product": null,
       "why_it_matters": "Auto-captured signal — verify source and enrich into a battlecard before executive distribution.",
       "segment": "Unknown",
@@ -21323,7 +21466,23 @@
         "title": "Navblue reports Airbus launch of new digital company Skywise.",
         "summary": "Navblue reports that Airbus has launched a new digital company named Skywise. The provided text does not specify functional details or product capabilities."
       },
-      "ai_classification_status": "pending"
+      "ai_classification": {
+        "classification_version": 1,
+        "model": "gemma-4-26b-a4b-it",
+        "enriched_at": "2026-12-25T12:55:11+00:00",
+        "source_sha256": "6e5e7570a39ee8c24c866988b1732f2be8d611681bd4b6f894999072f92c73dc",
+        "suggested_type": "product_launch",
+        "type_confidence": 0.95,
+        "suggested_product_focus": "adjacent",
+        "focus_confidence": 0.85,
+        "focus_rule_override": null,
+        "is_ai_related": false,
+        "ai_confidence": 1.0,
+        "ai_evidence": "",
+        "type_auto_applied": false,
+        "original_product_focus": "other",
+        "focus_auto_applied": true
+      }
     },
     {
       "id": "cap-96cefa43ec79",
